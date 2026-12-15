@@ -1,0 +1,174 @@
+[
+  {
+    "key": "env",
+    "title": "Environment (WSL2 + NVIDIA driver)",
+    "status": "PASS",
+    "info": {
+      "python": "3.12.16",
+      "platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+      "in_wsl": true,
+      "libcuda_wsl": true,
+      "CUDA_VISIBLE_DEVICES": "<unset>",
+      "nvidia-smi": "NVIDIA GeForce RTX 3090, 617.24, 24576 MiB"
+    },
+    "elapsed_s": 0.271,
+    "gpu_mem_delta_mib": 0
+  },
+  {
+    "key": "jax",
+    "title": "JAX -> CudaDevice(id=0)",
+    "status": "PASS",
+    "info": {
+      "version": "0.12.1",
+      "devices": "[CudaDevice(id=0)]",
+      "device0": "cuda:0",
+      "default_backend": "gpu",
+      "matmul_ok": true
+    },
+    "elapsed_s": 1.996,
+    "gpu_mem_delta_mib": 4057
+  },
+  {
+    "key": "torch",
+    "title": "PyTorch -> torch.cuda.is_available()",
+    "status": "PASS",
+    "info": {
+      "version": "2.13.0+cu129",
+      "cuda_available": true,
+      "device_name": "NVIDIA GeForce RTX 3090",
+      "capability": [
+        8,
+        6
+      ],
+      "torch_cuda": "12.9",
+      "matmul_ok": true
+    },
+    "elapsed_s": 0.743,
+    "gpu_mem_delta_mib": 74
+  },
+  {
+    "key": "cuopt",
+    "title": "NVIDIA cuOpt LP (GPU)",
+    "status": "PASS",
+    "info": {
+      "version": "26.10.1",
+      "status": "Optimal",
+      "solved_by": "2",
+      "objective": -7.0,
+      "expected": -7.0,
+      "abs_err": "0.00e+00",
+      "x": [
+        1.0,
+        3.0
+      ],
+      "solve_ms": 81.3
+    },
+    "elapsed_s": 0.947,
+    "gpu_mem_delta_mib": 0
+  },
+  {
+    "key": "cudaopt",
+    "title": "cuOpt installation / CLI verification",
+    "status": "PASS",
+    "info": {
+      "wheels": {
+        "cuopt-cu12": "26.10.1",
+        "libcuopt-cu12": "26.10.1",
+        "libcuopt-client": "26.10.1",
+        "libcuopt-mathopt-cu12": "26.10.1",
+        "libcuopt-routing-cu12": "26.10.1"
+      },
+      "cuopt_cli": "/home/rama/miniforge3/envs/opt_gpu_env/bin/cuopt_cli",
+      "cli_exit": 0,
+      "cli_optimal": true,
+      "cli_tail": "Status: Optimal   Objective: -7.00000000e+00  Iterations: 1  Time: 0.011s | Primal residual (abs/rel): 0.00e+00/0.00e+00 | Dual   residual (abs/rel): 0.00e+00/0.00e+00",
+      "libcuopt_loads": true
+    },
+    "elapsed_s": 1.409,
+    "gpu_mem_delta_mib": 0
+  },
+  {
+    "key": "cupdlpx",
+    "title": "cuPDLPx LP (GPU)",
+    "status": "PASS",
+    "info": {
+      "version": "0.4.1",
+      "status": "OPTIMAL",
+      "objective": -6.999999982604636,
+      "expected": -7.0,
+      "abs_err": "1.74e-08",
+      "x": [
+        1.0,
+        3.0
+      ],
+      "iterations": 600,
+      "solve_ms": 31.7,
+      "runtime_s": 0.014166
+    },
+    "elapsed_s": 0.054,
+    "gpu_mem_delta_mib": 14
+  },
+  {
+    "key": "mpax",
+    "title": "MPAX raPDHG LP + QP (GPU)",
+    "status": "PASS",
+    "info": {
+      "version": "0.2.4",
+      "backend": "gpu",
+      "lp_objective": -7.0,
+      "lp_expected": -7.0,
+      "lp_abs_err": "0.00e+00",
+      "lp_x": [
+        1.0,
+        3.0
+      ],
+      "lp_status": "2",
+      "lp_iters": 201,
+      "lp_ms": 1865.72,
+      "lp_device": "{CudaDevice(id=0)}",
+      "qp_objective": -10.250003814697266,
+      "qp_expected": -10.25,
+      "qp_abs_err": "3.81e-06",
+      "qp_x": [
+        1.5,
+        2.5
+      ],
+      "qp_status": "2",
+      "qp_iters": 393,
+      "qp_ms": 1608.36,
+      "status": "2",
+      "objective": -10.250003814697266,
+      "expected": -10.25,
+      "solve_ms": 1865.72,
+      "iterations": 201
+    },
+    "elapsed_s": 5.141,
+    "gpu_mem_delta_mib": 0
+  },
+  {
+    "key": "cupy",
+    "title": "CuPy dense + sparse (GPU)",
+    "status": "PASS",
+    "info": {
+      "version": "14.2.0",
+      "device": "NVIDIA GeForce RTX 3090",
+      "dense_matmul_2000": "5.11 ms ok=True",
+      "sparse_spmv_csr": "38.01 ms ok=True",
+      "sparse_cg_solve": "441.32 ms ok=True"
+    },
+    "elapsed_s": 0.787,
+    "gpu_mem_delta_mib": 10
+  },
+  {
+    "key": "nvmath",
+    "title": "nvmath-python dense + sparse (GPU)",
+    "status": "PASS",
+    "info": {
+      "version": "1.1.0",
+      "dense_matmul_2000": "7.55 ms ok=True",
+      "sparse_matmul_csr": "69.22 ms ok=True"
+    },
+    "elapsed_s": 0.301,
+    "gpu_mem_delta_mib": 0
+  }
+]
