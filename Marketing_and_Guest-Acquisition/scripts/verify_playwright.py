@@ -1,4 +1,4 @@
-"""Start Flask and Streamlit headlessly, drive /apidocs and all five tabs, save full-page screenshots.
+"""Start Flask and Streamlit headlessly, drive /apidocs and all six tabs, save full-page screenshots.
 
 Fails on any Streamlit exception or error box, or a browser page error.
 Only the two server processes started here are stopped afterwards.
@@ -24,7 +24,8 @@ TABS = [("1 · Executive Overview", "tab1_executive_overview.png", "Incremental 
         ("2 · Media & Meta-Search", "tab2_media_meta_search.png", "Meta-search bid multipliers"),
         ("3 · Offers & Loyalty", "tab3_offers_loyalty.png", "Upgrade shadow prices by room tier"),
         ("4 · Solver Diagnostics", "tab4_solver_diagnostics.png", "Constraint audit"),
-        ("5 · API Inspector", "tab5_api_inspector.png", "HTTP 200")]
+        ("5 · API Inspector", "tab5_api_inspector.png", "HTTP 200"),
+        ("6 · End-to-End Flow", "tab6_end_to_end_flow.png", "Overall results")]
 
 
 def port_busy(port: int) -> bool:
@@ -103,7 +104,7 @@ def main() -> int:
 
             page.goto(f"http://127.0.0.1:{UI_PORT}")
             page.get_by_role("button", name="Run End-to-End GPU Pipeline").click(timeout=120_000)
-            expect(page.get_by_text("Incremental room revenue")).to_be_visible(timeout=900_000)
+            expect(page.get_by_text("Incremental room revenue", exact=True)).to_be_visible(timeout=900_000)
             idle(page)
 
             for name, shot, marker in TABS:
@@ -123,6 +124,10 @@ def main() -> int:
                 check_clean(page, name)
                 full_page_shot(page, SHOTS / shot)
                 print(f"ok  {name} -> {shot}")
+                if name.startswith("6"):
+                    for number, key in enumerate(("media", "offers", "overall"), 1):
+                        page.locator(f".st-key-flow_{key}").screenshot(path=SHOTS / f"flow_{number}_{key}.png")
+                        print(f"ok  flow_{number}_{key}.png")
             if errors:
                 raise AssertionError(f"browser page errors: {errors}")
             browser.close()

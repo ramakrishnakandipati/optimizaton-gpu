@@ -70,6 +70,29 @@ def chart(fig, key):
     st.plotly_chart(fig, width="stretch", theme=None, key=key)
 
 
+def render_flow(flow: dict):
+    esc = lambda s: s.replace("$", "\\$")
+    for f in flow["flows"]:
+        # the key gives each flow a stable CSS class, used for the per-flow screenshots
+        with st.container(key=f"flow_{f['key']}"):
+            st.header(f["title"])
+            st.markdown(" → ".join(f"**{s['title']}**" for s in f["stages"]))
+            for stage in f["stages"]:
+                with st.container(border=True):
+                    st.subheader(stage["title"])
+                    st.caption(esc(stage["what"]))
+                    for start in range(0, len(stage["metrics"]), 3):
+                        for col, m in zip(st.columns(3), stage["metrics"][start:start + 3]):
+                            col.metric(esc(m["label"]), esc(m["value"]))
+                    groups: dict = {}       # the overall stage mixes property-nights and guests
+                    for e in stage["examples"]:
+                        groups.setdefault(tuple(e["values"]), []).append(e)
+                    for group in groups.values():
+                        table = pd.DataFrame({e["name"]: {k: esc(v) for k, v in e["values"].items()} for e in group})
+                        table.index.name = "Example"
+                        st.table(table)
+
+
 def run_pipeline(scale: dict):
     with st.status("Running the end-to-end pipeline…", expanded=True) as status:
         st.write("Generating data")
@@ -104,7 +127,8 @@ with st.sidebar:
 
 st.title("Hospitality Marketing & Guest Acquisition")
 tabs = st.tabs(["1 · Executive Overview", "2 · Media & Meta-Search", "3 · Offers & Loyalty",
-                "4 · Solver Diagnostics", "5 · API Inspector"])
+                "4 · Solver Diagnostics", "5 · API Inspector",
+                "6 · End-to-End Flow"])
 loop = st.session_state.get("loop")
 media = st.session_state.get("media")
 offers = st.session_state.get("offers")
@@ -255,3 +279,11 @@ with tabs[4]:
                 return o
 
             st.json(trim(payload), expanded=2)
+
+with tabs[5]:
+    if not loop:
+        st.info(NEED_RUN)
+    else:
+        st.caption("Worked examples followed through each stage of the latest closed-loop run. "
+                   "Sliders on tabs 2 and 3 do not change this tab. All data is synthetic.")
+        render_flow(loop["flow"])

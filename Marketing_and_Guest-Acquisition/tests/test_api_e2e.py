@@ -62,6 +62,12 @@ def test_closed_loop_writes_deliverables(client):
     assert all(backend_label(row["backend"]) in BACKEND_COLORS for row in body["benchmark"])
     drawn = sum(len(trace.x) for trace in benchmark_bars(body["benchmark"]).data)
     assert drawn == len(body["benchmark"])
+    flows = body["flow"]["flows"]
+    assert [f["key"] for f in flows] == ["media", "offers", "overall"]
+    for stage in (s for f in flows for s in f["stages"]):
+        assert stage["metrics"] and len(stage["examples"]) >= 2, stage["key"]
+        assert all(e["values"] for e in stage["examples"])
+    assert (Path(body["files"]["bid_sheet"]).parent / "e2e_flow.json").stat().st_size > 0
 
 
 @pytest.mark.parametrize("path,payload", [

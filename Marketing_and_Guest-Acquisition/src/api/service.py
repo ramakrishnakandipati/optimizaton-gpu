@@ -6,6 +6,7 @@ import threading
 
 import numpy as np
 
+from src import flow as flow_mod
 from src.core import device as dev
 from src.core.logger import get_logger, output_dir
 from src.core.schemas import ClosedLoopRequest, DataRequest, LPRequest, NLPRequest, TrainRequest, load_config
@@ -223,6 +224,9 @@ class Service:
             out = {"kpis": kpis, "converged": result["converged"], "rounds": result["rounds"],
                    "benchmark": rows, "files": files, "media": media, "offers": offers,
                    "training": self._training_report(), "scale": self._scale()}
+            out["flow"] = flow_mod.build_flow(self.ds, self.mmm, self.uplift, self.cfg, result, media, offers, kpis)
+            (folder / "e2e_flow.json").write_text(json.dumps(out["flow"], indent=2, ensure_ascii=False),
+                                                  encoding="utf-8")
             (folder / "kpi_summary.json").write_text(json.dumps(jsonable(
                 {k: out[k] for k in ("kpis", "converged", "rounds", "benchmark", "scale")}), indent=2))
             self.last.update(media=media, offers=offers, loop=out)

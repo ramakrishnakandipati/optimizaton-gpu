@@ -9,8 +9,8 @@ Azure Bay Resort,6,Deluxe,5.0,8.667,0.0
 Azure Bay Resort,7,Deluxe,7.0,0.0,0.0
 Azure Bay Resort,8,Deluxe,4.0,89.593,0.0
 Azure Bay Resort,9,Deluxe,9.0,0.0,0.0
-Azure Bay Resort,10,Deluxe,9.0,14.318,125.522
-Azure Bay Resort,11,Deluxe,8.0,0.0,108.309
+Azure Bay Resort,10,Deluxe,9.0,14.318,0.0
+Azure Bay Resort,11,Deluxe,8.0,0.0,0.0
 Azure Bay Resort,12,Deluxe,6.0,36.523,0.0
 Azure Bay Resort,13,Deluxe,7.0,0.0,0.0
 Azure Bay Resort,14,Deluxe,7.0,5.279,0.0
@@ -50,15 +50,15 @@ Azure Bay Resort,47,Deluxe,6.0,0.0,0.0
 Azure Bay Resort,48,Deluxe,2.0,69.793,0.0
 Azure Bay Resort,49,Deluxe,7.0,0.0,0.0
 Azure Bay Resort,50,Deluxe,4.0,59.654,0.0
-Azure Bay Resort,51,Deluxe,7.0,0.0,0.0
+Azure Bay Resort,51,Deluxe,7.0,0.0,52.822
 Azure Bay Resort,52,Deluxe,6.0,27.156,0.0
-Azure Bay Resort,53,Deluxe,7.0,0.0,71.795
+Azure Bay Resort,53,Deluxe,7.0,0.0,71.796
 Azure Bay Resort,54,Deluxe,2.0,73.604,0.0
 Azure Bay Resort,55,Deluxe,9.0,0.0,0.0
 Azure Bay Resort,56,Deluxe,4.0,40.497,0.0
 Azure Bay Resort,57,Deluxe,5.0,0.657,466.636
 Azure Bay Resort,58,Deluxe,6.0,25.368,0.0
-Azure Bay Resort,59,Deluxe,6.0,19.124,303.611
+Azure Bay Resort,59,Deluxe,6.0,19.124,0.0
 Azure Bay Resort,60,Deluxe,7.0,7.878,0.0
 Azure Bay Resort,61,Deluxe,8.0,0.0,0.0
 Azure Bay Resort,62,Deluxe,4.0,68.796,0.0
@@ -127,7 +127,7 @@ Coral Cliffs Spa,34,Deluxe,3.0,0.0,436.505
 Coral Cliffs Spa,35,Deluxe,2.0,15.045,428.86
 Coral Cliffs Spa,36,Deluxe,3.0,37.611,429.11
 Coral Cliffs Spa,37,Deluxe,4.0,24.942,431.987
-Coral Cliffs Spa,38,Deluxe,8.0,0.0,208.65
+Coral Cliffs Spa,38,Deluxe,8.0,0.0,208.648
 Coral Cliffs Spa,39,Deluxe,6.0,11.409,0.0
 Coral Cliffs Spa,40,Deluxe,7.0,0.0,0.0
 Coral Cliffs Spa,41,Deluxe,1.0,108.06,0.0
@@ -162,15 +162,15 @@ Coral Cliffs Spa,69,Deluxe,7.0,0.0,0.0
 Coral Cliffs Spa,70,Deluxe,3.0,42.656,0.0
 Coral Cliffs Spa,71,Deluxe,5.0,18.637,0.0
 Coral Cliffs Spa,72,Deluxe,6.0,8.723,0.0
-Coral Cliffs Spa,73,Deluxe,7.0,0.0,265.712
-Coral Cliffs Spa,74,Deluxe,7.0,0.0,20.311
+Coral Cliffs Spa,73,Deluxe,7.0,0.0,265.652
+Coral Cliffs Spa,74,Deluxe,7.0,0.0,0.0
 Coral Cliffs Spa,75,Deluxe,2.0,80.002,0.0
 Coral Cliffs Spa,76,Deluxe,5.0,4.023,0.0
-Coral Cliffs Spa,77,Deluxe,5.0,0.0,145.643
+Coral Cliffs Spa,77,Deluxe,5.0,0.0,145.743
 Coral Cliffs Spa,78,Deluxe,6.0,0.0,0.0
 Coral Cliffs Spa,79,Deluxe,2.0,88.706,0.0
-Coral Cliffs Spa,80,Deluxe,3.0,4.366,238.449
-Coral Cliffs Spa,81,Deluxe,4.0,0.0,0.0
+Coral Cliffs Spa,80,Deluxe,3.0,4.366,0.0
+Coral Cliffs Spa,81,Deluxe,4.0,0.0,220.865
 Coral Cliffs Spa,82,Deluxe,3.0,71.833,0.0
 Coral Cliffs Spa,83,Deluxe,4.0,1.17,0.0
 Coral Cliffs Spa,84,Deluxe,5.0,9.418,0.0
@@ -203,8 +203,8 @@ Palm Harbour Grand,20,Deluxe,6.0,0.0,0.0
 Palm Harbour Grand,21,Deluxe,4.0,44.282,0.0
 Palm Harbour Grand,22,Deluxe,12.0,0.0,0.0
 Palm Harbour Grand,23,Deluxe,5.0,26.216,0.0
-Palm Harbour Grand,24,Deluxe,10.0,0.0,205.998
-Palm Harbour Grand,25,Deluxe,12.0,0.0,142.139
+Palm Harbour Grand,24,Deluxe,10.0,0.0,206.005
+Palm Harbour Grand,25,Deluxe,12.0,0.0,142.124
 Palm Harbour Grand,26,Deluxe,11.0,0.0,0.0
 Palm Harbour Grand,27,Deluxe,7.0,20.705,0.0
 Palm Harbour Grand,28,Deluxe,7.0,17.475,0.0
@@ -240,10 +240,10 @@ Palm Harbour Grand,57,Deluxe,5.0,0.0,0.0
 Palm Harbour Grand,58,Deluxe,6.0,0.0,0.0
 Palm Harbour Grand,59,Deluxe,2.0,42.753,0.0
 Palm Harbour Grand,60,Deluxe,1.0,3.13,0.0
-Palm Harbour Grand,61,Deluxe,11.0,0.0,101.465
+Palm Harbour Grand,61,Deluxe,11.0,0.0,101.457
 Palm Harbour Grand,62,Deluxe,1.0,75.953,0.0
 Palm Harbour Grand,63,Deluxe,7.0,0.0,0.0
-Palm Harbour Grand,64,Deluxe,8.0,0.0,186.3
+Palm Harbour Grand,64,Deluxe,8.0,0.0,0.0
 Palm Harbour Grand,65,Deluxe,5.0,15.709,0.0
 Palm Harbour Grand,66,Deluxe,6.0,25.032,0.0
 Palm Harbour Grand,67,Deluxe,16.0,0.0,347.801
@@ -357,8 +357,8 @@ Summit Ridge Lodge,84,Deluxe,2.0,82.961,0.0
 Summit Ridge Lodge,85,Deluxe,4.0,0.0,0.0
 Summit Ridge Lodge,86,Deluxe,3.0,18.501,0.0
 Summit Ridge Lodge,87,Deluxe,5.0,0.0,396.973
-Summit Ridge Lodge,88,Deluxe,3.0,61.452,125.73
-Summit Ridge Lodge,89,Deluxe,4.0,30.753,0.0
+Summit Ridge Lodge,88,Deluxe,3.0,61.452,0.0
+Summit Ridge Lodge,89,Deluxe,4.0,30.753,55.095
 Old Town Heritage,0,Deluxe,5.0,0.0,0.0
 Old Town Heritage,1,Deluxe,3.0,0.0,0.0
 Old Town Heritage,2,Deluxe,3.0,11.873,0.0
@@ -459,8 +459,8 @@ Azure Bay Resort,6,Oceanfront Suite,4.0,6.342,0.0
 Azure Bay Resort,7,Oceanfront Suite,2.0,30.399,0.0
 Azure Bay Resort,8,Oceanfront Suite,1.0,30.82,0.0
 Azure Bay Resort,9,Oceanfront Suite,2.0,2.235,0.0
-Azure Bay Resort,10,Oceanfront Suite,2.0,30.692,125.522
-Azure Bay Resort,11,Oceanfront Suite,4.0,0.0,108.309
+Azure Bay Resort,10,Oceanfront Suite,2.0,30.692,0.0
+Azure Bay Resort,11,Oceanfront Suite,4.0,0.0,0.0
 Azure Bay Resort,12,Oceanfront Suite,2.0,81.201,0.0
 Azure Bay Resort,13,Oceanfront Suite,4.0,0.0,0.0
 Azure Bay Resort,14,Oceanfront Suite,4.0,0.0,0.0
@@ -500,15 +500,15 @@ Azure Bay Resort,47,Oceanfront Suite,3.0,0.0,0.0
 Azure Bay Resort,48,Oceanfront Suite,3.0,34.224,0.0
 Azure Bay Resort,49,Oceanfront Suite,4.0,0.0,0.0
 Azure Bay Resort,50,Oceanfront Suite,3.0,16.539,0.0
-Azure Bay Resort,51,Oceanfront Suite,2.0,23.123,0.0
+Azure Bay Resort,51,Oceanfront Suite,2.0,23.123,52.822
 Azure Bay Resort,52,Oceanfront Suite,2.0,15.098,0.0
-Azure Bay Resort,53,Oceanfront Suite,2.0,43.801,71.795
+Azure Bay Resort,53,Oceanfront Suite,2.0,43.801,71.796
 Azure Bay Resort,54,Oceanfront Suite,3.0,2.445,0.0
 Azure Bay Resort,55,Oceanfront Suite,4.0,0.0,0.0
 Azure Bay Resort,56,Oceanfront Suite,3.0,7.901,0.0
 Azure Bay Resort,57,Oceanfront Suite,3.0,0.0,466.636
 Azure Bay Resort,58,Oceanfront Suite,1.0,32.015,0.0
-Azure Bay Resort,59,Oceanfront Suite,5.0,0.0,303.611
+Azure Bay Resort,59,Oceanfront Suite,5.0,0.0,0.0
 Azure Bay Resort,60,Oceanfront Suite,4.0,0.0,0.0
 Azure Bay Resort,61,Oceanfront Suite,1.0,76.675,0.0
 Azure Bay Resort,62,Oceanfront Suite,1.0,52.702,0.0
@@ -577,7 +577,7 @@ Coral Cliffs Spa,34,Oceanfront Suite,1.0,0.0,436.505
 Coral Cliffs Spa,35,Oceanfront Suite,1.0,29.828,428.86
 Coral Cliffs Spa,36,Oceanfront Suite,1.0,28.639,429.11
 Coral Cliffs Spa,37,Oceanfront Suite,1.0,0.0,431.987
-Coral Cliffs Spa,38,Oceanfront Suite,2.0,0.0,208.65
+Coral Cliffs Spa,38,Oceanfront Suite,2.0,0.0,208.648
 Coral Cliffs Spa,39,Oceanfront Suite,0.0,179.121,0.0
 Coral Cliffs Spa,40,Oceanfront Suite,2.0,0.0,0.0
 Coral Cliffs Spa,41,Oceanfront Suite,0.0,163.793,0.0
@@ -612,15 +612,15 @@ Coral Cliffs Spa,69,Oceanfront Suite,1.0,0.0,0.0
 Coral Cliffs Spa,70,Oceanfront Suite,3.0,0.0,0.0
 Coral Cliffs Spa,71,Oceanfront Suite,0.0,71.301,0.0
 Coral Cliffs Spa,72,Oceanfront Suite,1.0,8.827,0.0
-Coral Cliffs Spa,73,Oceanfront Suite,2.0,0.0,265.712
-Coral Cliffs Spa,74,Oceanfront Suite,1.0,43.772,20.311
+Coral Cliffs Spa,73,Oceanfront Suite,2.0,0.0,265.652
+Coral Cliffs Spa,74,Oceanfront Suite,1.0,43.772,0.0
 Coral Cliffs Spa,75,Oceanfront Suite,2.0,0.0,0.0
 Coral Cliffs Spa,76,Oceanfront Suite,1.0,14.545,0.0
-Coral Cliffs Spa,77,Oceanfront Suite,1.0,15.376,145.643
+Coral Cliffs Spa,77,Oceanfront Suite,1.0,15.376,145.743
 Coral Cliffs Spa,78,Oceanfront Suite,2.0,15.479,0.0
 Coral Cliffs Spa,79,Oceanfront Suite,3.0,0.0,0.0
-Coral Cliffs Spa,80,Oceanfront Suite,3.0,28.63,238.449
-Coral Cliffs Spa,81,Oceanfront Suite,3.0,3.302,0.0
+Coral Cliffs Spa,80,Oceanfront Suite,3.0,28.63,0.0
+Coral Cliffs Spa,81,Oceanfront Suite,3.0,3.302,220.865
 Coral Cliffs Spa,82,Oceanfront Suite,2.0,49.758,0.0
 Coral Cliffs Spa,83,Oceanfront Suite,2.0,0.0,0.0
 Coral Cliffs Spa,84,Oceanfront Suite,0.0,116.936,0.0
@@ -653,8 +653,8 @@ Palm Harbour Grand,20,Oceanfront Suite,4.0,0.0,0.0
 Palm Harbour Grand,21,Oceanfront Suite,4.0,0.0,0.0
 Palm Harbour Grand,22,Oceanfront Suite,2.0,14.737,0.0
 Palm Harbour Grand,23,Oceanfront Suite,2.0,32.079,0.0
-Palm Harbour Grand,24,Oceanfront Suite,4.0,0.0,205.998
-Palm Harbour Grand,25,Oceanfront Suite,2.0,26.474,142.139
+Palm Harbour Grand,24,Oceanfront Suite,4.0,0.0,206.005
+Palm Harbour Grand,25,Oceanfront Suite,2.0,26.474,142.124
 Palm Harbour Grand,26,Oceanfront Suite,3.0,12.943,0.0
 Palm Harbour Grand,27,Oceanfront Suite,6.0,0.0,0.0
 Palm Harbour Grand,28,Oceanfront Suite,6.0,0.0,0.0
@@ -690,10 +690,10 @@ Palm Harbour Grand,57,Oceanfront Suite,6.0,0.0,0.0
 Palm Harbour Grand,58,Oceanfront Suite,2.0,35.982,0.0
 Palm Harbour Grand,59,Oceanfront Suite,5.0,0.0,0.0
 Palm Harbour Grand,60,Oceanfront Suite,4.0,13.208,0.0
-Palm Harbour Grand,61,Oceanfront Suite,4.0,0.0,101.465
+Palm Harbour Grand,61,Oceanfront Suite,4.0,0.0,101.457
 Palm Harbour Grand,62,Oceanfront Suite,4.0,17.852,0.0
 Palm Harbour Grand,63,Oceanfront Suite,5.0,0.0,0.0
-Palm Harbour Grand,64,Oceanfront Suite,5.0,2.273,186.3
+Palm Harbour Grand,64,Oceanfront Suite,5.0,2.273,0.0
 Palm Harbour Grand,65,Oceanfront Suite,5.0,32.179,0.0
 Palm Harbour Grand,66,Oceanfront Suite,6.0,0.0,0.0
 Palm Harbour Grand,67,Oceanfront Suite,6.0,0.0,347.801
@@ -807,8 +807,8 @@ Summit Ridge Lodge,84,Oceanfront Suite,2.0,0.0,0.0
 Summit Ridge Lodge,85,Oceanfront Suite,1.0,39.376,0.0
 Summit Ridge Lodge,86,Oceanfront Suite,2.0,0.0,0.0
 Summit Ridge Lodge,87,Oceanfront Suite,3.0,0.0,396.973
-Summit Ridge Lodge,88,Oceanfront Suite,2.0,0.0,125.73
-Summit Ridge Lodge,89,Oceanfront Suite,2.0,64.772,0.0
+Summit Ridge Lodge,88,Oceanfront Suite,2.0,0.0,0.0
+Summit Ridge Lodge,89,Oceanfront Suite,2.0,64.772,55.095
 Old Town Heritage,0,Oceanfront Suite,1.0,0.0,0.0
 Old Town Heritage,1,Oceanfront Suite,1.0,0.0,0.0
 Old Town Heritage,2,Oceanfront Suite,2.0,0.0,0.0

@@ -1,0 +1,642 @@
+{
+  "flows": [
+    {
+      "key": "media",
+      "title": "Flow 1 · Media spend (property-night)",
+      "stages": [
+        {
+          "key": "media_data",
+          "title": "1 · Data",
+          "what": "Each example is one property on one future stay night.",
+          "metrics": [
+            {
+              "label": "Media history rows",
+              "value": "7,300"
+            },
+            {
+              "label": "Property-nights to plan",
+              "value": "450"
+            },
+            {
+              "label": "Sold-out property-nights",
+              "value": "54"
+            },
+            {
+              "label": "Mean base occupancy",
+              "value": "76%"
+            }
+          ],
+          "examples": [
+            {
+              "name": "A: sold-out night",
+              "values": {
+                "Property": "Palm Harbour Grand",
+                "Stay night": "47",
+                "Base occupancy": "100%",
+                "Empty rooms": "0",
+                "Net rate": "$356",
+                "Demand index": "1.13",
+                "Historical daily spend (all channels)": "$2,199"
+              }
+            },
+            {
+              "name": "B: quiet night",
+              "values": {
+                "Property": "Old Town Heritage",
+                "Stay night": "49",
+                "Base occupancy": "48%",
+                "Empty rooms": "78",
+                "Net rate": "$258",
+                "Demand index": "1.13",
+                "Historical daily spend (all channels)": "$2,111"
+              }
+            }
+          ]
+        },
+        {
+          "key": "media_curves",
+          "title": "2 · Saturation curves",
+          "what": "Adstock + Hill fit per channel turns spend into room-nights.",
+          "metrics": [
+            {
+              "label": "Mean fit R²",
+              "value": "0.92"
+            },
+            {
+              "label": "Lowest channel R²",
+              "value": "0.87"
+            },
+            {
+              "label": "Largest half-saturation error (Trivago)",
+              "value": "+57%"
+            },
+            {
+              "label": "Fitted on",
+              "value": "cuda"
+            }
+          ],
+          "examples": [
+            {
+              "name": "A: sold-out night",
+              "values": {
+                "Room-nights from historical spend": "49.3",
+                "Extra room-nights from +$100 on Google Hotel Ads": "0.52",
+                "Extra room-nights from +$100 on TripAdvisor": "0.46",
+                "Extra room-nights from +$100 on Trivago": "0.53",
+                "Extra room-nights from +$100 on Paid Social": "0.30"
+              }
+            },
+            {
+              "name": "B: quiet night",
+              "values": {
+                "Room-nights from historical spend": "17.7",
+                "Extra room-nights from +$100 on Google Hotel Ads": "0.22",
+                "Extra room-nights from +$100 on TripAdvisor": "0.14",
+                "Extra room-nights from +$100 on Trivago": "0.17",
+                "Extra room-nights from +$100 on Paid Social": "0.13"
+              }
+            }
+          ]
+        },
+        {
+          "key": "media_optimise",
+          "title": "3 · Spend optimisation (NLP)",
+          "what": "Maximises booking value subject to budget, minimum ROAS, empty rooms and pacing limits.",
+          "metrics": [
+            {
+              "label": "Total spend",
+              "value": "$650,000"
+            },
+            {
+              "label": "Incremental revenue",
+              "value": "$3,880,135"
+            },
+            {
+              "label": "ROAS",
+              "value": "5.97×"
+            },
+            {
+              "label": "Iterations",
+              "value": "337"
+            },
+            {
+              "label": "KKT residual",
+              "value": "9.4e-05"
+            },
+            {
+              "label": "Largest violation",
+              "value": "1.6e-05"
+            }
+          ],
+          "examples": [
+            {
+              "name": "A: sold-out night",
+              "values": {
+                "Google Hotel Ads spend: historical → optimal": "$863 → $86",
+                "TripAdvisor spend: historical → optimal": "$456 → $46",
+                "Trivago spend: historical → optimal": "$311 → $31",
+                "Paid Social spend: historical → optimal": "$569 → $57",
+                "Total spend: historical → optimal": "$2,199 → $220",
+                "Room-nights served": "0.0 of 0 empty rooms",
+                "Occupancy after": "100%",
+                "Incremental revenue": "$0",
+                "Value of one more empty room": "$354"
+              }
+            },
+            {
+              "name": "B: quiet night",
+              "values": {
+                "Google Hotel Ads spend: historical → optimal": "$746 → $244",
+                "TripAdvisor spend: historical → optimal": "$447 → $93",
+                "Trivago spend: historical → optimal": "$408 → $75",
+                "Paid Social spend: historical → optimal": "$510 → $116",
+                "Total spend: historical → optimal": "$2,111 → $528",
+                "Room-nights served": "9.6 of 78 empty rooms",
+                "Occupancy after": "54%",
+                "Incremental revenue": "$2,468",
+                "Value of one more empty room": "$0"
+              }
+            }
+          ]
+        },
+        {
+          "key": "media_bids",
+          "title": "4 · Bid sheet",
+          "what": "Optimal spend becomes a bid multiplier and maximum CPC per channel.",
+          "metrics": [
+            {
+              "label": "Bid rows",
+              "value": "1,800"
+            },
+            {
+              "label": "Cells at pacing floor",
+              "value": "17%"
+            },
+            {
+              "label": "Median bid multiplier",
+              "value": "0.78×"
+            }
+          ],
+          "examples": [
+            {
+              "name": "A: sold-out night",
+              "values": {
+                "Google Hotel Ads: bid multiplier / max CPC": "0.32× / $0.66 (floor)",
+                "TripAdvisor: bid multiplier / max CPC": "0.32× / $0.46 (floor)",
+                "Trivago: bid multiplier / max CPC": "0.32× / $0.35 (floor)",
+                "Paid Social: bid multiplier / max CPC": "0.32× / $0.28 (floor)",
+                "Expected clicks": "519"
+              }
+            },
+            {
+              "name": "B: quiet night",
+              "values": {
+                "Google Hotel Ads: bid multiplier / max CPC": "0.57× / $1.20",
+                "TripAdvisor: bid multiplier / max CPC": "0.46× / $0.66",
+                "Trivago: bid multiplier / max CPC": "0.43× / $0.47",
+                "Paid Social: bid multiplier / max CPC": "0.48× / $0.43",
+                "Expected clicks": "773"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "offers",
+      "title": "Flow 2 · Pre-arrival offer (guest)",
+      "stages": [
+        {
+          "key": "offer_data",
+          "title": "1 · Data",
+          "what": "Each example is one upcoming reservation.",
+          "metrics": [
+            {
+              "label": "Guests to decide",
+              "value": "50,000"
+            },
+            {
+              "label": "Randomized campaign rows",
+              "value": "80,000"
+            },
+            {
+              "label": "Upgrade room-nights held",
+              "value": "3,091"
+            },
+            {
+              "label": "Promo budget",
+              "value": "$200,000"
+            }
+          ],
+          "examples": [
+            {
+              "name": "C: upgrade winner",
+              "values": {
+                "Guest id": "10428",
+                "Property": "Palm Harbour Grand",
+                "Arrival night / nights": "4 / 5",
+                "Loyalty tier": "Member",
+                "Booked room": "Standard",
+                "Spa affinity / price sensitivity": "0.29 / 0.38",
+                "Margin at stake": "$542",
+                "True segment (hidden from models)": "Persuadable"
+              }
+            },
+            {
+              "name": "D: other-offer winner",
+              "values": {
+                "Guest id": "725",
+                "Property": "Azure Bay Resort",
+                "Arrival night / nights": "52 / 2",
+                "Loyalty tier": "Gold",
+                "Booked room": "Standard",
+                "Spa affinity / price sensitivity": "0.66 / 0.73",
+                "Margin at stake": "$294",
+                "True segment (hidden from models)": "Persuadable"
+              }
+            },
+            {
+              "name": "E: Sure Thing, no offer",
+              "values": {
+                "Guest id": "32463",
+                "Property": "Coral Cliffs Spa",
+                "Arrival night / nights": "79 / 1",
+                "Loyalty tier": "Gold",
+                "Booked room": "Deluxe",
+                "Spa affinity / price sensitivity": "0.47 / 0.23",
+                "Margin at stake": "$133",
+                "True segment (hidden from models)": "Sure Thing"
+              }
+            }
+          ]
+        },
+        {
+          "key": "offer_uplift",
+          "title": "2 · Uplift model",
+          "what": "An X-learner predicts how much each offer changes acceptance.",
+          "metrics": [
+            {
+              "label": "$35 Room Upgrade: correlation with truth",
+              "value": "0.93"
+            },
+            {
+              "label": "20% Spa & Dining Credit: correlation with truth",
+              "value": "0.92"
+            },
+            {
+              "label": "2,500 Bonus Loyalty Points: correlation with truth",
+              "value": "0.86"
+            },
+            {
+              "label": "Mean error (PEHE)",
+              "value": "0.042"
+            },
+            {
+              "label": "Fitted on",
+              "value": "cuda"
+            }
+          ],
+          "examples": [
+            {
+              "name": "C: upgrade winner",
+              "values": {
+                "Acceptance with no offer": "31%",
+                "Uplift, $35 Room Upgrade: predicted (true)": "+20.3% (+13.3%)",
+                "Uplift, 20% Spa & Dining Credit: predicted (true)": "+3.2% (+10.2%)",
+                "Uplift, 2,500 Bonus Loyalty Points: predicted (true)": "+5.8% (+6.0%)"
+              }
+            },
+            {
+              "name": "D: other-offer winner",
+              "values": {
+                "Acceptance with no offer": "27%",
+                "Uplift, $35 Room Upgrade: predicted (true)": "+19.9% (+19.0%)",
+                "Uplift, 20% Spa & Dining Credit: predicted (true)": "+28.0% (+25.4%)",
+                "Uplift, 2,500 Bonus Loyalty Points: predicted (true)": "+18.2% (+16.0%)"
+              }
+            },
+            {
+              "name": "E: Sure Thing, no offer",
+              "values": {
+                "Acceptance with no offer": "77%",
+                "Uplift, $35 Room Upgrade: predicted (true)": "-7.6% (-4.0%)",
+                "Uplift, 20% Spa & Dining Credit: predicted (true)": "-4.5% (-3.0%)",
+                "Uplift, 2,500 Bonus Loyalty Points: predicted (true)": "-1.4% (-2.0%)"
+              }
+            }
+          ]
+        },
+        {
+          "key": "offer_value",
+          "title": "3 · Offer value",
+          "what": "Net value = uplift × margin at stake − expected subsidy. Shadow prices then charge each offer for the scarce upgrade rooms and budget it uses.",
+          "metrics": [
+            {
+              "label": "Guest × offer variables",
+              "value": "150,000"
+            },
+            {
+              "label": "With positive value",
+              "value": "86,325"
+            },
+            {
+              "label": "Budget shadow price",
+              "value": "2.52"
+            },
+            {
+              "label": "Mean upgrade shadow price",
+              "value": "$18.94"
+            }
+          ],
+          "examples": [
+            {
+              "name": "C: upgrade winner",
+              "values": {
+                "$35 Room Upgrade: net value → after shadow prices": "$92.38 → $6.76",
+                "20% Spa & Dining Credit: net value → after shadow prices": "$6.80 → -$19.63",
+                "2,500 Bonus Loyalty Points: net value → after shadow prices": "$24.06 → $5.62"
+              }
+            },
+            {
+              "name": "D: other-offer winner",
+              "values": {
+                "$35 Room Upgrade: net value → after shadow prices": "$41.96 → -$12.66",
+                "20% Spa & Dining Credit: net value → after shadow prices": "$52.12 → -$23.85",
+                "2,500 Bonus Loyalty Points: net value → after shadow prices": "$44.44 → $21.44"
+              }
+            },
+            {
+              "name": "E: Sure Thing, no offer",
+              "values": {
+                "$35 Room Upgrade: net value → after shadow prices": "-$34.42 → -$95.46",
+                "20% Spa & Dining Credit: net value → after shadow prices": "-$36.39 → -$112.83",
+                "2,500 Bonus Loyalty Points: net value → after shadow prices": "-$17.01 → -$55.01"
+              }
+            }
+          ]
+        },
+        {
+          "key": "offer_allocate",
+          "title": "4 · Allocation (LP + rounding)",
+          "what": "At most one offer per guest, within upgrade rooms and the promo budget.",
+          "metrics": [
+            {
+              "label": "$35 Room Upgrade",
+              "value": "1,152"
+            },
+            {
+              "label": "20% Spa & Dining Credit",
+              "value": "5,779"
+            },
+            {
+              "label": "2,500 Bonus Loyalty Points",
+              "value": "12,580"
+            },
+            {
+              "label": "No Offer",
+              "value": "30,489"
+            },
+            {
+              "label": "Expected margin lift",
+              "value": "$1,026,166"
+            },
+            {
+              "label": "Expected subsidy",
+              "value": "$200,000"
+            },
+            {
+              "label": "Gap to LP bound",
+              "value": "0.44%"
+            },
+            {
+              "label": "Iterations",
+              "value": "256"
+            },
+            {
+              "label": "Largest violation",
+              "value": "0.0e+00"
+            }
+          ],
+          "examples": [
+            {
+              "name": "C: upgrade winner",
+              "values": {
+                "Decision": "$35 Room Upgrade",
+                "Acceptance probability": "51%",
+                "Expected subsidy": "$17.92",
+                "Expected net margin": "$92.38",
+                "CRM payload": "row sent"
+              }
+            },
+            {
+              "name": "D: other-offer winner",
+              "values": {
+                "Decision": "2,500 Bonus Loyalty Points",
+                "Acceptance probability": "46%",
+                "Expected subsidy": "$9.15",
+                "Expected net margin": "$44.44",
+                "CRM payload": "row sent"
+              }
+            },
+            {
+              "name": "E: Sure Thing, no offer",
+              "values": {
+                "Decision": "No Offer",
+                "Acceptance probability": "77%",
+                "Expected subsidy": "$0.00",
+                "Expected net margin": "$0.00",
+                "CRM payload": "not sent"
+              }
+            }
+          ]
+        },
+        {
+          "key": "offer_truth",
+          "title": "5 · Scored on ground truth",
+          "what": "The synthetic truth grades the decision against targeting the most likely bookers.",
+          "metrics": [
+            {
+              "label": "Sure Things targeted: optimised / naive",
+              "value": "31 / 9,415"
+            },
+            {
+              "label": "Subsidy on Sure Things: optimised / naive",
+              "value": "$495 / $195,340"
+            },
+            {
+              "label": "True incremental margin: optimised / naive",
+              "value": "$885,308 / -$280,749"
+            },
+            {
+              "label": "Upgrade overbooking probability",
+              "value": "13%"
+            }
+          ],
+          "examples": [
+            {
+              "name": "C: upgrade winner",
+              "values": {
+                "True margin of the decision": "$56.55",
+                "Naive rule would pick (most likely accepted)": "$35 Room Upgrade",
+                "True margin of that offer, if sent": "$56.55"
+              }
+            },
+            {
+              "name": "D: other-offer winner",
+              "values": {
+                "True margin of the decision": "$38.03",
+                "Naive rule would pick (most likely accepted)": "20% Spa & Dining Credit",
+                "True margin of that offer, if sent": "$45.14"
+              }
+            },
+            {
+              "name": "E: Sure Thing, no offer",
+              "values": {
+                "True margin of the decision": "$0.00",
+                "Naive rule would pick (most likely accepted)": "2,500 Bonus Loyalty Points",
+                "True margin of that offer, if sent": "-$18.26"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "overall",
+      "title": "Flow 3 · Closed loop and overall results",
+      "stages": [
+        {
+          "key": "loop",
+          "title": "Closed loop",
+          "what": "Ad-driven bookings remove upgrade rooms; upgrade shadow prices lower the value of a new booking.",
+          "metrics": [
+            {
+              "label": "Rounds",
+              "value": "3"
+            },
+            {
+              "label": "Converged",
+              "value": "yes"
+            },
+            {
+              "label": "Spend change in last round",
+              "value": "0.22%"
+            },
+            {
+              "label": "New room-nights",
+              "value": "10,883"
+            }
+          ],
+          "examples": [
+            {
+              "name": "A: sold-out night",
+              "values": {
+                "Net rate → value of a new booking": "$356.50 → $353.89",
+                "Deluxe upgrade rooms: before → after ad bookings": "5 → 5.0",
+                "Deluxe upgrade shadow price": "$0.56",
+                "Oceanfront Suite upgrade rooms: before → after ad bookings": "2 → 2.0",
+                "Oceanfront Suite upgrade shadow price": "$31.19"
+              }
+            },
+            {
+              "name": "B: quiet night",
+              "values": {
+                "Net rate → value of a new booking": "$257.62 → $257.62",
+                "Deluxe upgrade rooms: before → after ad bookings": "7 → 5.0",
+                "Deluxe upgrade shadow price": "$0.00",
+                "Oceanfront Suite upgrade rooms: before → after ad bookings": "3 → 2.0",
+                "Oceanfront Suite upgrade shadow price": "$0.00"
+              }
+            }
+          ]
+        },
+        {
+          "key": "overall",
+          "title": "Overall results",
+          "what": "Whole horizon, model estimates on synthetic data. The historical plan is scored on the same fitted curves. It spends more than the optimised plan, so compare revenue at equal spend too.",
+          "metrics": [
+            {
+              "label": "Media spend: historical → optimised",
+              "value": "$953k → $650k"
+            },
+            {
+              "label": "Revenue: historical plan → optimised",
+              "value": "$4.14M → $3.88M"
+            },
+            {
+              "label": "Revenue at equal spend: historical mix → optimised",
+              "value": "$3.55M → $3.88M"
+            },
+            {
+              "label": "ROAS: historical → optimised",
+              "value": "4.34× → 5.97×"
+            },
+            {
+              "label": "Net contribution after marginal cost and spend",
+              "value": "$2,564,505"
+            },
+            {
+              "label": "Offer margin lift (model)",
+              "value": "$1,026,166"
+            },
+            {
+              "label": "Offer margin (ground truth): optimised / naive",
+              "value": "$885k / -$281k"
+            },
+            {
+              "label": "Largest constraint violation",
+              "value": "1.6e-05"
+            },
+            {
+              "label": "Solve time: NLP / offer LP",
+              "value": "1.40 s / 0.06 s"
+            },
+            {
+              "label": "GPU speedup at this size: NLP / LP",
+              "value": "0.20× / 45.22×"
+            }
+          ],
+          "examples": [
+            {
+              "name": "A: sold-out night",
+              "values": {
+                "Spend: historical → optimised": "$2,199 → $220",
+                "Revenue: historical mix at the optimised budget": "$0",
+                "Revenue: historical → optimised": "$0 → $0"
+              }
+            },
+            {
+              "name": "B: quiet night",
+              "values": {
+                "Spend: historical → optimised": "$2,111 → $528",
+                "Revenue: historical mix at the optimised budget": "$3,865",
+                "Revenue: historical → optimised": "$4,562 → $2,468"
+              }
+            },
+            {
+              "name": "C: upgrade winner",
+              "values": {
+                "Offer": "$35 Room Upgrade",
+                "Expected net margin": "$92.38"
+              }
+            },
+            {
+              "name": "D: other-offer winner",
+              "values": {
+                "Offer": "2,500 Bonus Loyalty Points",
+                "Expected net margin": "$44.44"
+              }
+            },
+            {
+              "name": "E: Sure Thing, no offer",
+              "values": {
+                "Offer": "No Offer",
+                "Expected net margin": "$0.00"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
