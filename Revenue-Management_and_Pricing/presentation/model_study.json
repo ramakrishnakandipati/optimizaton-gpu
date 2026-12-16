@@ -1,0 +1,290 @@
+{
+  "leaderboard": [
+    {
+      "model": "xgboost_monotonic",
+      "wape": 0.40905549479572106,
+      "rmse": 1.8535012180895807,
+      "poisson_deviance": 1.1052351621862218,
+      "train_seconds": 4.9
+    },
+    {
+      "model": "pytorch_monotonic_nn",
+      "wape": 0.3991792567972863,
+      "rmse": 1.7995666831782766,
+      "poisson_deviance": 1.0707932509161877,
+      "train_seconds": 6.4
+    },
+    {
+      "model": "causal_dml",
+      "wape": 0.4082303402076467,
+      "rmse": 1.831467407462521,
+      "poisson_deviance": 1.093812058103437,
+      "train_seconds": 2.54
+    }
+  ],
+  "flow_models": [
+    {
+      "demand_model": "pytorch_monotonic_nn",
+      "bid_prices": "RLP",
+      "pricing": "NLP",
+      "mean_elasticity": 1.677359700202942,
+      "mean_bid": 78.11515094346493,
+      "revpar_lift_true": 3.9690575311082332,
+      "revpar_lift_model": 4.817321258803298,
+      "adr_lift_true": -1.0946146002866586,
+      "occ_change_true": 4.3025138720718665,
+      "converged": true,
+      "seconds": 7.576969943998847
+    },
+    {
+      "demand_model": "pytorch_monotonic_nn",
+      "bid_prices": "RLP",
+      "pricing": "QP",
+      "mean_elasticity": 1.677359700202942,
+      "mean_bid": 78.11515094346493,
+      "revpar_lift_true": 3.987202119947275,
+      "revpar_lift_model": 4.430935117176604,
+      "adr_lift_true": -2.0156337913604716,
+      "occ_change_true": 5.148447936183242,
+      "converged": true,
+      "seconds": 4.834894460000214
+    },
+    {
+      "demand_model": "pytorch_monotonic_nn",
+      "bid_prices": "DLP",
+      "pricing": "NLP",
+      "mean_elasticity": 1.677359700202942,
+      "mean_bid": 38.239649511291816,
+      "revpar_lift_true": 4.090877427394046,
+      "revpar_lift_model": 4.907543242297585,
+      "adr_lift_true": -1.1212283117446709,
+      "occ_change_true": 4.429827308227729,
+      "converged": true,
+      "seconds": 4.869550878996961
+    },
+    {
+      "demand_model": "pytorch_monotonic_nn",
+      "bid_prices": "DLP",
+      "pricing": "QP",
+      "mean_elasticity": 1.677359700202942,
+      "mean_bid": 38.239649511291816,
+      "revpar_lift_true": 4.108514281373776,
+      "revpar_lift_model": 4.556820396628014,
+      "adr_lift_true": -2.2902286839535657,
+      "occ_change_true": 5.5034282571714055,
+      "converged": true,
+      "seconds": 4.361867165003787
+    },
+    {
+      "demand_model": "causal_dml",
+      "bid_prices": "RLP",
+      "pricing": "NLP",
+      "mean_elasticity": 1.7339300963343118,
+      "mean_bid": 84.26070816109537,
+      "revpar_lift_true": 3.6108036004008914,
+      "revpar_lift_model": 4.293566711544061,
+      "adr_lift_true": -1.1517437990458235,
+      "occ_change_true": 4.048992197766044,
+      "converged": true,
+      "seconds": 5.781112669996219
+    },
+    {
+      "demand_model": "causal_dml",
+      "bid_prices": "RLP",
+      "pricing": "QP",
+      "mean_elasticity": 1.7339300963343118,
+      "mean_bid": 84.26070816109537,
+      "revpar_lift_true": 3.7068151887924117,
+      "revpar_lift_model": 3.9907193207409097,
+      "adr_lift_true": -2.270921453564978,
+      "occ_change_true": 5.140313595111534,
+      "converged": true,
+      "seconds": 4.831516438003746
+    },
+    {
+      "demand_model": "causal_dml",
+      "bid_prices": "DLP",
+      "pricing": "NLP",
+      "mean_elasticity": 1.7339300963343118,
+      "mean_bid": 43.09980538572448,
+      "revpar_lift_true": 3.8738213483186845,
+      "revpar_lift_model": 4.546634103529623,
+      "adr_lift_true": -1.3587931999671898,
+      "occ_change_true": 4.457968635010601,
+      "converged": true,
+      "seconds": 2.6204321890108986
+    },
+    {
+      "demand_model": "causal_dml",
+      "bid_prices": "DLP",
+      "pricing": "QP",
+      "mean_elasticity": 1.7339300963343118,
+      "mean_bid": 43.09980538572448,
+      "revpar_lift_true": 3.8792254324955033,
+      "revpar_lift_model": 4.044538412202803,
+      "adr_lift_true": -2.5841763900801062,
+      "occ_change_true": 5.575814165012494,
+      "converged": true,
+      "seconds": 4.777490458000102
+    },
+    {
+      "demand_model": "xgboost_monotonic",
+      "bid_prices": "RLP",
+      "pricing": "NLP",
+      "mean_elasticity": 1.5664631497522434,
+      "mean_bid": 78.33224702638718,
+      "revpar_lift_true": 2.9166798511561787,
+      "revpar_lift_model": 4.108087264381033,
+      "adr_lift_true": -1.1549725203020444,
+      "occ_change_true": 3.4615596008902183,
+      "converged": true,
+      "seconds": 4.145392350998009
+    },
+    {
+      "demand_model": "xgboost_monotonic",
+      "bid_prices": "RLP",
+      "pricing": "QP",
+      "mean_elasticity": 1.5664631497522434,
+      "mean_bid": 78.33224702638718,
+      "revpar_lift_true": 3.397861055984319,
+      "revpar_lift_model": 4.000705281437811,
+      "adr_lift_true": -2.1289871703935925,
+      "occ_change_true": 4.745471878782192,
+      "converged": true,
+      "seconds": 3.432530100006261
+    },
+    {
+      "demand_model": "xgboost_monotonic",
+      "bid_prices": "DLP",
+      "pricing": "NLP",
+      "mean_elasticity": 1.5664631497522434,
+      "mean_bid": 36.834328252911696,
+      "revpar_lift_true": 3.6477548741782773,
+      "revpar_lift_model": 4.491296712606063,
+      "adr_lift_true": -1.4756177992907071,
+      "occ_change_true": 4.3698665619921755,
+      "converged": true,
+      "seconds": 5.942316743996344
+    },
+    {
+      "demand_model": "xgboost_monotonic",
+      "bid_prices": "DLP",
+      "pricing": "QP",
+      "mean_elasticity": 1.5664631497522434,
+      "mean_bid": 36.834328252911696,
+      "revpar_lift_true": 3.817040104160796,
+      "revpar_lift_model": 4.13890082905537,
+      "adr_lift_true": -2.567600687346483,
+      "occ_change_true": 5.506669595547042,
+      "converged": true,
+      "seconds": 4.913424090002081
+    }
+  ],
+  "solvers": {
+    "dlp": [
+      {
+        "solver": "cuopt",
+        "objective": 3920267.1343646925,
+        "seconds": 0.2957013129926054,
+        "mean_bid": 38.239649511291816,
+        "nights_priced": 0.13333333333333333
+      },
+      {
+        "solver": "cupdlpx",
+        "objective": 3920277.783250308,
+        "seconds": 0.33354316600889433,
+        "mean_bid": 37.2676565539352,
+        "nights_priced": 0.1361111111111111
+      },
+      {
+        "solver": "highs",
+        "objective": 3920267.134364693,
+        "seconds": 0.0790826940065017,
+        "mean_bid": 38.23964951129181,
+        "nights_priced": 0.13333333333333333
+      }
+    ],
+    "network": [
+      {
+        "model": "DLP (mean demand)",
+        "objective": 3920267.1343646925,
+        "seconds": 0.2855981930042617,
+        "mean_bid": 38.239649511291816,
+        "nights_priced": 0.13333333333333333
+      },
+      {
+        "model": "RLP (500 scenarios)",
+        "objective": 3801216.1336792842,
+        "seconds": 5.224096392004867,
+        "mean_bid": 78.11515095991793,
+        "nights_priced": 1.0
+      },
+      {
+        "model": "MILP (integer rooms)",
+        "objective": 3875650.2043893244,
+        "seconds": 1.1353547100006836,
+        "mean_bid": null,
+        "nights_priced": null
+      }
+    ],
+    "qp": [
+      {
+        "solver": "PyTorch CUDA (ours)",
+        "objective": 2466934.822744991,
+        "seconds": 5.138017434001085
+      },
+      {
+        "solver": "OSQP (CPU)",
+        "objective": 2467891.4350356613,
+        "seconds": 0.6715101879963186
+      },
+      {
+        "solver": "cuOpt QP (GPU)",
+        "objective": 2467896.2051346484,
+        "seconds": 0.8961221630015643
+      }
+    ]
+  },
+  "scenarios": {
+    "overbooking": [
+      {
+        "pct": 0.0,
+        "revenue": 3679784.214440607,
+        "mean_bid": 104.27947222222222
+      },
+      {
+        "pct": 0.1,
+        "revenue": 3801216.1336837057,
+        "mean_bid": 78.1151388888889
+      },
+      {
+        "pct": 0.2,
+        "revenue": 3834835.59176177,
+        "mean_bid": 69.25930555555556
+      }
+    ],
+    "smoothing": [
+      {
+        "delta": 20,
+        "revpar_lift": 0.8845073154222005,
+        "smoothing_cells": 106,
+        "capacity_cells": 5,
+        "converged": true
+      },
+      {
+        "delta": 40,
+        "revpar_lift": 3.9690759669567255,
+        "smoothing_cells": 56,
+        "capacity_cells": 5,
+        "converged": true
+      },
+      {
+        "delta": 150,
+        "revpar_lift": 6.189326720119737,
+        "smoothing_cells": 8,
+        "capacity_cells": 4,
+        "converged": true
+      }
+    ]
+  }
+}
