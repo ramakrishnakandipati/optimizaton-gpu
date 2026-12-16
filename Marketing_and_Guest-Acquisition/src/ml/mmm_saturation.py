@@ -71,9 +71,16 @@ def fit(ds, cfg: dict) -> MMMFit:
     powers = torch.arange(lags, device=device, dtype=torch.float32)
     var = y.var(dim=(1, 2))
 
+    # optional restrictions, used to compare simpler response models
+    fixed_lam, fixed_gam = opt_cfg.get("fixed_adstock"), opt_cfg.get("fixed_gamma")
+
+    def shapes():
+        lam = torch.sigmoid(z_lam) if fixed_lam is None else torch.full_like(z_lam, fixed_lam)
+        gam = 0.5 + 0.5 * torch.sigmoid(z_gam) if fixed_gam is None else torch.full_like(z_gam, fixed_gam)
+        return lam, gam
+
     def predict():
-        lam = torch.sigmoid(z_lam)
-        gam = 0.5 + 0.5 * torch.sigmoid(z_gam)
+        lam, gam = shapes()
         kap = torch.exp(z_kap) * scale
         decay = lam[..., None] ** powers                          # (K, C, lags)
         a = torch.einsum("cptk,sck->scpt", lagged, decay)
@@ -95,8 +102,7 @@ def fit(ds, cfg: dict) -> MMMFit:
         per = ((predict() - y) ** 2).mean((2, 3)) / var
         best = per.argmin(0)                                      # best start per channel
         idx = torch.arange(C, device=device)
-        lam = torch.sigmoid(z_lam)[best, idx]
-        gam = 0.5 + 0.5 * torch.sigmoid(z_gam)[best, idx]
+        lam, gam = (v[best, idx] for v in shapes())
         kap = torch.exp(z_kap)[best, idx] * scale
         alpha = torch.exp(z_alp)[best, idx]
         decay = lam[:, None] ** powers

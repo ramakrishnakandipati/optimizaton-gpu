@@ -1,0 +1,985 @@
+{
+  "generated": "2026-12-15",
+  "hardware": {
+    "cuda_available": true,
+    "device": "cuda",
+    "gpu_name": "NVIDIA GeForce RTX 3090",
+    "cuda_version": "12.9",
+    "vram_total_gb": 25.77,
+    "vram_free_gb": 23.73,
+    "libraries": {
+      "torch": "2.13.0+cu129",
+      "cupy": "14.2.0",
+      "cuopt": "26.10.1",
+      "xgboost": "3.3.0",
+      "scipy": "1.18.1"
+    },
+    "active_backends": {
+      "mmm": "torch-cuda",
+      "uplift": "xgboost-cuda",
+      "nlp": "torch-cuda augmented Lagrangian",
+      "lp": "torch-cuda PDHG"
+    },
+    "last_used": {
+      "mmm.fit": "torch-cuda",
+      "uplift.fit": "xgboost-cuda",
+      "nlp": "torch-cuda",
+      "lp": "torch-cuda PDHG"
+    },
+    "fallbacks": []
+  },
+  "scale": {
+    "properties": 5,
+    "stay_nights": 90,
+    "channels": 4,
+    "guests": 50000
+  },
+  "training": {
+    "mmm": {
+      "device": "cuda",
+      "seconds": 3.5187235299999884,
+      "loss_curve": [
+        0.17423325777053833,
+        0.08706635236740112,
+        0.08362212777137756,
+        0.08339642733335495,
+        0.08334660530090332,
+        0.0833289846777916,
+        0.08331885188817978,
+        0.08331360667943954,
+        0.08331052958965302,
+        0.0833078995347023,
+        0.08330559730529785,
+        0.0833035260438919,
+        0.08330167084932327,
+        0.08329902589321136,
+        0.08329576253890991,
+        0.08329339325428009,
+        0.0832916647195816,
+        0.08329040557146072,
+        0.08328947424888611,
+        0.08328880369663239,
+        0.08328831195831299,
+        0.08328794687986374,
+        0.08328767865896225,
+        0.08328749239444733,
+        0.08328733593225479,
+        0.08328722417354584,
+        0.08328714966773987,
+        0.08328709006309509,
+        0.08328704535961151,
+        0.08328701555728912,
+        0.08328698575496674,
+        0.08328697085380554,
+        0.08328695595264435,
+        0.08328694105148315,
+        0.08328693360090256,
+        0.08328692615032196,
+        0.08328691869974136,
+        0.08328691124916077,
+        0.08328691869974136,
+        0.08328691124916077,
+        0.08328691124916077,
+        0.08328691124916077,
+        0.08328691124916077,
+        0.08328690379858017,
+        0.08328691124916077,
+        0.08328690379858017,
+        0.08328690379858017,
+        0.08328689634799957,
+        0.08328689634799957,
+        0.08328690379858017,
+        0.08328689634799957,
+        0.08328690379858017,
+        0.08328690379858017,
+        0.08328690379858017,
+        0.08328690379858017,
+        0.08328690379858017,
+        0.08328689634799957,
+        0.08328689634799957,
+        0.08328690379858017,
+        0.08328690379858017
+      ],
+      "parameters": [
+        {
+          "channel": "Google Hotel Ads",
+          "adstock": 0.3575074374675751,
+          "gamma": 0.8456524610519409,
+          "kappa": 930.8380737304688,
+          "alpha_mean": 18.80681800842285,
+          "r2": 0.957594208419323,
+          "true_adstock": 0.35,
+          "true_gamma": 0.85,
+          "true_kappa": 900
+        },
+        {
+          "channel": "TripAdvisor",
+          "adstock": 0.4664553999900818,
+          "gamma": 0.7519396543502808,
+          "kappa": 801.767822265625,
+          "alpha_mean": 11.334422779083251,
+          "r2": 0.9270829111337662,
+          "true_adstock": 0.45,
+          "true_gamma": 0.75,
+          "true_kappa": 700
+        },
+        {
+          "channel": "Trivago",
+          "adstock": 0.31880977749824524,
+          "gamma": 0.6332780122756958,
+          "kappa": 943.9301147460938,
+          "alpha_mean": 10.646008396148682,
+          "r2": 0.8673913031816483,
+          "true_adstock": 0.3,
+          "true_gamma": 0.7,
+          "true_kappa": 600
+        },
+        {
+          "channel": "Paid Social",
+          "adstock": 0.6593132019042969,
+          "gamma": 0.9457736611366272,
+          "kappa": 1607.034912109375,
+          "alpha_mean": 12.136913871765136,
+          "r2": 0.9147839769721031,
+          "true_adstock": 0.65,
+          "true_gamma": 0.95,
+          "true_kappa": 1400
+        }
+      ]
+    },
+    "uplift": {
+      "device": "cuda",
+      "seconds": 3.2989324130003297,
+      "metrics": [
+        {
+          "offer": "$35 Room Upgrade",
+          "pehe": 0.0428696497460507,
+          "true_tau_sd": 0.10760084499177401,
+          "corr_with_truth": 0.9328478359871313,
+          "qini": 0.016724683277939686,
+          "qini_oracle": 0.015700853500455397
+        },
+        {
+          "offer": "20% Spa & Dining Credit",
+          "pehe": 0.04579660040512034,
+          "true_tau_sd": 0.1008081154078893,
+          "corr_with_truth": 0.9161900856604631,
+          "qini": 0.013651565025058965,
+          "qini_oracle": 0.014634580277477164
+        },
+        {
+          "offer": "2,500 Bonus Loyalty Points",
+          "pehe": 0.038147963534214756,
+          "true_tau_sd": 0.0640653619759539,
+          "corr_with_truth": 0.8567350824652099,
+          "qini": 0.010515872785126341,
+          "qini_oracle": 0.011917146249750191
+        }
+      ]
+    }
+  },
+  "kpis": {
+    "incremental_room_revenue": 3880135.4305226933,
+    "incremental_net_contribution": 2564505.344891346,
+    "media_spend": 650000.0,
+    "blended_roas": 5.969439123881067,
+    "offer_margin_lift": 1026166.4347376551,
+    "cannibalization_savings": 194844.7323588087,
+    "gpu_speedup": 2.4112707895527072,
+    "gpu_speedup_nlp": 0.19072904725891723,
+    "gpu_speedup_lp": 49.902044791732976
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "media_revenue": 3938853.1247420516,
+      "spend": 649999.9909233795,
+      "new_room_nights": 10882.996152654254,
+      "offer_margin": 1025912.9474475449,
+      "mean_upgrade_price": 18.961735769248993,
+      "max_single_cell_price_change": 357.1429659011644,
+      "spend_change": null
+    },
+    {
+      "round": 2,
+      "media_revenue": 3879922.374365623,
+      "spend": 649999.9682971158,
+      "new_room_nights": 10883.335438012371,
+      "offer_margin": 1026442.0193083177,
+      "mean_upgrade_price": 18.84813835215924,
+      "max_single_cell_price_change": 158.1483213324903,
+      "spend_change": 0.0332852201826788
+    },
+    {
+      "round": 3,
+      "media_revenue": 3880135.4305226933,
+      "spend": 650000.0,
+      "new_room_nights": 10883.361310926699,
+      "offer_margin": 1026166.4347376551,
+      "mean_upgrade_price": 18.941664195049714,
+      "max_single_cell_price_change": 79.18953629062037,
+      "spend_change": 0.0021663524128407506
+    }
+  ],
+  "converged": true,
+  "solve": {
+    "nlp": {
+      "backend": "torch-cuda",
+      "iterations": 322,
+      "solve_seconds": 1.4020523899998807,
+      "kkt_residual": 7.038704379629113e-05,
+      "violation": {
+        "budget": 9.095217638577405e-09,
+        "occupancy": 7.105427357601002e-15,
+        "served_vs_response": 4.1802669546342486e-05,
+        "roas": 0.0,
+        "pacing": 7.105427357601002e-15
+      },
+      "n_variables": 2250,
+      "status": "optimal"
+    },
+    "lp": {
+      "backend": "torch-cuda PDHG",
+      "iterations": 256,
+      "solve_seconds": 0.13577091899969673,
+      "rounding_seconds": 0.023764259000017773,
+      "integrality_gap": 0.0044417817204111245,
+      "violation": {
+        "contact": 0.0,
+        "upgrade_capacity": 0.0,
+        "budget": 0.0
+      },
+      "n_variables": 150000,
+      "n_positive_margin": 86325,
+      "status": "optimal",
+      "lp_bound": 1030744.7780512122,
+      "margin_lift": 1026166.4347376551
+    }
+  },
+  "audit": {
+    "optimised": {
+      "offers": 19511,
+      "sure_things_targeted": 31,
+      "persuadables_targeted": 16610,
+      "lost_causes_targeted": 2870,
+      "subsidy": 191761.31234362244,
+      "subsidy_on_sure_things": 494.8764728475246,
+      "true_incremental_margin": 885308.055222376,
+      "max_violation": 0.0
+    },
+    "naive_propensity": {
+      "offers": 9639,
+      "sure_things_targeted": 9415,
+      "persuadables_targeted": 1,
+      "lost_causes_targeted": 223,
+      "subsidy": 195344.5819226285,
+      "subsidy_on_sure_things": 195339.60883165622,
+      "true_incremental_margin": -280749.1599226285,
+      "max_violation": 0.0
+    },
+    "sure_things_excluded_vs_naive": 9384,
+    "sure_things_total": 15228,
+    "cannibalization_savings": 194844.7323588087,
+    "incremental_margin_lift": 1166057.2151450044,
+    "upgrade_overbooking_probability": 0.12608695652173912
+  },
+  "media_models": [
+    {
+      "model": "Adstock + Hill (used)",
+      "history_r2": 0.9167130999267101,
+      "response_error": 0.0042643799416594115,
+      "predicted_revenue": 3938853.1247420516,
+      "status": "optimal",
+      "seconds": 1.1981729400004042,
+      "spend": 649999.9909233795,
+      "true_revenue": 3956566.887620981,
+      "true_roas": 6.087026065954778,
+      "true_net": 2637911.109600208,
+      "true_room_nights": 10932.027376157248
+    },
+    {
+      "model": "Hill, no carry-over",
+      "history_r2": 0.8644743543118238,
+      "response_error": 0.003035442301975656,
+      "predicted_revenue": 4043217.880801854,
+      "status": "optimal",
+      "seconds": 0.7205575429998134,
+      "spend": 650000.0,
+      "true_revenue": 3914300.432544899,
+      "true_roas": 6.022000665453691,
+      "true_net": 2602377.7112139002,
+      "true_room_nights": 10829.57612346659
+    },
+    {
+      "model": "Adstock + simple saturation (\u03b3 = 1)",
+      "history_r2": 0.9136095372959971,
+      "response_error": 0.007292549286639048,
+      "predicted_revenue": 3962604.6535180733,
+      "status": "optimal",
+      "seconds": 1.1928912310004307,
+      "spend": 650000.0,
+      "true_revenue": 3954870.4735814403,
+      "true_roas": 6.084416113202216,
+      "true_net": 2636446.12026963,
+      "true_room_nights": 10938.428474443333
+    },
+    {
+      "model": "True curves (upper bound)",
+      "history_r2": 1.0,
+      "response_error": 0.0,
+      "predicted_revenue": 3957966.6650563227,
+      "status": "optimal",
+      "seconds": 1.303964215000633,
+      "spend": 650000.0000000001,
+      "true_revenue": 3957966.7063597813,
+      "true_roas": 6.089179548245816,
+      "true_net": 2639041.010155454,
+      "true_room_nights": 10939.231718175812
+    },
+    {
+      "model": "Historical mix at the same budget (no model)",
+      "spend": 650000.0,
+      "true_revenue": 3630799.1316763097,
+      "true_roas": 5.585844817963554,
+      "true_net": 2366492.005022761,
+      "true_room_nights": 10143.3352941053
+    },
+    {
+      "model": "Even split (no model)",
+      "spend": 650000.0000000001,
+      "true_revenue": 3546692.571759343,
+      "true_roas": 5.456450110398989,
+      "true_net": 2296837.1053179232,
+      "true_room_nights": 9893.848756991974
+    }
+  ],
+  "uplift_models": [
+    {
+      "model": "X-learner (used)",
+      "pehe": 0.042388687955723564,
+      "correlation": 0.901924334704268,
+      "model_margin": 1071602.4613730062,
+      "true_incremental_margin": 933374.4195960672,
+      "offers": 18888,
+      "sure_things_targeted": 29,
+      "subsidy_on_sure_things": 464.57166306011794,
+      "qini": 0.013630707029374996
+    },
+    {
+      "model": "T-learner",
+      "pehe": 0.05224821238879289,
+      "correlation": 0.8717727443945927,
+      "model_margin": 1138964.019025087,
+      "true_incremental_margin": 898999.866239614,
+      "offers": 18034,
+      "sure_things_targeted": 69,
+      "subsidy_on_sure_things": 1046.2673317882522,
+      "qini": 0.01250586323592722
+    },
+    {
+      "model": "S-learner",
+      "pehe": 0.03534637413948067,
+      "correlation": 0.9502917409494968,
+      "model_margin": 806748.1844845746,
+      "true_incremental_margin": 1026868.8352413776,
+      "offers": 17222,
+      "sure_things_targeted": 2,
+      "subsidy_on_sure_things": 29.711849429796615,
+      "qini": 0.013956854039062855
+    },
+    {
+      "model": "True uplift (upper bound)",
+      "pehe": 0.0,
+      "correlation": 1.0,
+      "model_margin": 1041474.8585760389,
+      "true_incremental_margin": 1039662.6793432691,
+      "offers": 15878,
+      "sure_things_targeted": 0,
+      "subsidy_on_sure_things": 0.0,
+      "qini": 0.014084193342560917
+    },
+    {
+      "model": "Propensity targeting (no uplift model)",
+      "true_incremental_margin": -283095.21254529327,
+      "offers": 9318,
+      "sure_things_targeted": 9093,
+      "subsidy_on_sure_things": 194327.64660135438
+    }
+  ],
+  "combinations": [
+    {
+      "media_model": "Adstock + Hill (used)",
+      "uplift_model": "X-learner (used)",
+      "rounds": 3,
+      "converged": true,
+      "spend": 650000.0,
+      "true_revenue": 3956445.883049596,
+      "true_roas": 6.086839820076301,
+      "true_net": 2637804.766860837,
+      "true_room_nights": 10932.592178799487,
+      "offer_true_margin": 885308.055222376,
+      "total_true_value": 3523112.8220832134
+    },
+    {
+      "media_model": "Adstock + Hill (used)",
+      "uplift_model": "T-learner",
+      "rounds": 3,
+      "converged": true,
+      "spend": 650000.0,
+      "true_revenue": 3956406.4796112995,
+      "true_roas": 6.086779199401999,
+      "true_net": 2637774.1926262565,
+      "true_room_nights": 10932.532955881248,
+      "offer_true_margin": 852452.5156890189,
+      "total_true_value": 3490226.7083152756
+    },
+    {
+      "media_model": "Adstock + Hill (used)",
+      "uplift_model": "S-learner",
+      "rounds": 3,
+      "converged": true,
+      "spend": 649999.9944426953,
+      "true_revenue": 3956509.652049047,
+      "true_roas": 6.086937978270794,
+      "true_net": 2637862.018795228,
+      "true_room_nights": 10932.659688941534,
+      "offer_true_margin": 974764.8467143073,
+      "total_true_value": 3612626.865509535
+    },
+    {
+      "media_model": "Hill, no carry-over",
+      "uplift_model": "X-learner (used)",
+      "rounds": 3,
+      "converged": true,
+      "spend": 649999.9995888644,
+      "true_revenue": 3914099.9294711,
+      "true_roas": 6.021692202995126,
+      "true_net": 2602208.116712556,
+      "true_room_nights": 10829.514800902944,
+      "offer_true_margin": 883591.7820939563,
+      "total_true_value": 3485799.8988065124
+    },
+    {
+      "media_model": "Hill, no carry-over",
+      "uplift_model": "T-learner",
+      "rounds": 3,
+      "converged": true,
+      "spend": 650000.0,
+      "true_revenue": 3914126.679476538,
+      "true_roas": 6.021733353040828,
+      "true_net": 2602229.2553456225,
+      "true_room_nights": 10829.673135119428,
+      "offer_true_margin": 851095.0231656474,
+      "total_true_value": 3453324.27851127
+    },
+    {
+      "media_model": "Hill, no carry-over",
+      "uplift_model": "S-learner",
+      "rounds": 3,
+      "converged": true,
+      "spend": 649999.991251649,
+      "true_revenue": 3914271.4935254324,
+      "true_roas": 6.021956224934799,
+      "true_net": 2602351.78383477,
+      "true_room_nights": 10829.976695490259,
+      "offer_true_margin": 973798.1815672382,
+      "total_true_value": 3576149.965402008
+    },
+    {
+      "media_model": "Adstock + simple saturation (\u03b3 = 1)",
+      "uplift_model": "X-learner (used)",
+      "rounds": 3,
+      "converged": true,
+      "spend": 649999.9899671449,
+      "true_revenue": 3954613.602799032,
+      "true_roas": 6.084021021290974,
+      "true_net": 2636228.7255290234,
+      "true_room_nights": 10938.507892761845,
+      "offer_true_margin": 884644.3021583107,
+      "total_true_value": 3520873.027687334
+    },
+    {
+      "media_model": "Adstock + simple saturation (\u03b3 = 1)",
+      "uplift_model": "T-learner",
+      "rounds": 3,
+      "converged": true,
+      "spend": 650000.0,
+      "true_revenue": 3954551.9055553563,
+      "true_roas": 6.083926008546702,
+      "true_net": 2636180.3408861514,
+      "true_room_nights": 10938.343865169638,
+      "offer_true_margin": 852136.6328492861,
+      "total_true_value": 3488316.9737354377
+    },
+    {
+      "media_model": "Adstock + simple saturation (\u03b3 = 1)",
+      "uplift_model": "S-learner",
+      "rounds": 3,
+      "converged": true,
+      "spend": 650000.0,
+      "true_revenue": 3954693.902013329,
+      "true_roas": 6.084144464635891,
+      "true_net": 2636298.9737912305,
+      "true_room_nights": 10938.615899242552,
+      "offer_true_margin": 974395.1905920457,
+      "total_true_value": 3610694.1643832764
+    }
+  ],
+  "loop_policies": [
+    {
+      "policy": "Separate solves (no feedback)",
+      "spend": 649999.9909233795,
+      "true_revenue": 3956566.887620981,
+      "true_roas": 6.087026065954778,
+      "true_net": 2637911.109600208,
+      "true_room_nights": 10932.027376157248,
+      "offer_true_margin": 933374.4195960672,
+      "total_true_value": 3571285.529196275,
+      "excess_upgrades": 2406.624419437313
+    },
+    {
+      "policy": "One pass: media then offers",
+      "spend": 649999.9909233795,
+      "true_revenue": 3956566.887620981,
+      "true_roas": 6.087026065954778,
+      "true_net": 2637911.109600208,
+      "true_room_nights": 10932.027376157248,
+      "offer_true_margin": 884984.6143060954,
+      "total_true_value": 3522895.7239063033,
+      "excess_upgrades": 0.0
+    },
+    {
+      "policy": "Closed loop (used)",
+      "spend": 649999.9954430892,
+      "true_revenue": 3956445.819807135,
+      "true_roas": 6.086839765452802,
+      "true_net": 2637804.6931830123,
+      "true_room_nights": 10932.591863741574,
+      "offer_true_margin": 885308.055222376,
+      "total_true_value": 3523112.7484053886,
+      "excess_upgrades": 0.0
+    }
+  ],
+  "frontier": [
+    {
+      "budget": 200000.0,
+      "revenue": 2194460.4412447405,
+      "roas": 10.972302206223702,
+      "lambda_budget": 6.622298290728558,
+      "status": "optimal",
+      "true_revenue": 2213520.289180778
+    },
+    {
+      "budget": 350000.0,
+      "revenue": 2981134.3101125765,
+      "roas": 8.517526647556688,
+      "lambda_budget": 4.232797815518041,
+      "status": "optimal",
+      "true_revenue": 3004625.9273072667
+    },
+    {
+      "budget": 500000.0,
+      "revenue": 3525917.1153048365,
+      "roas": 7.051834234918564,
+      "lambda_budget": 3.1140635415637,
+      "status": "optimal",
+      "true_revenue": 3548010.50728403
+    },
+    {
+      "budget": 650000.0,
+      "revenue": 3938853.1247420516,
+      "roas": 6.059774122683571,
+      "lambda_budget": 2.4197076380548186,
+      "status": "optimal",
+      "true_revenue": 3956566.887620981
+    },
+    {
+      "budget": 900000.0,
+      "revenue": 4448822.516408013,
+      "roas": 4.9431361293422365,
+      "lambda_budget": 1.7081033830198222,
+      "status": "optimal",
+      "true_revenue": 4456304.6003340855
+    },
+    {
+      "budget": 1200000.0,
+      "revenue": 4883628.61502911,
+      "roas": 4.069690512524257,
+      "lambda_budget": 1.2121338058286346,
+      "status": "optimal",
+      "true_revenue": 4877575.151558691
+    },
+    {
+      "budget": 1600000.0,
+      "revenue": 5182214.168135697,
+      "roas": 3.49999996686745,
+      "lambda_budget": 0.0,
+      "status": "optimal",
+      "true_revenue": 5163738.545691607
+    }
+  ],
+  "benchmark": [
+    {
+      "problem": "Marketing NLP",
+      "size": 90,
+      "backend": "torch-cuda",
+      "seconds": 0.5193093850002697,
+      "objective": 227878.29729752737,
+      "status": "optimal",
+      "max_violation": 8.645150224140252e-06
+    },
+    {
+      "problem": "Marketing NLP",
+      "size": 90,
+      "backend": "torch-cpu",
+      "seconds": 0.08678449099988939,
+      "objective": 227878.18212781078,
+      "status": "optimal",
+      "max_violation": 7.105427357601002e-15
+    },
+    {
+      "problem": "Marketing NLP",
+      "size": 90,
+      "backend": "scipy-trust-constr",
+      "seconds": 0.06022529999972903,
+      "objective": 227870.33345424922,
+      "status": "optimal",
+      "max_violation": 0.0
+    },
+    {
+      "problem": "Marketing NLP",
+      "size": 450,
+      "backend": "torch-cuda",
+      "seconds": 0.8303588630005834,
+      "objective": 1103562.2143713792,
+      "status": "optimal",
+      "max_violation": 9.064646782519503e-06
+    },
+    {
+      "problem": "Marketing NLP",
+      "size": 450,
+      "backend": "torch-cpu",
+      "seconds": 0.163671278000038,
+      "objective": 1103562.3631962219,
+      "status": "optimal",
+      "max_violation": 7.455902043318474e-06
+    },
+    {
+      "problem": "Marketing NLP",
+      "size": 450,
+      "backend": "scipy-trust-constr",
+      "seconds": 78.70203402700008,
+      "objective": 144845.5837391942,
+      "status": "not_converged",
+      "max_violation": 0.4408439846786429
+    },
+    {
+      "problem": "Marketing NLP",
+      "size": 2250,
+      "backend": "torch-cuda",
+      "seconds": 1.3051780690002488,
+      "objective": 3938853.1247420516,
+      "status": "optimal",
+      "max_violation": 3.141236818038351e-05
+    },
+    {
+      "problem": "Marketing NLP",
+      "size": 2250,
+      "backend": "torch-cpu",
+      "seconds": 0.5391026209999836,
+      "objective": 3938853.3334224974,
+      "status": "optimal",
+      "max_violation": 5.592924672725985e-06
+    },
+    {
+      "problem": "Marketing NLP",
+      "size": 2250,
+      "backend": "scipy-trust-constr",
+      "seconds": 11.472163684999941,
+      "objective": 3937691.097003534,
+      "status": "optimal",
+      "max_violation": 0.0
+    },
+    {
+      "problem": "Marketing NLP",
+      "size": 9000,
+      "backend": "torch-cuda",
+      "seconds": 1.3611487529997248,
+      "objective": 15755412.69651363,
+      "status": "optimal",
+      "max_violation": 1.3542907474572985e-05
+    },
+    {
+      "problem": "Marketing NLP",
+      "size": 9000,
+      "backend": "torch-cpu",
+      "seconds": 0.7704088759992374,
+      "objective": 15755412.862128027,
+      "status": "optimal",
+      "max_violation": 1.3500692830348271e-05
+    },
+    {
+      "problem": "Marketing NLP",
+      "size": 36000,
+      "backend": "torch-cuda",
+      "seconds": 1.503234286999941,
+      "objective": 63021652.18389656,
+      "status": "optimal",
+      "max_violation": 2.495498620902481e-05
+    },
+    {
+      "problem": "Marketing NLP",
+      "size": 36000,
+      "backend": "torch-cpu",
+      "seconds": 2.3592592929999228,
+      "objective": 63021651.55136053,
+      "status": "optimal",
+      "max_violation": 2.840127118375335e-05
+    },
+    {
+      "problem": "Marketing NLP",
+      "size": 144000,
+      "backend": "torch-cuda",
+      "seconds": 3.9979091159993914,
+      "objective": 252086613.40149862,
+      "status": "optimal",
+      "max_violation": 8.627555413198706e-06
+    },
+    {
+      "problem": "Marketing NLP",
+      "size": 144000,
+      "backend": "torch-cpu",
+      "seconds": 8.697516973999882,
+      "objective": 252086607.02561527,
+      "status": "optimal",
+      "max_violation": 2.0399702384210627e-05
+    },
+    {
+      "problem": "Offer LP",
+      "size": 17132,
+      "backend": "torch-cuda PDHG",
+      "seconds": 0.2863325559992518,
+      "objective": 203328.5271897392,
+      "lp_objective": 205416.34265284246,
+      "status": "optimal",
+      "max_violation": 0.0
+    },
+    {
+      "problem": "Offer LP",
+      "size": 17132,
+      "backend": "cuopt",
+      "seconds": 0.23714913300045737,
+      "objective": 203271.7953278872,
+      "lp_objective": 205416.16451871555,
+      "status": "Optimal",
+      "max_violation": 0.0
+    },
+    {
+      "problem": "Offer LP",
+      "size": 17132,
+      "backend": "scipy-highs",
+      "seconds": 0.23817363299986027,
+      "objective": 203246.29273243,
+      "lp_objective": 205421.8991250153,
+      "status": "optimal",
+      "max_violation": 0.0
+    },
+    {
+      "problem": "Offer LP",
+      "size": 86325,
+      "backend": "torch-cuda PDHG",
+      "seconds": 0.09283200199934072,
+      "objective": 1071602.4613730062,
+      "lp_objective": 1074213.4211130494,
+      "status": "optimal",
+      "max_violation": 0.0
+    },
+    {
+      "problem": "Offer LP",
+      "size": 86325,
+      "backend": "cuopt",
+      "seconds": 0.2840896719999364,
+      "objective": 1071518.3506782318,
+      "lp_objective": 1074255.158163635,
+      "status": "Optimal",
+      "max_violation": 0.0
+    },
+    {
+      "problem": "Offer LP",
+      "size": 86325,
+      "backend": "scipy-highs",
+      "seconds": 3.2974854859994593,
+      "objective": 1071541.3475672316,
+      "lp_objective": 1074277.9988234125,
+      "status": "optimal",
+      "max_violation": 0.0
+    },
+    {
+      "problem": "Offer LP",
+      "size": 344022,
+      "backend": "torch-cuda PDHG",
+      "seconds": 0.42703355499997997,
+      "objective": 4289375.100911622,
+      "lp_objective": 4291806.0254511945,
+      "status": "optimal",
+      "max_violation": 0.0
+    },
+    {
+      "problem": "Offer LP",
+      "size": 344022,
+      "backend": "cuopt",
+      "seconds": 1.0683105620000788,
+      "objective": 4289802.318311897,
+      "lp_objective": 4292161.6678642975,
+      "status": "Optimal",
+      "max_violation": 0.0
+    },
+    {
+      "problem": "Offer LP",
+      "size": 344022,
+      "backend": "scipy-highs",
+      "seconds": 51.31125379599962,
+      "objective": 4289870.64877834,
+      "lp_objective": 4292528.481919387,
+      "status": "optimal",
+      "max_violation": 0.0
+    }
+  ],
+  "scenarios": {
+    "budget": [
+      {
+        "budget": 300000,
+        "roas_min": 3.5,
+        "status": "optimal",
+        "spend": 299999.98789009964,
+        "revenue": 2755372.4754412854,
+        "roas": 9.184575288885256,
+        "lambda_budget": 4.802674446314363
+      },
+      {
+        "budget": 650000,
+        "roas_min": 3.5,
+        "status": "optimal",
+        "spend": 649999.9909233795,
+        "revenue": 3938853.1247420516,
+        "roas": 6.059774122683571,
+        "lambda_budget": 2.4197076380548186
+      },
+      {
+        "budget": 1200000,
+        "roas_min": 3.5,
+        "status": "optimal",
+        "spend": 1200000.0000000002,
+        "revenue": 4883628.61502911,
+        "roas": 4.069690512524257,
+        "lambda_budget": 1.2121338058286346
+      }
+    ],
+    "roas": [
+      {
+        "budget": 1200000,
+        "roas_min": 3.5,
+        "status": "optimal",
+        "spend": 1200000.0000000002,
+        "revenue": 4883628.61502911,
+        "roas": 4.069690512524257,
+        "lambda_budget": 1.2121338058286346
+      },
+      {
+        "budget": 1200000,
+        "roas_min": 6.0,
+        "status": "optimal",
+        "spend": 660821.0541032051,
+        "revenue": 3964926.2106697364,
+        "roas": 5.999999827563766,
+        "lambda_budget": 0.0
+      }
+    ],
+    "promo": [
+      {
+        "promo_budget": 50000,
+        "margin_lift": 443321.3755076091,
+        "subsidy": 49999.98152571556,
+        "true_margin": 381929.41267460876,
+        "lambda_budget": 6.467249756626616,
+        "offers": {
+          "$35 Room Upgrade": 1007,
+          "20% Spa & Dining Credit": 407,
+          "2,500 Bonus Loyalty Points": 4203,
+          "No Offer": 44383
+        }
+      },
+      {
+        "promo_budget": 200000,
+        "margin_lift": 1071602.4613730062,
+        "subsidy": 199999.9541368081,
+        "true_margin": 933374.4195960672,
+        "lambda_budget": 2.6786995733775965,
+        "offers": {
+          "$35 Room Upgrade": 2833,
+          "20% Spa & Dining Credit": 4549,
+          "2,500 Bonus Loyalty Points": 11506,
+          "No Offer": 31112
+        }
+      },
+      {
+        "promo_budget": 400000,
+        "margin_lift": 1377618.856680737,
+        "subsidy": 399999.5829965562,
+        "true_margin": 1224542.843940368,
+        "lambda_budget": 0.528904661950261,
+        "offers": {
+          "$35 Room Upgrade": 3970,
+          "20% Spa & Dining Credit": 13876,
+          "2,500 Bonus Loyalty Points": 12275,
+          "No Offer": 19879
+        }
+      }
+    ],
+    "suite": [
+      {
+        "promo_budget": 200000,
+        "suite_cap_scale": 0.0,
+        "margin_lift": 1050062.7890467728,
+        "subsidy": 199999.9768524815,
+        "true_margin": 911520.8766789631,
+        "lambda_budget": 2.591682007062225,
+        "offers": {
+          "$35 Room Upgrade": 2033,
+          "20% Spa & Dining Credit": 5130,
+          "2,500 Bonus Loyalty Points": 12038,
+          "No Offer": 30799
+        }
+      },
+      {
+        "promo_budget": 200000,
+        "suite_cap_scale": 1.0,
+        "margin_lift": 1071602.4613730062,
+        "subsidy": 199999.9541368081,
+        "true_margin": 933374.4195960672,
+        "lambda_budget": 2.678699573377601,
+        "offers": {
+          "$35 Room Upgrade": 2833,
+          "20% Spa & Dining Credit": 4549,
+          "2,500 Bonus Loyalty Points": 11506,
+          "No Offer": 31112
+        }
+      },
+      {
+        "promo_budget": 200000,
+        "suite_cap_scale": 3.0,
+        "margin_lift": 1080143.2189960652,
+        "subsidy": 199999.97394766173,
+        "true_margin": 944049.8512261183,
+        "lambda_budget": 2.7619826656342945,
+        "offers": {
+          "$35 Room Upgrade": 3661,
+          "20% Spa & Dining Credit": 4044,
+          "2,500 Bonus Loyalty Points": 10996,
+          "No Offer": 31299
+        }
+      }
+    ]
+  },
+  "fallbacks": []
+}
