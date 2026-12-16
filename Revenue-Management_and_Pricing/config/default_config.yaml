@@ -1,0 +1,53 @@
+seed: 42
+gpu:
+  enabled: true
+calendar:
+  history_start: "2025-12-15"
+  history_days: 365
+  horizon_days: 90
+# Listed in price-ladder order (lowest tier first)
+room_types:
+  STD:  {capacity: 120, base_rate: 150, min_rate: 90,  max_rate: 340}
+  DLX:  {capacity: 80,  base_rate: 195, min_rate: 120, max_rate: 420}
+  STE:  {capacity: 30,  base_rate: 280, min_rate: 190, max_rate: 600}
+  EXEC: {capacity: 16,  base_rate: 350, min_rate: 240, max_rate: 760}
+segments:
+  Transient_BAR:        {share: 0.45, elasticity: 1.8, rate_factor: 1.00, min_factor: 1.00, max_factor: 1.00, mean_los: 2.2}
+  OTA_Retail:           {share: 0.35, elasticity: 2.4, rate_factor: 1.03, min_factor: 1.00, max_factor: 1.00, mean_los: 2.0}
+  Corporate_Negotiated: {share: 0.20, elasticity: 1.3, rate_factor: 0.86, min_factor: 0.85, max_factor: 0.75, mean_los: 2.8}
+demand:
+  base_occupancy: 1.04          # mean unconstrained room-night demand / capacity at reference price
+  competitor_cross_elasticity: 0.4
+  price_noise: 0.14             # exogenous price variation that identifies elasticity
+  event_uplift: 0.8             # extra demand on event nights (creates compression)
+  cancel_rate: {Transient_BAR: 0.09, OTA_Retail: 0.18, Corporate_Negotiated: 0.05}
+  lead_buckets: [[0, 3], [4, 7], [8, 14], [15, 30], [31, 60], [61, 90]]
+forecast:
+  xgb_rounds: 400
+  nn_epochs: 600
+  nn_hidden: 128
+  dml_folds: 3
+network:
+  los_max: 7
+  overbooking_max_pct: 0.10
+  overbooking_safety: 0.8
+  upgrade_cost: [18, 35, 45]    # STD->DLX, DLX->STE, STE->EXEC
+  n_scenarios: 500
+  scenario_batch: 100
+  scenario_sigma: 0.22
+  dlp_backend: cuopt            # cuopt | cupdlpx | highs
+  rlp_backend: cupdlpx
+  lp_tolerance: 1.0e-4
+  milp_time_limit: 30
+pricing:
+  ladder_gaps: [30, 60, 45]     # DLX-STD, STE-DLX, EXEC-STE minimum gaps
+  negotiated_max_ratio: 0.95    # corporate rate never above this share of the direct rate (hard)
+  competitor_band: [0.85, 1.25]
+  smoothing_delta: 40
+  penalty_capacity: 5000        # per room-night above C + overbooking; outranks smoothing
+  penalty_competitor: 150       # per currency unit outside the band
+  penalty_smoothing: 120        # per currency unit of excess day-over-day change
+  max_outer: 1500
+  inner_iters: 25
+  tolerance: 1.0e-3             # max constraint violation / stationarity, currency units
+  nlp_starts: 4

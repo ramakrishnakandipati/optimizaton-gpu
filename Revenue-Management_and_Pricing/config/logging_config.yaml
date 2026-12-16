@@ -1,0 +1,7 @@
+level: INFO
+max_bytes: 5000000
+backup_count: 3
+files:
+  pipeline: pipeline_execution.log
+  solver: solver_diagnostics.log
+  api: flask_api_access.log

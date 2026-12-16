@@ -1,0 +1,115 @@
+{
+  "generated_at": "2026-12-15T19:26:52",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "cpu_threads": 24,
+  "results": [
+    {
+      "task": "monte_carlo",
+      "horizon_days": 30,
+      "size": 1386000,
+      "cpu_seconds": 0.051960060998681,
+      "gpu_seconds": 0.00554384698625654,
+      "speedup": 9.37256405660049,
+      "note": ""
+    },
+    {
+      "task": "randomized_lp",
+      "horizon_days": 30,
+      "size": 1431000,
+      "cpu_seconds": 5.448505360109266,
+      "gpu_seconds": 1.695683222002117,
+      "speedup": 3.2131622754845326,
+      "note": "CPU extrapolated from 25 of 500 scenarios"
+    },
+    {
+      "task": "pricing_nlp",
+      "horizon_days": 30,
+      "size": 1440,
+      "cpu_seconds": 0.5847112789924722,
+      "gpu_seconds": 2.923228917992674,
+      "speedup": 0.20002240515394956,
+      "note": "iterations cpu=2850 gpu=2850"
+    },
+    {
+      "task": "xgboost_training",
+      "horizon_days": 30,
+      "size": 8640,
+      "cpu_seconds": 0.11355135499616154,
+      "gpu_seconds": 0.3445115010108566,
+      "speedup": 0.3296010573318514,
+      "note": ""
+    },
+    {
+      "task": "monte_carlo",
+      "horizon_days": 90,
+      "size": 3906000,
+      "cpu_seconds": 0.16662757798621897,
+      "gpu_seconds": 0.010248373000649735,
+      "speedup": 16.258929878494367,
+      "note": ""
+    },
+    {
+      "task": "randomized_lp",
+      "horizon_days": 90,
+      "size": 4041000,
+      "cpu_seconds": 13.415106780012138,
+      "gpu_seconds": 5.583753340004478,
+      "speedup": 2.402524961821,
+      "note": "CPU extrapolated from 25 of 500 scenarios"
+    },
+    {
+      "task": "pricing_nlp",
+      "horizon_days": 90,
+      "size": 4320,
+      "cpu_seconds": 1.7538594910001848,
+      "gpu_seconds": 4.982670459008659,
+      "speedup": 0.3519918697069781,
+      "note": "iterations cpu=5125 gpu=5125"
+    },
+    {
+      "task": "xgboost_training",
+      "horizon_days": 90,
+      "size": 25920,
+      "cpu_seconds": 0.13358081399928778,
+      "gpu_seconds": 0.3144578730134526,
+      "speedup": 0.42479716827943165,
+      "note": ""
+    },
+    {
+      "task": "monte_carlo",
+      "horizon_days": 365,
+      "size": 15456000,
+      "cpu_seconds": 0.6160894349886803,
+      "gpu_seconds": 0.02982322899333667,
+      "speedup": 20.65803924606325,
+      "note": ""
+    },
+    {
+      "task": "randomized_lp",
+      "horizon_days": 365,
+      "size": 16003500,
+      "cpu_seconds": 83.70020428003045,
+      "gpu_seconds": 20.498206122996635,
+      "speedup": 4.083294107679424,
+      "note": "CPU extrapolated from 25 of 500 scenarios"
+    },
+    {
+      "task": "pricing_nlp",
+      "horizon_days": 365,
+      "size": 17520,
+      "cpu_seconds": 6.134442006004974,
+      "gpu_seconds": 6.420357455994235,
+      "speedup": 0.9554673626898574,
+      "note": "iterations cpu=6650 gpu=6650"
+    },
+    {
+      "task": "xgboost_training",
+      "horizon_days": 365,
+      "size": 105120,
+      "cpu_seconds": 0.25898073900316376,
+      "gpu_seconds": 0.34195499699853826,
+      "speedup": 0.7573532812104828,
+      "note": ""
+    }
+  ]
+}
