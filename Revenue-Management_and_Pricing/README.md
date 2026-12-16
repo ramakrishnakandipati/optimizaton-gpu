@@ -9,7 +9,7 @@ served by a Flask API and a Streamlit command center.
 
 ```mermaid
 flowchart LR
-  UI[Streamlit 5 tabs] -- HTTP --> API[Flask API + Swagger]
+  UI[Streamlit 6 tabs] -- HTTP --> API[Flask API + Swagger]
   API --> P[src/pipeline.py]
   CLI[run_e2e_pipeline.py] --> P
   P --> D[Data: CuPy + cuDF]
@@ -47,7 +47,7 @@ sudo "$(which python)" -m playwright install-deps chromium   # once, for the bro
 python scripts/run_e2e_pipeline.py        # all deliverables under outputs/
 python scripts/benchmark_gpu_vs_cpu.py    # 30 / 90 / 365 day scaling
 python api/app.py                         # http://127.0.0.1:5000/apidocs/
-streamlit run ui/streamlit_app.py         # http://127.0.0.1:8501
+streamlit run ui/streamlit_app.py         # http://127.0.0.1:8501 (6 tabs)
 pytest -q
 python scripts/verify_playwright.py       # start with ports 5000 and 8501 free
 python scripts/update_readme.py
@@ -99,9 +99,163 @@ Hurdle rate of a stay: $H_{a,L,r}=\sum_{t=a}^{a+L-1}\pi_{t,r}$.
 The solver is an augmented Lagrangian with projected accelerated gradient steps on the GPU.
 The constant-elasticity problem is **not concave in price**, so the NLP uses several starts and reports a local optimum.
 
+## End-to-end flow
+
+Tab 6 of the app (`GET /api/v1/results/flow`, also saved as `outputs/deliverables/e2e_flow.json`) follows the
+same examples through every stage.
+
+```mermaid
+flowchart LR
+  A[1 Data] --> B[2 Demand forecast] --> C[3 Network RM] --> D[4 Dynamic pricing] --> E[5 Booking decision] --> F[Overall KPIs]
+```
+
+### 1 · Data
+
+Synthetic PMS, OTA and rate-shopper records. Each example is a future night, shown with the past nights that resemble it (same room, segment, weekday, similar event level).
+
+| Metric | Value |
+|---|---|
+| History rows | 26,280 |
+| Reservations | 48,910 |
+| Cancellation rate | 10.1% |
+| Unconstrained demand / capacity | 115% |
+
+**Examples**
+
+|  | A: quiet night | B: compression night |
+|---|---|---|
+| Stay date | 2027-02-23 | 2027-01-16 |
+| Weekday | Tuesday | Saturday |
+| Room / segment | STD / Transient_BAR | STD / Corporate_Negotiated |
+| Event intensity (0-1) | 0.00 | 0.92 |
+| Competitor rate | 144.46 | 223.39 |
+| Comparable past nights | 49 | 4 |
+| Their mean room-nights sold | 56.6 | 34.8 |
+| Their mean rate | 144.60 | 197.98 |
+
+![1 · Data](outputs/screenshots/flow_1_data.png)
+
+### 2 · Demand forecast
+
+Each night gets a demand curve D(p) = d0 (p/p0)^-elasticity.
+
+| Metric | Value |
+|---|---|
+| Best hold-out WAPE (pytorch monotonic nn) | 0.399 |
+| Neural net elasticity error | 0.052 |
+| DML elasticity error | 0.081 |
+| Naive regression error | 2.038 |
+
+**Examples**
+
+|  | A: quiet night | B: compression night |
+|---|---|---|
+| Reference rate | 134.77 | 189.04 |
+| Forecast room-nights at that rate | 49.1 | 46.3 |
+| Elasticity | 1.95 | 1.37 |
+| Room-nights if rate +10% | 40.8 | 40.6 |
+| Revenue change if rate +10% | -8.6% | -3.5% |
+
+![2 · Demand forecast](outputs/screenshots/flow_2_forecast.png)
+
+### 3 · Network RM
+
+Shared capacity across overlapping stays sets a bid price per night and room; a stay must earn at least the sum of its bid prices.
+
+| Metric | Value |
+|---|---|
+| Expected revenue (500-scenario LP) | 3,801,216 |
+| Mean bid price per room-night | 78.12 |
+| Highest bid price | 474.92 |
+| LOS controls closed | 12 of 7,560 |
+
+**Examples**
+
+|  | A: quiet night | B: compression night |
+|---|---|---|
+| Capacity + overbooking | 120 + 12 | 120 + 12 |
+| Bid price (displacement cost) | 10.38 | 196.45 |
+| Stay length | 2 night(s) | 1 night(s) |
+| Hurdle for the stay | 22.43 | 196.45 |
+| Transient_BAR at reference rate | OPEN | OPEN |
+| OTA_Retail at reference rate | OPEN | OPEN |
+| Corporate_Negotiated at reference rate | OPEN | CLOSED |
+
+![3 · Network RM](outputs/screenshots/flow_3_network.png)
+
+### 4 · Dynamic pricing
+
+Maximises (rate − bid price) × demand subject to the guardrails. One segment's margin can fall where a guardrail or the joint optimum requires it.
+
+| Metric | Value |
+|---|---|
+| Solver converged | yes (7,675 iterations) |
+| Hard-rule violation | 0.00 |
+| Capacity cells exceeded | 5 of 360 |
+| Smoothing cells exceeded | 56 |
+
+**Examples**
+
+|  | A: quiet night | B: compression night |
+|---|---|---|
+| Reference rate | 134.77 | 189.04 |
+| Optimised rate (NLP) | 122.79 | 237.96 |
+| Optimised rate (QP) | 122.79 | 218.16 |
+| Direct rate, same room | 122.79 | 298.20 |
+| Room-nights: reference → optimised | 49.1 → 58.8 | 46.3 → 33.7 |
+| Margin over bid price: reference → optimised | 6,105.13 → 6,614.35 | -342.63 → 1,400.66 |
+
+![4 · Dynamic pricing](outputs/screenshots/flow_4_pricing.png)
+
+### 5 · Booking decision
+
+Live requests are checked against inventory and the hurdle. A failed request is offered a higher room type if one qualifies.
+
+| Metric | Value |
+|---|---|
+| Accept decisions | 1 |
+| Upsell decisions | 1 |
+| Fence decisions | 1 |
+
+**Examples**
+
+|  | A: quiet night: takes our quote | B: compression night: offers below the hurdle | B: compression night: top room, offers below the hurdle |
+|---|---|---|---|
+| Request | STD, 2 night(s) from 2027-02-23 | STD, 1 night(s) from 2027-01-16 | EXEC, 1 night(s) from 2027-01-16 |
+| Nightly rate offered | our quote | 157.16 | 379.94 |
+| Stay value vs hurdle | 246.68 vs 22.43 | 157.16 vs 196.45 | 379.94 vs 474.92 |
+| Rooms still available | 125 | 105 | 10 |
+| Decision | ACCEPT | UPSELL | FENCE |
+| Result | STD at 123.34 per night | DLX at 306.26 per night | request declined |
+
+![5 · Booking decision](outputs/screenshots/flow_5_booking.png)
+
+### Overall results
+
+Whole horizon, optimised rates against a static rate card with no booking controls. Synthetic data.
+
+| Metric | Value |
+|---|---|
+| RevPAR (true demand) | 161.31 (+4.0%) |
+| ADR (true demand) | 182.60 (-1.1%) |
+| Occupancy (true demand) | 88.3% (+4.3 pts) |
+| RevPAR lift on forecast demand | +4.8% |
+| Stage run time | 26.8 s |
+
+**Examples**
+
+|  | A: quiet night | B: compression night |
+|---|---|---|
+| Stay date | 2027-02-23 | 2027-01-16 |
+| Hotel room revenue, static rate card | 32,662.88 | 66,373.81 |
+| Hotel room revenue, optimised | 36,107.56 | 84,014.15 |
+| Change | +10.5% | +26.6% |
+
+![Overall results](outputs/screenshots/flow_6_overall.png)
+
 ## Results
 
-Generated 2026-12-15T19:28:00 over 90 days from 2026-12-15.
+Generated 2026-12-15T19:37:27 over 90 days from 2026-12-15.
 **All data is synthetic**, so these figures show that the method works, not what a real hotel would earn.
 The baseline is a static rate card with no booking controls.
 
@@ -116,14 +270,14 @@ The baseline is a static rate card with no booking controls.
 
 | Demand model | Hold-out WAPE | RMSE | Train seconds |
 |---|---|---|---|
-| xgboost_monotonic | 0.409 | 1.854 | 1.6 |
-| pytorch_monotonic_nn | 0.399 | 1.800 | 1.9 |
-| causal_dml | 0.408 | 1.831 | 2.5 |
+| xgboost_monotonic | 0.409 | 1.854 | 1.4 |
+| pytorch_monotonic_nn | 0.399 | 1.800 | 1.6 |
+| causal_dml | 0.408 | 1.831 | 2.8 |
 
 | Pricing | Converged | Iterations | Seconds | Capacity violations | Competitor-band violations | Smoothing violations |
 |---|---|---|---|---|---|---|
-| QP | True | 5375 | 4.8 | 3 | 10 | 55 |
-| NLP | True | 7675 | 7.4 | 5 | 24 | 56 |
+| QP | True | 5375 | 5.1 | 3 | 10 | 55 |
+| NLP | True | 7675 | 7.8 | 5 | 24 | 56 |
 
 CPU fallbacks during this run: none.
 
@@ -224,3 +378,7 @@ would narrow or remove that gap.
 **tab5 live booking simulator**
 
 ![tab5_live_booking_simulator](outputs/screenshots/tab5_live_booking_simulator.png)
+
+**tab6 end to end flow**
+
+![tab6_end_to_end_flow](outputs/screenshots/tab6_end_to_end_flow.png)

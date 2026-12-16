@@ -56,3 +56,15 @@ def test_sandbox_does_not_replace_state(client):
     r = client.post("/api/v1/optimize/dynamic-pricing", json={"sandbox": True, "smoothing_delta": 10})
     assert r.status_code == 200
     assert client.get("/api/v1/results/summary").get_json()["rates"] == before
+
+
+def test_end_to_end_flow_has_two_examples_at_every_stage(client):
+    stages = client.get("/api/v1/results/flow").get_json()["stages"]
+    assert [s["key"] for s in stages] == ["data", "forecast", "network", "pricing", "booking", "overall"]
+    for stage in stages:
+        assert len(stage["examples"]) >= 2 and stage["metrics"], stage["key"]
+        fields = {tuple(e["values"]) for e in stage["examples"]}
+        assert len(fields) == 1, stage["key"]                      # examples are comparable side by side
+    decisions = [e["values"]["Decision"] for e in stages[4]["examples"]]
+    assert decisions[0] == "ACCEPT" and set(decisions[1:]) <= {"UPSELL", "FENCE"}
+

@@ -1,7 +1,8 @@
 from flasgger import swag_from
 from flask import Blueprint, jsonify
 
-from api.common import pipeline, records, spec
+from api.common import pipeline, records, run_locked, spec
+from src.flow import build_flow
 from src.utils import gpu_manager as gm
 
 bp = Blueprint("system", __name__)
@@ -37,3 +38,9 @@ def network():
     p._require("rlp", "optimize/network-rm")
     return jsonify(bid_prices=records(p.net.bid_price_table(p.rlp, p.dlp)),
                    los_controls=records(p.net.los_controls(p.rlp["bid_prices"])))
+
+
+@bp.get("/results/flow")
+@swag_from(spec("system", "End-to-end walkthrough: stage metrics and worked examples"))
+def flow():
+    return jsonify(run_locked(lambda: build_flow(pipeline())))

@@ -13,7 +13,7 @@ import pandas as pd  # noqa: E402
 import requests  # noqa: E402
 import streamlit as st  # noqa: E402
 
-from ui.components import charts  # noqa: E402
+from ui.components import charts, flow_view  # noqa: E402
 from ui.components.kpi_cards import kpi_row, telemetry_row  # noqa: E402
 
 API = os.environ.get("RMS_API_URL", "http://127.0.0.1:5000/api/v1")
@@ -41,7 +41,7 @@ health = call("GET", "/health")
 ready = health["stages"]["pricing"]
 
 tabs = st.tabs(["1 · Executive", "2 · Elasticity Lab", "3 · Network RM", "4 · Dynamic Pricing",
-                "5 · Booking Simulator"])
+                "5 · Booking Simulator", "6 · End-to-End Flow"])
 
 with tabs[0]:
     if st.button("Run full pipeline", type="primary"):
@@ -54,7 +54,7 @@ with tabs[0]:
     telemetry_row(call("GET", "/system/hardware"), summary["stage_seconds"] if summary else {}, bench)
 
 if not ready:
-    for tab in tabs[:4]:
+    for tab in (*tabs[:4], tabs[5]):
         with tab:
             st.info("No results yet. Press **Run full pipeline** on the Executive tab.")
     summary = None
@@ -157,6 +157,14 @@ if summary:
                                     (z, "soft_violations", "Soft violations")):
                 col.caption(title)
                 col.dataframe(pd.Series(d[key], name="value").round(3))
+
+with tabs[5]:
+    if ready:
+        flow = call("GET", "/results/flow")
+        if flow:
+            st.caption("Two stay nights picked from the results (least and most compressed) are followed through "
+                       "every stage. Booking requests here never commit inventory.")
+            flow_view.render(flow)
 
 with tabs[4]:
     if not ready:

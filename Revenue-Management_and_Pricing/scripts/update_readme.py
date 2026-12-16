@@ -13,8 +13,29 @@ def table(header: list[str], rows: list[list]) -> str:
     return "\n".join(lines + ["| " + " | ".join(str(c) for c in r) + " |" for r in rows])
 
 
+def cell(text: str) -> str:
+    return text.replace("|", "\\|")
+
+
+def flow_section() -> str:
+    path = OUT / "deliverables" / "e2e_flow.json"
+    if not path.exists():
+        return "_Run `python scripts/run_e2e_pipeline.py` first._"
+    parts = []
+    for number, stage in enumerate(json.loads(path.read_text())["stages"], 1):
+        names = [e["name"] for e in stage["examples"]]
+        fields = list(stage["examples"][0]["values"])
+        metrics = table(["Metric", "Value"], [[cell(m["label"]), cell(m["value"])] for m in stage["metrics"]])
+        examples = table(["", *map(cell, names)],
+                         [[cell(f), *(cell(e["values"].get(f, "")) for e in stage["examples"])] for f in fields])
+        shot = OUT / "screenshots" / f"flow_{number}_{stage['key']}.png"
+        image = f"\n\n![{stage['title']}](outputs/screenshots/{shot.name})" if shot.exists() else ""
+        parts.append(f"### {stage['title']}\n\n{stage['what']}\n\n{metrics}\n\n**Examples**\n\n{examples}{image}")
+    return "\n\n".join(parts)
+
+
 def images(folder: str) -> str:
-    files = sorted((OUT / folder).glob("*.png"))
+    files = sorted(f for f in (OUT / folder).glob("*.png") if not f.name.startswith("flow_"))
     if not files:
         return "_Not generated yet._"
     return "\n\n".join(f"**{f.stem.replace('_', ' ')}**\n\n![{f.stem}](outputs/{folder}/{f.name})" for f in files)
@@ -80,7 +101,7 @@ served by a Flask API and a Streamlit command center.
 
 ```mermaid
 flowchart LR
-  UI[Streamlit 5 tabs] -- HTTP --> API[Flask API + Swagger]
+  UI[Streamlit 6 tabs] -- HTTP --> API[Flask API + Swagger]
   API --> P[src/pipeline.py]
   CLI[run_e2e_pipeline.py] --> P
   P --> D[Data: CuPy + cuDF]
@@ -118,7 +139,7 @@ sudo "$(which python)" -m playwright install-deps chromium   # once, for the bro
 python scripts/run_e2e_pipeline.py        # all deliverables under outputs/
 python scripts/benchmark_gpu_vs_cpu.py    # 30 / 90 / 365 day scaling
 python api/app.py                         # http://127.0.0.1:5000/apidocs/
-streamlit run ui/streamlit_app.py         # http://127.0.0.1:8501
+streamlit run ui/streamlit_app.py         # http://127.0.0.1:8501 (6 tabs)
 pytest -q
 python scripts/verify_playwright.py       # start with ports 5000 and 8501 free
 python scripts/update_readme.py
@@ -170,6 +191,18 @@ Hurdle rate of a stay: $H_{a,L,r}=\sum_{t=a}^{a+L-1}\pi_{t,r}$.
 The solver is an augmented Lagrangian with projected accelerated gradient steps on the GPU.
 The constant-elasticity problem is **not concave in price**, so the NLP uses several starts and reports a local optimum.
 
+## End-to-end flow
+
+Tab 6 of the app (`GET /api/v1/results/flow`, also saved as `outputs/deliverables/e2e_flow.json`) follows the
+same examples through every stage.
+
+```mermaid
+flowchart LR
+  A[1 Data] --> B[2 Demand forecast] --> C[3 Network RM] --> D[4 Dynamic pricing] --> E[5 Booking decision] --> F[Overall KPIs]
+```
+
+@@FLOW@@
+
 ## Results
 
 @@RESULTS@@
@@ -203,7 +236,7 @@ The constant-elasticity problem is **not concave in price**, so the NLP uses sev
 
 
 if __name__ == "__main__":
-    text = (TEMPLATE.replace("@@RESULTS@@", results_section()).replace("@@BENCHMARK@@", benchmark_section())
+    text = (TEMPLATE.replace("@@FLOW@@", flow_section()).replace("@@RESULTS@@", results_section()).replace("@@BENCHMARK@@", benchmark_section())
             .replace("@@PLOTS@@", images("plots")).replace("@@SHOTS@@", images("screenshots")))
     (ROOT / "README.md").write_text(text, encoding="utf-8")
     print("README.md updated")

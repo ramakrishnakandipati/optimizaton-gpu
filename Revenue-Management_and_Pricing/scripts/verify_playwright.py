@@ -1,4 +1,4 @@
-"""Start Flask and Streamlit headlessly, drive all 5 tabs and /apidocs, save screenshots.
+"""Start Flask and Streamlit headlessly, drive all 6 tabs and /apidocs, save screenshots.
 
 Fails on any Streamlit exception or error box, or a browser page error.
 Only the two server processes started here are stopped afterwards.
@@ -22,7 +22,9 @@ TABS = [("1 · Executive", "tab1_executive_command_center.png"),
         ("2 · Elasticity Lab", "tab2_gpu_elasticity_lab.png"),
         ("3 · Network RM", "tab3_network_rm_bid_prices.png"),
         ("4 · Dynamic Pricing", "tab4_dynamic_pricing_sandbox.png"),
-        ("5 · Booking Simulator", "tab5_live_booking_simulator.png")]
+        ("5 · Booking Simulator", "tab5_live_booking_simulator.png"),
+        ("6 · End-to-End Flow", "tab6_end_to_end_flow.png")]
+FLOW_STAGES = ["data", "forecast", "network", "pricing", "booking", "overall"]
 
 
 def port_busy(port: int) -> bool:
@@ -107,8 +109,18 @@ def main() -> int:
                 if name.startswith("5"):
                     page.get_by_role("button", name="Evaluate request").click()
                     expect(page.get_by_text("Decision trace")).to_be_visible(timeout=120_000)
+                if name.startswith("6"):
+                    expect(page.locator(".st-key-flow_overall")).to_be_visible(timeout=120_000)
                 idle(page)
                 check_clean(page, name)
+                if name.startswith("6"):
+                    # Streamlit scrolls inside its own container, so make the window tall enough for the whole tab
+                    page.set_viewport_size({"width": 1500, "height": 3600})
+                    idle(page)
+                    for number, stage in enumerate(FLOW_STAGES, 1):
+                        part = f"flow_{number}_{stage}.png"
+                        page.locator(f".st-key-flow_{stage}").screenshot(path=SHOTS / part)
+                        print(f"ok  {name} -> {part}")
                 page.screenshot(path=SHOTS / shot)
                 print(f"ok  {name} -> {shot}")
             if errors:

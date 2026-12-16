@@ -1,0 +1,298 @@
+{
+  "generated_at": "2026-12-15T19:37:27",
+  "stages": [
+    {
+      "key": "data",
+      "title": "1 \u00b7 Data",
+      "what": "Synthetic PMS, OTA and rate-shopper records. Each example is a future night, shown with the past nights that resemble it (same room, segment, weekday, similar event level).",
+      "metrics": [
+        {
+          "label": "History rows",
+          "value": "26,280"
+        },
+        {
+          "label": "Reservations",
+          "value": "48,910"
+        },
+        {
+          "label": "Cancellation rate",
+          "value": "10.1%"
+        },
+        {
+          "label": "Unconstrained demand / capacity",
+          "value": "115%"
+        }
+      ],
+      "examples": [
+        {
+          "name": "A: quiet night",
+          "values": {
+            "Stay date": "2027-02-23",
+            "Weekday": "Tuesday",
+            "Room / segment": "STD / Transient_BAR",
+            "Event intensity (0-1)": "0.00",
+            "Competitor rate": "144.46",
+            "Comparable past nights": "49",
+            "Their mean room-nights sold": "56.6",
+            "Their mean rate": "144.60"
+          }
+        },
+        {
+          "name": "B: compression night",
+          "values": {
+            "Stay date": "2027-01-16",
+            "Weekday": "Saturday",
+            "Room / segment": "STD / Corporate_Negotiated",
+            "Event intensity (0-1)": "0.92",
+            "Competitor rate": "223.39",
+            "Comparable past nights": "4",
+            "Their mean room-nights sold": "34.8",
+            "Their mean rate": "197.98"
+          }
+        }
+      ]
+    },
+    {
+      "key": "forecast",
+      "title": "2 \u00b7 Demand forecast",
+      "what": "Each night gets a demand curve D(p) = d0 (p/p0)^-elasticity.",
+      "metrics": [
+        {
+          "label": "Best hold-out WAPE (pytorch monotonic nn)",
+          "value": "0.399"
+        },
+        {
+          "label": "Neural net elasticity error",
+          "value": "0.052"
+        },
+        {
+          "label": "DML elasticity error",
+          "value": "0.081"
+        },
+        {
+          "label": "Naive regression error",
+          "value": "2.038"
+        }
+      ],
+      "examples": [
+        {
+          "name": "A: quiet night",
+          "values": {
+            "Reference rate": "134.77",
+            "Forecast room-nights at that rate": "49.1",
+            "Elasticity": "1.95",
+            "Room-nights if rate +10%": "40.8",
+            "Revenue change if rate +10%": "-8.6%"
+          }
+        },
+        {
+          "name": "B: compression night",
+          "values": {
+            "Reference rate": "189.04",
+            "Forecast room-nights at that rate": "46.3",
+            "Elasticity": "1.37",
+            "Room-nights if rate +10%": "40.6",
+            "Revenue change if rate +10%": "-3.5%"
+          }
+        }
+      ]
+    },
+    {
+      "key": "network",
+      "title": "3 \u00b7 Network RM",
+      "what": "Shared capacity across overlapping stays sets a bid price per night and room; a stay must earn at least the sum of its bid prices.",
+      "metrics": [
+        {
+          "label": "Expected revenue (500-scenario LP)",
+          "value": "3,801,216"
+        },
+        {
+          "label": "Mean bid price per room-night",
+          "value": "78.12"
+        },
+        {
+          "label": "Highest bid price",
+          "value": "474.92"
+        },
+        {
+          "label": "LOS controls closed",
+          "value": "12 of 7,560"
+        }
+      ],
+      "examples": [
+        {
+          "name": "A: quiet night",
+          "values": {
+            "Capacity + overbooking": "120 + 12",
+            "Bid price (displacement cost)": "10.38",
+            "Stay length": "2 night(s)",
+            "Hurdle for the stay": "22.43",
+            "Transient_BAR at reference rate": "OPEN",
+            "OTA_Retail at reference rate": "OPEN",
+            "Corporate_Negotiated at reference rate": "OPEN"
+          }
+        },
+        {
+          "name": "B: compression night",
+          "values": {
+            "Capacity + overbooking": "120 + 12",
+            "Bid price (displacement cost)": "196.45",
+            "Stay length": "1 night(s)",
+            "Hurdle for the stay": "196.45",
+            "Transient_BAR at reference rate": "OPEN",
+            "OTA_Retail at reference rate": "OPEN",
+            "Corporate_Negotiated at reference rate": "CLOSED"
+          }
+        }
+      ]
+    },
+    {
+      "key": "pricing",
+      "title": "4 \u00b7 Dynamic pricing",
+      "what": "Maximises (rate \u2212 bid price) \u00d7 demand subject to the guardrails. One segment's margin can fall where a guardrail or the joint optimum requires it.",
+      "metrics": [
+        {
+          "label": "Solver converged",
+          "value": "yes (7,675 iterations)"
+        },
+        {
+          "label": "Hard-rule violation",
+          "value": "0.00"
+        },
+        {
+          "label": "Capacity cells exceeded",
+          "value": "5 of 360"
+        },
+        {
+          "label": "Smoothing cells exceeded",
+          "value": "56"
+        }
+      ],
+      "examples": [
+        {
+          "name": "A: quiet night",
+          "values": {
+            "Reference rate": "134.77",
+            "Optimised rate (NLP)": "122.79",
+            "Optimised rate (QP)": "122.79",
+            "Direct rate, same room": "122.79",
+            "Room-nights: reference \u2192 optimised": "49.1 \u2192 58.8",
+            "Margin over bid price: reference \u2192 optimised": "6,105.13 \u2192 6,614.35"
+          }
+        },
+        {
+          "name": "B: compression night",
+          "values": {
+            "Reference rate": "189.04",
+            "Optimised rate (NLP)": "237.96",
+            "Optimised rate (QP)": "218.16",
+            "Direct rate, same room": "298.20",
+            "Room-nights: reference \u2192 optimised": "46.3 \u2192 33.7",
+            "Margin over bid price: reference \u2192 optimised": "-342.63 \u2192 1,400.66"
+          }
+        }
+      ]
+    },
+    {
+      "key": "booking",
+      "title": "5 \u00b7 Booking decision",
+      "what": "Live requests are checked against inventory and the hurdle. A failed request is offered a higher room type if one qualifies.",
+      "metrics": [
+        {
+          "label": "Accept decisions",
+          "value": "1"
+        },
+        {
+          "label": "Upsell decisions",
+          "value": "1"
+        },
+        {
+          "label": "Fence decisions",
+          "value": "1"
+        }
+      ],
+      "examples": [
+        {
+          "name": "A: quiet night: takes our quote",
+          "values": {
+            "Request": "STD, 2 night(s) from 2027-02-23",
+            "Nightly rate offered": "our quote",
+            "Stay value vs hurdle": "246.68 vs 22.43",
+            "Rooms still available": "125",
+            "Decision": "ACCEPT",
+            "Result": "STD at 123.34 per night"
+          }
+        },
+        {
+          "name": "B: compression night: offers below the hurdle",
+          "values": {
+            "Request": "STD, 1 night(s) from 2027-01-16",
+            "Nightly rate offered": "157.16",
+            "Stay value vs hurdle": "157.16 vs 196.45",
+            "Rooms still available": "105",
+            "Decision": "UPSELL",
+            "Result": "DLX at 306.26 per night"
+          }
+        },
+        {
+          "name": "B: compression night: top room, offers below the hurdle",
+          "values": {
+            "Request": "EXEC, 1 night(s) from 2027-01-16",
+            "Nightly rate offered": "379.94",
+            "Stay value vs hurdle": "379.94 vs 474.92",
+            "Rooms still available": "10",
+            "Decision": "FENCE",
+            "Result": "request declined"
+          }
+        }
+      ]
+    },
+    {
+      "key": "overall",
+      "title": "Overall results",
+      "what": "Whole horizon, optimised rates against a static rate card with no booking controls. Synthetic data.",
+      "metrics": [
+        {
+          "label": "RevPAR (true demand)",
+          "value": "161.31 (+4.0%)"
+        },
+        {
+          "label": "ADR (true demand)",
+          "value": "182.60 (-1.1%)"
+        },
+        {
+          "label": "Occupancy (true demand)",
+          "value": "88.3% (+4.3 pts)"
+        },
+        {
+          "label": "RevPAR lift on forecast demand",
+          "value": "+4.8%"
+        },
+        {
+          "label": "Stage run time",
+          "value": "26.8 s"
+        }
+      ],
+      "examples": [
+        {
+          "name": "A: quiet night",
+          "values": {
+            "Stay date": "2027-02-23",
+            "Hotel room revenue, static rate card": "32,662.88",
+            "Hotel room revenue, optimised": "36,107.56",
+            "Change": "+10.5%"
+          }
+        },
+        {
+          "name": "B: compression night",
+          "values": {
+            "Stay date": "2027-01-16",
+            "Hotel room revenue, static rate card": "66,373.81",
+            "Hotel room revenue, optimised": "84,014.15",
+            "Change": "+26.6%"
+          }
+        }
+      ]
+    }
+  ]
+}

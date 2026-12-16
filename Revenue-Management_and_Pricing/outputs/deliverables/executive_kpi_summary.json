@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T19:28:00",
+  "generated_at": "2026-12-15T19:37:27",
   "horizon_days": 90,
   "start_date": "2026-12-15",
   "kpis": {
@@ -427,7 +427,7 @@
   "pricing": {
     "qp": {
       "profit": 2843922.721118965,
-      "seconds": 4.796718871992198,
+      "seconds": 5.1362887370050885,
       "iterations": 5375,
       "converged": true,
       "backend": "torch-cuda",
@@ -461,7 +461,7 @@
     },
     "nlp": {
       "profit": 2929957.285960853,
-      "seconds": 7.370817732997239,
+      "seconds": 7.782791304009152,
       "iterations": 7675,
       "converged": true,
       "backend": "torch-cuda",
@@ -500,21 +500,21 @@
       "wape": 0.40905549479572106,
       "rmse": 1.8535012180895807,
       "poisson_deviance": 1.1052351621862218,
-      "train_seconds": 1.64
+      "train_seconds": 1.44
     },
     {
       "model": "pytorch_monotonic_nn",
       "wape": 0.3991792567972863,
       "rmse": 1.7995666831782766,
       "poisson_deviance": 1.0707932509161877,
-      "train_seconds": 1.87
+      "train_seconds": 1.64
     },
     {
       "model": "causal_dml",
       "wape": 0.4082303402076467,
       "rmse": 1.831467407462521,
       "poisson_deviance": 1.093812058103437,
-      "train_seconds": 2.53
+      "train_seconds": 2.77
     }
   ],
   "elasticity": [
@@ -628,10 +628,10 @@
     }
   ],
   "stage_seconds": {
-    "data": 0.85,
-    "forecast": 6.11,
-    "network": 6.61,
-    "pricing": 12.18
+    "data": 0.83,
+    "forecast": 5.92,
+    "network": 7.1,
+    "pricing": 12.93
   },
   "backends_used": {
     "data.generation": "cupy",

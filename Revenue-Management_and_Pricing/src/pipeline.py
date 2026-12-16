@@ -9,6 +9,7 @@ import pandas as pd
 import yaml
 
 from src.data.synthetic_generator import LEAD_SHARE, generate
+from src.flow import build_flow
 from src.models.elasticity_forecaster import ElasticityForecaster
 from src.optimization import dynamic_pricing as dp
 from src.optimization.network_rm import NetworkRM
@@ -246,6 +247,7 @@ class RMSPipeline:
             ex.csv(self.net.bid_price_table(self.rlp, self.dlp), "network_bid_prices_90d.csv"),
             ex.csv(self.net.los_controls(self.rlp["bid_prices"]), "los_inventory_controls.csv"),
             ex.json(self.summary(), "executive_kpi_summary.json"),
+            ex.json(build_flow(self), "e2e_flow.json"),
         ]
         return [str(p) for p in paths]
 
