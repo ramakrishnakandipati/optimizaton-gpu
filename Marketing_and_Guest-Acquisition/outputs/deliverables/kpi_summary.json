@@ -1,0 +1,102 @@
+{
+  "kpis": {
+    "incremental_room_revenue": 3880135.2785962294,
+    "incremental_net_contribution": 2564505.1996965315,
+    "media_spend": 649999.994256932,
+    "blended_roas": 5.969438942890958,
+    "offer_margin_lift": 1026166.4347376551,
+    "cannibalization_savings": 194844.7323588087,
+    "gpu_speedup": 2.3111349676865105,
+    "gpu_speedup_nlp": 0.20499217300491354,
+    "gpu_speedup_lp": 47.47198884228604
+  },
+  "converged": true,
+  "rounds": [
+    {
+      "round": 1,
+      "media_revenue": 3938853.1247420516,
+      "spend": 649999.9909233795,
+      "new_room_nights": 10882.996152654254,
+      "offer_margin": 1025912.9474475449,
+      "mean_upgrade_price": 18.961735769249003,
+      "max_single_cell_price_change": 357.1429659011644,
+      "spend_change": null
+    },
+    {
+      "round": 2,
+      "media_revenue": 3879922.31399484,
+      "spend": 650000.0,
+      "new_room_nights": 10883.334464189558,
+      "offer_margin": 1026442.0193083177,
+      "mean_upgrade_price": 18.848138352159246,
+      "max_single_cell_price_change": 158.14832133249038,
+      "spend_change": 0.03328908318957512
+    },
+    {
+      "round": 3,
+      "media_revenue": 3880135.2785962294,
+      "spend": 649999.994256932,
+      "new_room_nights": 10883.360109640602,
+      "offer_margin": 1026166.4347376551,
+      "mean_upgrade_price": 18.941664195049714,
+      "max_single_cell_price_change": 79.18953629062038,
+      "spend_change": 0.0021671608727012203
+    }
+  ],
+  "benchmark": [
+    {
+      "problem": "Marketing NLP",
+      "size": 2250,
+      "backend": "torch-cuda",
+      "seconds": 1.4531445109998913,
+      "objective": 3880135.2785962294,
+      "status": "optimal",
+      "max_violation": 3.199048669699778e-05
+    },
+    {
+      "problem": "Marketing NLP",
+      "size": 2250,
+      "backend": "torch-cpu",
+      "seconds": 0.2978832510000302,
+      "objective": 3880135.3944178196,
+      "status": "optimal",
+      "max_violation": 3.578659977065968e-05
+    },
+    {
+      "problem": "Offer LP",
+      "size": 86325,
+      "backend": "torch-cuda PDHG",
+      "seconds": 0.06776952999985042,
+      "objective": 1026166.4347376551,
+      "lp_objective": 1030744.7780512122,
+      "status": "optimal",
+      "max_violation": 0.0
+    },
+    {
+      "problem": "Offer LP",
+      "size": 86325,
+      "backend": "cuopt",
+      "seconds": 1.2931953370000429,
+      "objective": 1026295.3315049207,
+      "lp_objective": 1030778.596666151,
+      "status": "Optimal",
+      "max_violation": 0.0
+    },
+    {
+      "problem": "Offer LP",
+      "size": 86325,
+      "backend": "scipy-highs",
+      "seconds": 3.217154371999868,
+      "objective": 1026144.4114485089,
+      "lp_objective": 1030800.4773082684,
+      "status": "optimal",
+      "max_violation": 0.0
+    }
+  ],
+  "scale": {
+    "properties": 5,
+    "stay_nights": 90,
+    "channels": 4,
+    "guests": 50000
+  }
+}

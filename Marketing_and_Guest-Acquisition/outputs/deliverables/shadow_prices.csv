@@ -1,0 +1,901 @@
+property,stay_day,room_tier,upgrade_capacity,upgrade_shadow_price,occupancy_shadow_price
+Azure Bay Resort,0,Deluxe,6.0,0.0,0.0
+Azure Bay Resort,1,Deluxe,5.0,0.0,0.0
+Azure Bay Resort,2,Deluxe,3.0,88.943,0.0
+Azure Bay Resort,3,Deluxe,9.0,0.0,0.0
+Azure Bay Resort,4,Deluxe,5.0,6.26,0.0
+Azure Bay Resort,5,Deluxe,4.0,41.818,0.0
+Azure Bay Resort,6,Deluxe,5.0,8.667,0.0
+Azure Bay Resort,7,Deluxe,7.0,0.0,0.0
+Azure Bay Resort,8,Deluxe,4.0,89.593,0.0
+Azure Bay Resort,9,Deluxe,9.0,0.0,0.0
+Azure Bay Resort,10,Deluxe,9.0,14.318,125.522
+Azure Bay Resort,11,Deluxe,8.0,0.0,108.309
+Azure Bay Resort,12,Deluxe,6.0,36.523,0.0
+Azure Bay Resort,13,Deluxe,7.0,0.0,0.0
+Azure Bay Resort,14,Deluxe,7.0,5.279,0.0
+Azure Bay Resort,15,Deluxe,8.0,0.0,0.0
+Azure Bay Resort,16,Deluxe,3.0,51.795,0.0
+Azure Bay Resort,17,Deluxe,5.0,0.0,0.0
+Azure Bay Resort,18,Deluxe,2.0,79.454,0.0
+Azure Bay Resort,19,Deluxe,5.0,0.0,0.0
+Azure Bay Resort,20,Deluxe,4.0,12.99,0.0
+Azure Bay Resort,21,Deluxe,4.0,0.407,0.0
+Azure Bay Resort,22,Deluxe,2.0,86.729,0.0
+Azure Bay Resort,23,Deluxe,6.0,0.0,0.0
+Azure Bay Resort,24,Deluxe,3.0,56.915,0.0
+Azure Bay Resort,25,Deluxe,9.0,0.0,0.0
+Azure Bay Resort,26,Deluxe,6.0,15.045,0.0
+Azure Bay Resort,27,Deluxe,4.0,68.918,0.0
+Azure Bay Resort,28,Deluxe,6.0,0.0,0.0
+Azure Bay Resort,29,Deluxe,1.0,105.475,0.0
+Azure Bay Resort,30,Deluxe,9.0,0.0,0.0
+Azure Bay Resort,31,Deluxe,5.0,12.696,0.0
+Azure Bay Resort,32,Deluxe,8.0,0.0,0.0
+Azure Bay Resort,33,Deluxe,2.0,72.616,0.0
+Azure Bay Resort,34,Deluxe,5.0,9.685,0.0
+Azure Bay Resort,35,Deluxe,5.0,46.083,0.0
+Azure Bay Resort,36,Deluxe,10.0,0.0,0.0
+Azure Bay Resort,37,Deluxe,8.0,0.0,0.0
+Azure Bay Resort,38,Deluxe,3.0,39.05,468.922
+Azure Bay Resort,39,Deluxe,3.0,16.296,479.391
+Azure Bay Resort,40,Deluxe,2.0,84.442,462.9
+Azure Bay Resort,41,Deluxe,4.0,0.0,482.904
+Azure Bay Resort,42,Deluxe,4.0,0.0,482.685
+Azure Bay Resort,43,Deluxe,1.0,97.815,455.398
+Azure Bay Resort,44,Deluxe,5.0,0.0,482.968
+Azure Bay Resort,45,Deluxe,5.0,0.0,482.768
+Azure Bay Resort,46,Deluxe,3.0,60.33,462.679
+Azure Bay Resort,47,Deluxe,6.0,0.0,0.0
+Azure Bay Resort,48,Deluxe,2.0,69.793,0.0
+Azure Bay Resort,49,Deluxe,7.0,0.0,0.0
+Azure Bay Resort,50,Deluxe,4.0,59.654,0.0
+Azure Bay Resort,51,Deluxe,7.0,0.0,0.0
+Azure Bay Resort,52,Deluxe,6.0,27.156,0.0
+Azure Bay Resort,53,Deluxe,7.0,0.0,71.795
+Azure Bay Resort,54,Deluxe,2.0,73.604,0.0
+Azure Bay Resort,55,Deluxe,9.0,0.0,0.0
+Azure Bay Resort,56,Deluxe,4.0,40.497,0.0
+Azure Bay Resort,57,Deluxe,5.0,0.657,466.636
+Azure Bay Resort,58,Deluxe,6.0,25.368,0.0
+Azure Bay Resort,59,Deluxe,6.0,19.124,303.611
+Azure Bay Resort,60,Deluxe,7.0,7.878,0.0
+Azure Bay Resort,61,Deluxe,8.0,0.0,0.0
+Azure Bay Resort,62,Deluxe,4.0,68.796,0.0
+Azure Bay Resort,63,Deluxe,8.0,0.0,0.0
+Azure Bay Resort,64,Deluxe,4.0,21.496,0.0
+Azure Bay Resort,65,Deluxe,5.0,14.083,0.0
+Azure Bay Resort,66,Deluxe,2.0,93.453,0.0
+Azure Bay Resort,67,Deluxe,8.0,0.0,0.0
+Azure Bay Resort,68,Deluxe,3.0,0.0,0.0
+Azure Bay Resort,69,Deluxe,2.0,98.912,0.0
+Azure Bay Resort,70,Deluxe,5.0,19.226,0.0
+Azure Bay Resort,71,Deluxe,10.0,0.0,0.0
+Azure Bay Resort,72,Deluxe,9.0,4.686,0.0
+Azure Bay Resort,73,Deluxe,7.0,32.813,0.0
+Azure Bay Resort,74,Deluxe,8.0,2.092,0.0
+Azure Bay Resort,75,Deluxe,9.0,0.0,0.0
+Azure Bay Resort,76,Deluxe,6.0,27.529,0.0
+Azure Bay Resort,77,Deluxe,4.0,51.991,0.0
+Azure Bay Resort,78,Deluxe,8.0,0.0,0.0
+Azure Bay Resort,79,Deluxe,7.0,0.0,0.0
+Azure Bay Resort,80,Deluxe,3.0,30.005,0.0
+Azure Bay Resort,81,Deluxe,1.0,134.103,0.0
+Azure Bay Resort,82,Deluxe,7.0,0.0,0.0
+Azure Bay Resort,83,Deluxe,4.0,24.762,0.0
+Azure Bay Resort,84,Deluxe,9.0,0.0,0.0
+Azure Bay Resort,85,Deluxe,2.0,36.558,0.0
+Azure Bay Resort,86,Deluxe,1.0,78.136,0.0
+Azure Bay Resort,87,Deluxe,7.0,0.0,0.0
+Azure Bay Resort,88,Deluxe,2.0,50.191,0.0
+Azure Bay Resort,89,Deluxe,4.0,53.14,0.0
+Coral Cliffs Spa,0,Deluxe,7.0,0.0,0.0
+Coral Cliffs Spa,1,Deluxe,2.0,29.393,0.0
+Coral Cliffs Spa,2,Deluxe,5.0,0.0,0.0
+Coral Cliffs Spa,3,Deluxe,8.0,0.0,0.0
+Coral Cliffs Spa,4,Deluxe,4.0,39.8,0.0
+Coral Cliffs Spa,5,Deluxe,5.0,0.735,0.0
+Coral Cliffs Spa,6,Deluxe,5.0,8.047,0.0
+Coral Cliffs Spa,7,Deluxe,4.0,35.104,0.0
+Coral Cliffs Spa,8,Deluxe,8.0,0.0,0.0
+Coral Cliffs Spa,9,Deluxe,7.0,0.0,0.0
+Coral Cliffs Spa,10,Deluxe,3.0,66.694,0.0
+Coral Cliffs Spa,11,Deluxe,9.0,0.0,0.0
+Coral Cliffs Spa,12,Deluxe,8.0,0.0,0.0
+Coral Cliffs Spa,13,Deluxe,4.0,39.012,0.0
+Coral Cliffs Spa,14,Deluxe,8.0,0.0,0.0
+Coral Cliffs Spa,15,Deluxe,4.0,6.913,0.0
+Coral Cliffs Spa,16,Deluxe,4.0,0.0,436.582
+Coral Cliffs Spa,17,Deluxe,2.0,86.037,390.387
+Coral Cliffs Spa,18,Deluxe,3.0,0.0,436.858
+Coral Cliffs Spa,19,Deluxe,2.0,24.281,431.798
+Coral Cliffs Spa,20,Deluxe,3.0,0.0,428.35
+Coral Cliffs Spa,21,Deluxe,2.0,49.996,424.877
+Coral Cliffs Spa,22,Deluxe,4.0,0.0,0.0
+Coral Cliffs Spa,23,Deluxe,3.0,33.895,0.0
+Coral Cliffs Spa,24,Deluxe,6.0,0.0,0.0
+Coral Cliffs Spa,25,Deluxe,3.0,67.736,0.0
+Coral Cliffs Spa,26,Deluxe,8.0,0.0,0.0
+Coral Cliffs Spa,27,Deluxe,7.0,0.0,0.0
+Coral Cliffs Spa,28,Deluxe,2.0,25.244,0.0
+Coral Cliffs Spa,29,Deluxe,2.0,39.859,0.0
+Coral Cliffs Spa,30,Deluxe,3.0,16.62,0.0
+Coral Cliffs Spa,31,Deluxe,6.0,0.0,0.0
+Coral Cliffs Spa,32,Deluxe,3.0,9.723,432.31
+Coral Cliffs Spa,33,Deluxe,2.0,84.249,417.495
+Coral Cliffs Spa,34,Deluxe,3.0,0.0,436.505
+Coral Cliffs Spa,35,Deluxe,2.0,15.045,428.86
+Coral Cliffs Spa,36,Deluxe,3.0,37.611,429.11
+Coral Cliffs Spa,37,Deluxe,4.0,24.942,431.987
+Coral Cliffs Spa,38,Deluxe,8.0,0.0,208.65
+Coral Cliffs Spa,39,Deluxe,6.0,11.409,0.0
+Coral Cliffs Spa,40,Deluxe,7.0,0.0,0.0
+Coral Cliffs Spa,41,Deluxe,1.0,108.06,0.0
+Coral Cliffs Spa,42,Deluxe,3.0,0.0,0.0
+Coral Cliffs Spa,43,Deluxe,3.0,73.086,0.0
+Coral Cliffs Spa,44,Deluxe,5.0,0.0,0.0
+Coral Cliffs Spa,45,Deluxe,6.0,1.348,0.0
+Coral Cliffs Spa,46,Deluxe,5.0,33.875,0.0
+Coral Cliffs Spa,47,Deluxe,7.0,0.0,0.0
+Coral Cliffs Spa,48,Deluxe,2.0,58.087,0.0
+Coral Cliffs Spa,49,Deluxe,6.0,0.0,0.0
+Coral Cliffs Spa,50,Deluxe,2.0,24.103,0.0
+Coral Cliffs Spa,51,Deluxe,3.0,28.437,0.0
+Coral Cliffs Spa,52,Deluxe,6.0,0.0,0.0
+Coral Cliffs Spa,53,Deluxe,8.0,0.0,0.0
+Coral Cliffs Spa,54,Deluxe,5.0,0.0,0.0
+Coral Cliffs Spa,55,Deluxe,2.0,72.043,0.0
+Coral Cliffs Spa,56,Deluxe,5.0,0.0,0.0
+Coral Cliffs Spa,57,Deluxe,2.0,46.299,0.0
+Coral Cliffs Spa,58,Deluxe,7.0,0.0,0.0
+Coral Cliffs Spa,59,Deluxe,6.0,0.0,0.0
+Coral Cliffs Spa,60,Deluxe,2.0,78.771,0.0
+Coral Cliffs Spa,61,Deluxe,2.0,0.0,0.0
+Coral Cliffs Spa,62,Deluxe,2.0,56.294,0.0
+Coral Cliffs Spa,63,Deluxe,8.0,0.0,0.0
+Coral Cliffs Spa,64,Deluxe,4.0,17.508,0.0
+Coral Cliffs Spa,65,Deluxe,6.0,0.0,0.0
+Coral Cliffs Spa,66,Deluxe,5.0,24.874,0.0
+Coral Cliffs Spa,67,Deluxe,5.0,0.0,0.0
+Coral Cliffs Spa,68,Deluxe,2.0,46.815,0.0
+Coral Cliffs Spa,69,Deluxe,7.0,0.0,0.0
+Coral Cliffs Spa,70,Deluxe,3.0,42.656,0.0
+Coral Cliffs Spa,71,Deluxe,5.0,18.637,0.0
+Coral Cliffs Spa,72,Deluxe,6.0,8.723,0.0
+Coral Cliffs Spa,73,Deluxe,7.0,0.0,265.712
+Coral Cliffs Spa,74,Deluxe,7.0,0.0,20.311
+Coral Cliffs Spa,75,Deluxe,2.0,80.002,0.0
+Coral Cliffs Spa,76,Deluxe,5.0,4.023,0.0
+Coral Cliffs Spa,77,Deluxe,5.0,0.0,145.643
+Coral Cliffs Spa,78,Deluxe,6.0,0.0,0.0
+Coral Cliffs Spa,79,Deluxe,2.0,88.706,0.0
+Coral Cliffs Spa,80,Deluxe,3.0,4.366,238.449
+Coral Cliffs Spa,81,Deluxe,4.0,0.0,0.0
+Coral Cliffs Spa,82,Deluxe,3.0,71.833,0.0
+Coral Cliffs Spa,83,Deluxe,4.0,1.17,0.0
+Coral Cliffs Spa,84,Deluxe,5.0,9.418,0.0
+Coral Cliffs Spa,85,Deluxe,5.0,11.93,0.0
+Coral Cliffs Spa,86,Deluxe,4.0,34.543,0.0
+Coral Cliffs Spa,87,Deluxe,4.0,0.31,0.0
+Coral Cliffs Spa,88,Deluxe,3.0,87.882,0.0
+Coral Cliffs Spa,89,Deluxe,6.0,11.986,0.0
+Palm Harbour Grand,0,Deluxe,5.0,0.0,0.0
+Palm Harbour Grand,1,Deluxe,3.0,37.762,0.0
+Palm Harbour Grand,2,Deluxe,8.0,0.0,0.0
+Palm Harbour Grand,3,Deluxe,9.0,0.0,0.0
+Palm Harbour Grand,4,Deluxe,6.0,38.261,0.0
+Palm Harbour Grand,5,Deluxe,8.0,24.146,0.0
+Palm Harbour Grand,6,Deluxe,13.0,0.0,0.0
+Palm Harbour Grand,7,Deluxe,11.0,0.0,0.0
+Palm Harbour Grand,8,Deluxe,9.0,16.783,0.0
+Palm Harbour Grand,9,Deluxe,6.0,37.192,0.0
+Palm Harbour Grand,10,Deluxe,11.0,0.0,0.0
+Palm Harbour Grand,11,Deluxe,4.0,25.482,0.0
+Palm Harbour Grand,12,Deluxe,6.0,21.862,0.0
+Palm Harbour Grand,13,Deluxe,12.0,0.0,0.0
+Palm Harbour Grand,14,Deluxe,8.0,18.402,0.0
+Palm Harbour Grand,15,Deluxe,10.0,0.0,0.0
+Palm Harbour Grand,16,Deluxe,8.0,3.886,0.0
+Palm Harbour Grand,17,Deluxe,8.0,8.065,0.0
+Palm Harbour Grand,18,Deluxe,4.0,63.509,0.0
+Palm Harbour Grand,19,Deluxe,5.0,0.0,0.0
+Palm Harbour Grand,20,Deluxe,6.0,0.0,0.0
+Palm Harbour Grand,21,Deluxe,4.0,44.282,0.0
+Palm Harbour Grand,22,Deluxe,12.0,0.0,0.0
+Palm Harbour Grand,23,Deluxe,5.0,26.216,0.0
+Palm Harbour Grand,24,Deluxe,10.0,0.0,205.998
+Palm Harbour Grand,25,Deluxe,12.0,0.0,142.139
+Palm Harbour Grand,26,Deluxe,11.0,0.0,0.0
+Palm Harbour Grand,27,Deluxe,7.0,20.705,0.0
+Palm Harbour Grand,28,Deluxe,7.0,17.475,0.0
+Palm Harbour Grand,29,Deluxe,13.0,0.0,0.0
+Palm Harbour Grand,30,Deluxe,9.0,0.0,0.0
+Palm Harbour Grand,31,Deluxe,10.0,18.88,0.0
+Palm Harbour Grand,32,Deluxe,11.0,0.0,0.0
+Palm Harbour Grand,33,Deluxe,11.0,0.0,0.0
+Palm Harbour Grand,34,Deluxe,4.0,59.728,0.0
+Palm Harbour Grand,35,Deluxe,8.0,0.0,0.0
+Palm Harbour Grand,36,Deluxe,3.0,65.676,0.0
+Palm Harbour Grand,37,Deluxe,8.0,0.0,0.0
+Palm Harbour Grand,38,Deluxe,11.0,0.0,0.0
+Palm Harbour Grand,39,Deluxe,7.0,6.793,0.0
+Palm Harbour Grand,40,Deluxe,6.0,0.077,0.0
+Palm Harbour Grand,41,Deluxe,2.0,61.676,0.0
+Palm Harbour Grand,42,Deluxe,12.0,0.0,0.0
+Palm Harbour Grand,43,Deluxe,5.0,0.0,0.0
+Palm Harbour Grand,44,Deluxe,2.0,40.69,347.593
+Palm Harbour Grand,45,Deluxe,3.0,0.0,354.911
+Palm Harbour Grand,46,Deluxe,3.0,35.921,348.626
+Palm Harbour Grand,47,Deluxe,5.0,0.556,353.894
+Palm Harbour Grand,48,Deluxe,5.0,0.221,356.225
+Palm Harbour Grand,49,Deluxe,4.0,10.495,349.917
+Palm Harbour Grand,50,Deluxe,2.0,61.397,0.0
+Palm Harbour Grand,51,Deluxe,2.0,21.752,0.0
+Palm Harbour Grand,52,Deluxe,4.0,0.0,0.0
+Palm Harbour Grand,53,Deluxe,1.0,63.861,0.0
+Palm Harbour Grand,54,Deluxe,9.0,0.0,0.0
+Palm Harbour Grand,55,Deluxe,3.0,15.398,0.0
+Palm Harbour Grand,56,Deluxe,4.0,35.205,0.0
+Palm Harbour Grand,57,Deluxe,5.0,0.0,0.0
+Palm Harbour Grand,58,Deluxe,6.0,0.0,0.0
+Palm Harbour Grand,59,Deluxe,2.0,42.753,0.0
+Palm Harbour Grand,60,Deluxe,1.0,3.13,0.0
+Palm Harbour Grand,61,Deluxe,11.0,0.0,101.465
+Palm Harbour Grand,62,Deluxe,1.0,75.953,0.0
+Palm Harbour Grand,63,Deluxe,7.0,0.0,0.0
+Palm Harbour Grand,64,Deluxe,8.0,0.0,186.3
+Palm Harbour Grand,65,Deluxe,5.0,15.709,0.0
+Palm Harbour Grand,66,Deluxe,6.0,25.032,0.0
+Palm Harbour Grand,67,Deluxe,16.0,0.0,347.801
+Palm Harbour Grand,68,Deluxe,10.0,0.0,0.0
+Palm Harbour Grand,69,Deluxe,4.0,45.185,0.0
+Palm Harbour Grand,70,Deluxe,5.0,0.0,0.0
+Palm Harbour Grand,71,Deluxe,4.0,26.501,0.0
+Palm Harbour Grand,72,Deluxe,6.0,0.0,0.0
+Palm Harbour Grand,73,Deluxe,7.0,0.0,0.0
+Palm Harbour Grand,74,Deluxe,3.0,72.996,0.0
+Palm Harbour Grand,75,Deluxe,5.0,0.0,0.0
+Palm Harbour Grand,76,Deluxe,11.0,0.0,0.0
+Palm Harbour Grand,77,Deluxe,2.0,58.172,0.0
+Palm Harbour Grand,78,Deluxe,6.0,0.0,0.0
+Palm Harbour Grand,79,Deluxe,9.0,0.0,0.0
+Palm Harbour Grand,80,Deluxe,4.0,9.217,0.0
+Palm Harbour Grand,81,Deluxe,2.0,75.895,338.121
+Palm Harbour Grand,82,Deluxe,4.0,0.0,356.434
+Palm Harbour Grand,83,Deluxe,5.0,0.0,354.32
+Palm Harbour Grand,84,Deluxe,2.0,35.666,344.869
+Palm Harbour Grand,85,Deluxe,3.0,0.0,355.055
+Palm Harbour Grand,86,Deluxe,2.0,0.0,355.777
+Palm Harbour Grand,87,Deluxe,1.0,93.966,0.0
+Palm Harbour Grand,88,Deluxe,7.0,0.0,0.0
+Palm Harbour Grand,89,Deluxe,6.0,27.11,0.0
+Summit Ridge Lodge,0,Deluxe,4.0,0.0,0.0
+Summit Ridge Lodge,1,Deluxe,7.0,0.0,0.0
+Summit Ridge Lodge,2,Deluxe,3.0,45.779,0.0
+Summit Ridge Lodge,3,Deluxe,5.0,0.0,0.0
+Summit Ridge Lodge,4,Deluxe,3.0,54.787,0.0
+Summit Ridge Lodge,5,Deluxe,3.0,7.001,0.0
+Summit Ridge Lodge,6,Deluxe,2.0,54.692,0.0
+Summit Ridge Lodge,7,Deluxe,3.0,10.124,0.0
+Summit Ridge Lodge,8,Deluxe,7.0,0.0,0.0
+Summit Ridge Lodge,9,Deluxe,4.0,11.947,0.0
+Summit Ridge Lodge,10,Deluxe,5.0,0.0,0.0
+Summit Ridge Lodge,11,Deluxe,3.0,51.469,0.0
+Summit Ridge Lodge,12,Deluxe,4.0,0.0,0.0
+Summit Ridge Lodge,13,Deluxe,5.0,0.0,0.0
+Summit Ridge Lodge,14,Deluxe,3.0,55.743,0.0
+Summit Ridge Lodge,15,Deluxe,7.0,0.0,0.0
+Summit Ridge Lodge,16,Deluxe,6.0,0.0,0.0
+Summit Ridge Lodge,17,Deluxe,5.0,6.313,0.0
+Summit Ridge Lodge,18,Deluxe,3.0,30.036,0.0
+Summit Ridge Lodge,19,Deluxe,3.0,31.351,0.0
+Summit Ridge Lodge,20,Deluxe,7.0,0.0,0.0
+Summit Ridge Lodge,21,Deluxe,4.0,0.0,0.0
+Summit Ridge Lodge,22,Deluxe,2.0,69.21,0.0
+Summit Ridge Lodge,23,Deluxe,4.0,0.0,0.0
+Summit Ridge Lodge,24,Deluxe,6.0,0.0,0.0
+Summit Ridge Lodge,25,Deluxe,5.0,0.0,0.0
+Summit Ridge Lodge,26,Deluxe,2.0,62.165,387.847
+Summit Ridge Lodge,27,Deluxe,2.0,0.401,400.41
+Summit Ridge Lodge,28,Deluxe,1.0,90.001,384.01
+Summit Ridge Lodge,29,Deluxe,3.0,0.0,400.28
+Summit Ridge Lodge,30,Deluxe,2.0,19.61,396.607
+Summit Ridge Lodge,31,Deluxe,2.0,10.027,400.455
+Summit Ridge Lodge,32,Deluxe,1.0,84.423,385.417
+Summit Ridge Lodge,33,Deluxe,3.0,0.0,398.149
+Summit Ridge Lodge,34,Deluxe,2.0,11.541,399.744
+Summit Ridge Lodge,35,Deluxe,2.0,46.206,0.0
+Summit Ridge Lodge,36,Deluxe,4.0,0.0,0.0
+Summit Ridge Lodge,37,Deluxe,3.0,3.485,0.0
+Summit Ridge Lodge,38,Deluxe,2.0,67.964,0.0
+Summit Ridge Lodge,39,Deluxe,4.0,0.0,0.0
+Summit Ridge Lodge,40,Deluxe,3.0,23.091,0.0
+Summit Ridge Lodge,41,Deluxe,6.0,0.0,0.0
+Summit Ridge Lodge,42,Deluxe,3.0,28.197,0.0
+Summit Ridge Lodge,43,Deluxe,5.0,0.0,0.0
+Summit Ridge Lodge,44,Deluxe,3.0,35.272,0.0
+Summit Ridge Lodge,45,Deluxe,4.0,0.0,0.0
+Summit Ridge Lodge,46,Deluxe,4.0,0.0,0.0
+Summit Ridge Lodge,47,Deluxe,3.0,21.809,0.0
+Summit Ridge Lodge,48,Deluxe,6.0,0.0,0.0
+Summit Ridge Lodge,49,Deluxe,3.0,20.278,0.0
+Summit Ridge Lodge,50,Deluxe,2.0,58.005,0.0
+Summit Ridge Lodge,51,Deluxe,4.0,0.0,0.0
+Summit Ridge Lodge,52,Deluxe,5.0,0.0,0.0
+Summit Ridge Lodge,53,Deluxe,1.0,55.791,0.0
+Summit Ridge Lodge,54,Deluxe,3.0,0.0,0.0
+Summit Ridge Lodge,55,Deluxe,5.0,0.0,0.0
+Summit Ridge Lodge,56,Deluxe,5.0,40.957,0.0
+Summit Ridge Lodge,57,Deluxe,6.0,0.0,0.0
+Summit Ridge Lodge,58,Deluxe,4.0,10.752,0.0
+Summit Ridge Lodge,59,Deluxe,4.0,0.0,0.0
+Summit Ridge Lodge,60,Deluxe,3.0,52.735,0.0
+Summit Ridge Lodge,61,Deluxe,6.0,0.0,0.0
+Summit Ridge Lodge,62,Deluxe,3.0,8.106,0.0
+Summit Ridge Lodge,63,Deluxe,5.0,0.0,0.0
+Summit Ridge Lodge,64,Deluxe,3.0,65.874,0.0
+Summit Ridge Lodge,65,Deluxe,4.0,0.0,0.0
+Summit Ridge Lodge,66,Deluxe,5.0,0.0,0.0
+Summit Ridge Lodge,67,Deluxe,4.0,42.895,0.0
+Summit Ridge Lodge,68,Deluxe,5.0,0.0,0.0
+Summit Ridge Lodge,69,Deluxe,3.0,49.095,0.0
+Summit Ridge Lodge,70,Deluxe,4.0,0.0,0.0
+Summit Ridge Lodge,71,Deluxe,3.0,31.751,0.0
+Summit Ridge Lodge,72,Deluxe,3.0,6.721,0.0
+Summit Ridge Lodge,73,Deluxe,3.0,0.0,0.0
+Summit Ridge Lodge,74,Deluxe,2.0,7.888,0.0
+Summit Ridge Lodge,75,Deluxe,2.0,71.71,0.0
+Summit Ridge Lodge,76,Deluxe,4.0,0.0,0.0
+Summit Ridge Lodge,77,Deluxe,4.0,0.0,0.0
+Summit Ridge Lodge,78,Deluxe,4.0,0.0,0.0
+Summit Ridge Lodge,79,Deluxe,1.0,62.389,0.0
+Summit Ridge Lodge,80,Deluxe,3.0,0.0,0.0
+Summit Ridge Lodge,81,Deluxe,2.0,32.972,0.0
+Summit Ridge Lodge,82,Deluxe,5.0,0.0,0.0
+Summit Ridge Lodge,83,Deluxe,5.0,0.0,0.0
+Summit Ridge Lodge,84,Deluxe,2.0,82.961,0.0
+Summit Ridge Lodge,85,Deluxe,4.0,0.0,0.0
+Summit Ridge Lodge,86,Deluxe,3.0,18.501,0.0
+Summit Ridge Lodge,87,Deluxe,5.0,0.0,396.973
+Summit Ridge Lodge,88,Deluxe,3.0,61.452,125.73
+Summit Ridge Lodge,89,Deluxe,4.0,30.753,0.0
+Old Town Heritage,0,Deluxe,5.0,0.0,0.0
+Old Town Heritage,1,Deluxe,3.0,0.0,0.0
+Old Town Heritage,2,Deluxe,3.0,11.873,0.0
+Old Town Heritage,3,Deluxe,3.0,13.712,0.0
+Old Town Heritage,4,Deluxe,5.0,0.0,0.0
+Old Town Heritage,5,Deluxe,3.0,41.846,0.0
+Old Town Heritage,6,Deluxe,6.0,0.0,0.0
+Old Town Heritage,7,Deluxe,6.0,9.014,0.0
+Old Town Heritage,8,Deluxe,6.0,0.0,0.0
+Old Town Heritage,9,Deluxe,5.0,0.0,0.0
+Old Town Heritage,10,Deluxe,2.0,28.487,321.574
+Old Town Heritage,11,Deluxe,1.0,0.0,332.903
+Old Town Heritage,12,Deluxe,1.0,36.904,325.528
+Old Town Heritage,13,Deluxe,1.0,32.106,322.672
+Old Town Heritage,14,Deluxe,2.0,0.007,327.877
+Old Town Heritage,15,Deluxe,2.0,16.031,329.75
+Old Town Heritage,16,Deluxe,6.0,0.0,0.0
+Old Town Heritage,17,Deluxe,2.0,24.716,0.0
+Old Town Heritage,18,Deluxe,6.0,0.0,0.0
+Old Town Heritage,19,Deluxe,4.0,24.291,0.0
+Old Town Heritage,20,Deluxe,4.0,3.667,0.0
+Old Town Heritage,21,Deluxe,6.0,0.0,0.0
+Old Town Heritage,22,Deluxe,4.0,0.0,0.0
+Old Town Heritage,23,Deluxe,4.0,32.583,0.0
+Old Town Heritage,24,Deluxe,4.0,0.0,0.0
+Old Town Heritage,25,Deluxe,2.0,12.51,0.0
+Old Town Heritage,26,Deluxe,3.0,0.0,0.0
+Old Town Heritage,27,Deluxe,2.0,13.526,0.0
+Old Town Heritage,28,Deluxe,2.0,66.361,0.0
+Old Town Heritage,29,Deluxe,5.0,0.0,0.0
+Old Town Heritage,30,Deluxe,5.0,0.0,0.0
+Old Town Heritage,31,Deluxe,4.0,0.0,0.0
+Old Town Heritage,32,Deluxe,3.0,17.9,0.0
+Old Town Heritage,33,Deluxe,4.0,27.956,0.0
+Old Town Heritage,34,Deluxe,4.0,0.681,0.0
+Old Town Heritage,35,Deluxe,5.0,0.0,0.0
+Old Town Heritage,36,Deluxe,5.0,0.0,0.0
+Old Town Heritage,37,Deluxe,3.0,18.709,0.0
+Old Town Heritage,38,Deluxe,3.0,21.53,0.0
+Old Town Heritage,39,Deluxe,3.0,17.68,0.0
+Old Town Heritage,40,Deluxe,4.0,0.0,0.0
+Old Town Heritage,41,Deluxe,3.0,8.751,0.0
+Old Town Heritage,42,Deluxe,4.0,1.695,0.0
+Old Town Heritage,43,Deluxe,4.0,40.295,0.0
+Old Town Heritage,44,Deluxe,4.0,0.0,0.0
+Old Town Heritage,45,Deluxe,3.0,24.384,0.0
+Old Town Heritage,46,Deluxe,3.0,0.0,0.0
+Old Town Heritage,47,Deluxe,2.0,26.189,0.0
+Old Town Heritage,48,Deluxe,2.0,35.95,0.0
+Old Town Heritage,49,Deluxe,5.0,0.0,0.0
+Old Town Heritage,50,Deluxe,4.0,0.0,0.0
+Old Town Heritage,51,Deluxe,3.0,34.842,0.0
+Old Town Heritage,52,Deluxe,4.0,0.0,0.0
+Old Town Heritage,53,Deluxe,5.0,0.0,0.0
+Old Town Heritage,54,Deluxe,3.0,44.807,0.0
+Old Town Heritage,55,Deluxe,5.0,0.0,0.0
+Old Town Heritage,56,Deluxe,5.0,0.0,0.0
+Old Town Heritage,57,Deluxe,4.0,20.018,0.0
+Old Town Heritage,58,Deluxe,4.0,0.0,0.0
+Old Town Heritage,59,Deluxe,2.0,29.979,0.0
+Old Town Heritage,60,Deluxe,5.0,0.0,0.0
+Old Town Heritage,61,Deluxe,3.0,11.404,0.0
+Old Town Heritage,62,Deluxe,5.0,0.0,0.0
+Old Town Heritage,63,Deluxe,4.0,0.0,0.0
+Old Town Heritage,64,Deluxe,1.0,69.002,0.0
+Old Town Heritage,65,Deluxe,2.0,15.272,0.0
+Old Town Heritage,66,Deluxe,4.0,0.0,0.0
+Old Town Heritage,67,Deluxe,4.0,0.0,0.0
+Old Town Heritage,68,Deluxe,2.0,49.886,0.0
+Old Town Heritage,69,Deluxe,5.0,0.0,0.0
+Old Town Heritage,70,Deluxe,5.0,0.0,0.0
+Old Town Heritage,71,Deluxe,4.0,0.0,0.0
+Old Town Heritage,72,Deluxe,2.0,23.509,327.011
+Old Town Heritage,73,Deluxe,1.0,60.652,320.905
+Old Town Heritage,74,Deluxe,2.0,0.0,332.967
+Old Town Heritage,75,Deluxe,1.0,15.486,324.398
+Old Town Heritage,76,Deluxe,2.0,0.0,332.924
+Old Town Heritage,77,Deluxe,1.0,54.688,312.604
+Old Town Heritage,78,Deluxe,4.0,0.0,0.0
+Old Town Heritage,79,Deluxe,3.0,0.0,0.0
+Old Town Heritage,80,Deluxe,2.0,46.289,0.0
+Old Town Heritage,81,Deluxe,5.0,0.0,0.0
+Old Town Heritage,82,Deluxe,3.0,0.0,0.0
+Old Town Heritage,83,Deluxe,4.0,32.269,0.0
+Old Town Heritage,84,Deluxe,5.0,0.0,0.0
+Old Town Heritage,85,Deluxe,5.0,0.0,0.0
+Old Town Heritage,86,Deluxe,5.0,0.0,0.0
+Old Town Heritage,87,Deluxe,2.0,61.371,0.0
+Old Town Heritage,88,Deluxe,4.0,15.343,0.0
+Old Town Heritage,89,Deluxe,6.0,3.597,0.0
+Azure Bay Resort,0,Oceanfront Suite,4.0,0.0,0.0
+Azure Bay Resort,1,Oceanfront Suite,5.0,0.0,0.0
+Azure Bay Resort,2,Oceanfront Suite,2.0,28.555,0.0
+Azure Bay Resort,3,Oceanfront Suite,3.0,37.299,0.0
+Azure Bay Resort,4,Oceanfront Suite,5.0,0.0,0.0
+Azure Bay Resort,5,Oceanfront Suite,5.0,0.0,0.0
+Azure Bay Resort,6,Oceanfront Suite,4.0,6.342,0.0
+Azure Bay Resort,7,Oceanfront Suite,2.0,30.399,0.0
+Azure Bay Resort,8,Oceanfront Suite,1.0,30.82,0.0
+Azure Bay Resort,9,Oceanfront Suite,2.0,2.235,0.0
+Azure Bay Resort,10,Oceanfront Suite,2.0,30.692,125.522
+Azure Bay Resort,11,Oceanfront Suite,4.0,0.0,108.309
+Azure Bay Resort,12,Oceanfront Suite,2.0,81.201,0.0
+Azure Bay Resort,13,Oceanfront Suite,4.0,0.0,0.0
+Azure Bay Resort,14,Oceanfront Suite,4.0,0.0,0.0
+Azure Bay Resort,15,Oceanfront Suite,4.0,0.0,0.0
+Azure Bay Resort,16,Oceanfront Suite,2.0,46.941,0.0
+Azure Bay Resort,17,Oceanfront Suite,4.0,0.0,0.0
+Azure Bay Resort,18,Oceanfront Suite,3.0,31.424,0.0
+Azure Bay Resort,19,Oceanfront Suite,5.0,0.0,0.0
+Azure Bay Resort,20,Oceanfront Suite,2.0,0.0,0.0
+Azure Bay Resort,21,Oceanfront Suite,2.0,52.84,0.0
+Azure Bay Resort,22,Oceanfront Suite,5.0,0.0,0.0
+Azure Bay Resort,23,Oceanfront Suite,3.0,0.001,0.0
+Azure Bay Resort,24,Oceanfront Suite,2.0,13.381,0.0
+Azure Bay Resort,25,Oceanfront Suite,2.0,69.003,0.0
+Azure Bay Resort,26,Oceanfront Suite,4.0,0.0,0.0
+Azure Bay Resort,27,Oceanfront Suite,5.0,0.0,0.0
+Azure Bay Resort,28,Oceanfront Suite,3.0,11.519,0.0
+Azure Bay Resort,29,Oceanfront Suite,5.0,0.0,0.0
+Azure Bay Resort,30,Oceanfront Suite,2.0,85.8,0.0
+Azure Bay Resort,31,Oceanfront Suite,3.0,8.959,0.0
+Azure Bay Resort,32,Oceanfront Suite,3.0,0.0,0.0
+Azure Bay Resort,33,Oceanfront Suite,2.0,27.86,0.0
+Azure Bay Resort,34,Oceanfront Suite,2.0,39.315,0.0
+Azure Bay Resort,35,Oceanfront Suite,3.0,0.0,0.0
+Azure Bay Resort,36,Oceanfront Suite,5.0,0.0,0.0
+Azure Bay Resort,37,Oceanfront Suite,4.0,0.0,0.0
+Azure Bay Resort,38,Oceanfront Suite,1.0,69.157,468.922
+Azure Bay Resort,39,Oceanfront Suite,2.0,0.0,479.391
+Azure Bay Resort,40,Oceanfront Suite,1.0,34.062,462.9
+Azure Bay Resort,41,Oceanfront Suite,2.0,0.0,482.904
+Azure Bay Resort,42,Oceanfront Suite,1.0,0.0,482.685
+Azure Bay Resort,43,Oceanfront Suite,0.0,90.843,455.398
+Azure Bay Resort,44,Oceanfront Suite,2.0,0.0,482.968
+Azure Bay Resort,45,Oceanfront Suite,2.0,0.0,482.768
+Azure Bay Resort,46,Oceanfront Suite,1.0,99.487,462.679
+Azure Bay Resort,47,Oceanfront Suite,3.0,0.0,0.0
+Azure Bay Resort,48,Oceanfront Suite,3.0,34.224,0.0
+Azure Bay Resort,49,Oceanfront Suite,4.0,0.0,0.0
+Azure Bay Resort,50,Oceanfront Suite,3.0,16.539,0.0
+Azure Bay Resort,51,Oceanfront Suite,2.0,23.123,0.0
+Azure Bay Resort,52,Oceanfront Suite,2.0,15.098,0.0
+Azure Bay Resort,53,Oceanfront Suite,2.0,43.801,71.795
+Azure Bay Resort,54,Oceanfront Suite,3.0,2.445,0.0
+Azure Bay Resort,55,Oceanfront Suite,4.0,0.0,0.0
+Azure Bay Resort,56,Oceanfront Suite,3.0,7.901,0.0
+Azure Bay Resort,57,Oceanfront Suite,3.0,0.0,466.636
+Azure Bay Resort,58,Oceanfront Suite,1.0,32.015,0.0
+Azure Bay Resort,59,Oceanfront Suite,5.0,0.0,303.611
+Azure Bay Resort,60,Oceanfront Suite,4.0,0.0,0.0
+Azure Bay Resort,61,Oceanfront Suite,1.0,76.675,0.0
+Azure Bay Resort,62,Oceanfront Suite,1.0,52.702,0.0
+Azure Bay Resort,63,Oceanfront Suite,3.0,0.0,0.0
+Azure Bay Resort,64,Oceanfront Suite,1.0,41.591,0.0
+Azure Bay Resort,65,Oceanfront Suite,4.0,0.0,0.0
+Azure Bay Resort,66,Oceanfront Suite,2.0,0.0,0.0
+Azure Bay Resort,67,Oceanfront Suite,1.0,51.064,0.0
+Azure Bay Resort,68,Oceanfront Suite,4.0,0.0,0.0
+Azure Bay Resort,69,Oceanfront Suite,1.0,31.059,0.0
+Azure Bay Resort,70,Oceanfront Suite,2.0,0.0,0.0
+Azure Bay Resort,71,Oceanfront Suite,1.0,70.171,0.0
+Azure Bay Resort,72,Oceanfront Suite,1.0,2.098,0.0
+Azure Bay Resort,73,Oceanfront Suite,0.0,142.782,0.0
+Azure Bay Resort,74,Oceanfront Suite,1.0,0.0,0.0
+Azure Bay Resort,75,Oceanfront Suite,1.0,9.717,0.0
+Azure Bay Resort,76,Oceanfront Suite,1.0,35.229,0.0
+Azure Bay Resort,77,Oceanfront Suite,3.0,0.0,0.0
+Azure Bay Resort,78,Oceanfront Suite,3.0,0.0,0.0
+Azure Bay Resort,79,Oceanfront Suite,2.0,32.061,0.0
+Azure Bay Resort,80,Oceanfront Suite,2.0,56.81,0.0
+Azure Bay Resort,81,Oceanfront Suite,3.0,13.975,0.0
+Azure Bay Resort,82,Oceanfront Suite,4.0,0.0,0.0
+Azure Bay Resort,83,Oceanfront Suite,4.0,0.0,0.0
+Azure Bay Resort,84,Oceanfront Suite,1.0,112.788,0.0
+Azure Bay Resort,85,Oceanfront Suite,1.0,7.172,0.0
+Azure Bay Resort,86,Oceanfront Suite,1.0,27.169,0.0
+Azure Bay Resort,87,Oceanfront Suite,1.0,40.016,0.0
+Azure Bay Resort,88,Oceanfront Suite,3.0,0.0,0.0
+Azure Bay Resort,89,Oceanfront Suite,3.0,35.384,0.0
+Coral Cliffs Spa,0,Oceanfront Suite,2.0,0.0,0.0
+Coral Cliffs Spa,1,Oceanfront Suite,1.0,19.33,0.0
+Coral Cliffs Spa,2,Oceanfront Suite,2.0,1.04,0.0
+Coral Cliffs Spa,3,Oceanfront Suite,2.0,8.289,0.0
+Coral Cliffs Spa,4,Oceanfront Suite,2.0,9.96,0.0
+Coral Cliffs Spa,5,Oceanfront Suite,3.0,0.055,0.0
+Coral Cliffs Spa,6,Oceanfront Suite,3.0,0.0,0.0
+Coral Cliffs Spa,7,Oceanfront Suite,3.0,34.115,0.0
+Coral Cliffs Spa,8,Oceanfront Suite,3.0,0.0,0.0
+Coral Cliffs Spa,9,Oceanfront Suite,3.0,0.0,0.0
+Coral Cliffs Spa,10,Oceanfront Suite,2.0,29.836,0.0
+Coral Cliffs Spa,11,Oceanfront Suite,3.0,0.0,0.0
+Coral Cliffs Spa,12,Oceanfront Suite,3.0,17.776,0.0
+Coral Cliffs Spa,13,Oceanfront Suite,2.0,1.194,0.0
+Coral Cliffs Spa,14,Oceanfront Suite,3.0,0.0,0.0
+Coral Cliffs Spa,15,Oceanfront Suite,2.0,5.978,0.0
+Coral Cliffs Spa,16,Oceanfront Suite,1.0,4.635,436.582
+Coral Cliffs Spa,17,Oceanfront Suite,0.0,357.121,390.387
+Coral Cliffs Spa,18,Oceanfront Suite,1.0,0.0,436.858
+Coral Cliffs Spa,19,Oceanfront Suite,1.0,0.0,431.798
+Coral Cliffs Spa,20,Oceanfront Suite,0.0,97.706,428.35
+Coral Cliffs Spa,21,Oceanfront Suite,1.0,21.695,424.877
+Coral Cliffs Spa,22,Oceanfront Suite,3.0,0.0,0.0
+Coral Cliffs Spa,23,Oceanfront Suite,2.0,14.844,0.0
+Coral Cliffs Spa,24,Oceanfront Suite,3.0,0.0,0.0
+Coral Cliffs Spa,25,Oceanfront Suite,1.0,24.623,0.0
+Coral Cliffs Spa,26,Oceanfront Suite,1.0,48.006,0.0
+Coral Cliffs Spa,27,Oceanfront Suite,1.0,9.071,0.0
+Coral Cliffs Spa,28,Oceanfront Suite,4.0,0.0,0.0
+Coral Cliffs Spa,29,Oceanfront Suite,1.0,23.876,0.0
+Coral Cliffs Spa,30,Oceanfront Suite,2.0,0.0,0.0
+Coral Cliffs Spa,31,Oceanfront Suite,2.0,0.0,0.0
+Coral Cliffs Spa,32,Oceanfront Suite,1.0,25.421,432.31
+Coral Cliffs Spa,33,Oceanfront Suite,1.0,38.714,417.495
+Coral Cliffs Spa,34,Oceanfront Suite,1.0,0.0,436.505
+Coral Cliffs Spa,35,Oceanfront Suite,1.0,29.828,428.86
+Coral Cliffs Spa,36,Oceanfront Suite,1.0,28.639,429.11
+Coral Cliffs Spa,37,Oceanfront Suite,1.0,0.0,431.987
+Coral Cliffs Spa,38,Oceanfront Suite,2.0,0.0,208.65
+Coral Cliffs Spa,39,Oceanfront Suite,0.0,179.121,0.0
+Coral Cliffs Spa,40,Oceanfront Suite,2.0,0.0,0.0
+Coral Cliffs Spa,41,Oceanfront Suite,0.0,163.793,0.0
+Coral Cliffs Spa,42,Oceanfront Suite,1.0,0.0,0.0
+Coral Cliffs Spa,43,Oceanfront Suite,4.0,0.0,0.0
+Coral Cliffs Spa,44,Oceanfront Suite,3.0,0.0,0.0
+Coral Cliffs Spa,45,Oceanfront Suite,2.0,0.0,0.0
+Coral Cliffs Spa,46,Oceanfront Suite,1.0,102.732,0.0
+Coral Cliffs Spa,47,Oceanfront Suite,2.0,0.0,0.0
+Coral Cliffs Spa,48,Oceanfront Suite,2.0,0.0,0.0
+Coral Cliffs Spa,49,Oceanfront Suite,1.0,45.429,0.0
+Coral Cliffs Spa,50,Oceanfront Suite,2.0,0.0,0.0
+Coral Cliffs Spa,51,Oceanfront Suite,0.0,52.417,0.0
+Coral Cliffs Spa,52,Oceanfront Suite,1.0,0.0,0.0
+Coral Cliffs Spa,53,Oceanfront Suite,2.0,0.0,0.0
+Coral Cliffs Spa,54,Oceanfront Suite,0.0,62.41,0.0
+Coral Cliffs Spa,55,Oceanfront Suite,0.0,84.754,0.0
+Coral Cliffs Spa,56,Oceanfront Suite,3.0,0.0,0.0
+Coral Cliffs Spa,57,Oceanfront Suite,4.0,0.0,0.0
+Coral Cliffs Spa,58,Oceanfront Suite,2.0,25.806,0.0
+Coral Cliffs Spa,59,Oceanfront Suite,3.0,0.0,0.0
+Coral Cliffs Spa,60,Oceanfront Suite,3.0,0.0,0.0
+Coral Cliffs Spa,61,Oceanfront Suite,0.0,144.55,0.0
+Coral Cliffs Spa,62,Oceanfront Suite,1.0,0.0,0.0
+Coral Cliffs Spa,63,Oceanfront Suite,1.0,0.0,0.0
+Coral Cliffs Spa,64,Oceanfront Suite,0.0,104.208,0.0
+Coral Cliffs Spa,65,Oceanfront Suite,2.0,0.0,0.0
+Coral Cliffs Spa,66,Oceanfront Suite,1.0,0.0,0.0
+Coral Cliffs Spa,67,Oceanfront Suite,1.0,0.0,0.0
+Coral Cliffs Spa,68,Oceanfront Suite,0.0,102.603,0.0
+Coral Cliffs Spa,69,Oceanfront Suite,1.0,0.0,0.0
+Coral Cliffs Spa,70,Oceanfront Suite,3.0,0.0,0.0
+Coral Cliffs Spa,71,Oceanfront Suite,0.0,71.301,0.0
+Coral Cliffs Spa,72,Oceanfront Suite,1.0,8.827,0.0
+Coral Cliffs Spa,73,Oceanfront Suite,2.0,0.0,265.712
+Coral Cliffs Spa,74,Oceanfront Suite,1.0,43.772,20.311
+Coral Cliffs Spa,75,Oceanfront Suite,2.0,0.0,0.0
+Coral Cliffs Spa,76,Oceanfront Suite,1.0,14.545,0.0
+Coral Cliffs Spa,77,Oceanfront Suite,1.0,15.376,145.643
+Coral Cliffs Spa,78,Oceanfront Suite,2.0,15.479,0.0
+Coral Cliffs Spa,79,Oceanfront Suite,3.0,0.0,0.0
+Coral Cliffs Spa,80,Oceanfront Suite,3.0,28.63,238.449
+Coral Cliffs Spa,81,Oceanfront Suite,3.0,3.302,0.0
+Coral Cliffs Spa,82,Oceanfront Suite,2.0,49.758,0.0
+Coral Cliffs Spa,83,Oceanfront Suite,2.0,0.0,0.0
+Coral Cliffs Spa,84,Oceanfront Suite,0.0,116.936,0.0
+Coral Cliffs Spa,85,Oceanfront Suite,1.0,16.246,0.0
+Coral Cliffs Spa,86,Oceanfront Suite,2.0,0.0,0.0
+Coral Cliffs Spa,87,Oceanfront Suite,1.0,45.167,0.0
+Coral Cliffs Spa,88,Oceanfront Suite,3.0,0.0,0.0
+Coral Cliffs Spa,89,Oceanfront Suite,2.0,45.294,0.0
+Palm Harbour Grand,0,Oceanfront Suite,5.0,0.0,0.0
+Palm Harbour Grand,1,Oceanfront Suite,5.0,0.0,0.0
+Palm Harbour Grand,2,Oceanfront Suite,6.0,0.0,0.0
+Palm Harbour Grand,3,Oceanfront Suite,2.0,55.996,0.0
+Palm Harbour Grand,4,Oceanfront Suite,6.0,0.0,0.0
+Palm Harbour Grand,5,Oceanfront Suite,5.0,0.0,0.0
+Palm Harbour Grand,6,Oceanfront Suite,3.0,40.046,0.0
+Palm Harbour Grand,7,Oceanfront Suite,6.0,0.0,0.0
+Palm Harbour Grand,8,Oceanfront Suite,6.0,0.0,0.0
+Palm Harbour Grand,9,Oceanfront Suite,3.0,32.543,0.0
+Palm Harbour Grand,10,Oceanfront Suite,6.0,0.0,0.0
+Palm Harbour Grand,11,Oceanfront Suite,3.0,24.293,0.0
+Palm Harbour Grand,12,Oceanfront Suite,5.0,0.0,0.0
+Palm Harbour Grand,13,Oceanfront Suite,7.0,0.0,0.0
+Palm Harbour Grand,14,Oceanfront Suite,4.0,4.267,0.0
+Palm Harbour Grand,15,Oceanfront Suite,6.0,0.0,0.0
+Palm Harbour Grand,16,Oceanfront Suite,4.0,21.394,0.0
+Palm Harbour Grand,17,Oceanfront Suite,5.0,0.0,0.0
+Palm Harbour Grand,18,Oceanfront Suite,4.0,0.0,0.0
+Palm Harbour Grand,19,Oceanfront Suite,3.0,27.916,0.0
+Palm Harbour Grand,20,Oceanfront Suite,4.0,0.0,0.0
+Palm Harbour Grand,21,Oceanfront Suite,4.0,0.0,0.0
+Palm Harbour Grand,22,Oceanfront Suite,2.0,14.737,0.0
+Palm Harbour Grand,23,Oceanfront Suite,2.0,32.079,0.0
+Palm Harbour Grand,24,Oceanfront Suite,4.0,0.0,205.998
+Palm Harbour Grand,25,Oceanfront Suite,2.0,26.474,142.139
+Palm Harbour Grand,26,Oceanfront Suite,3.0,12.943,0.0
+Palm Harbour Grand,27,Oceanfront Suite,6.0,0.0,0.0
+Palm Harbour Grand,28,Oceanfront Suite,6.0,0.0,0.0
+Palm Harbour Grand,29,Oceanfront Suite,6.0,0.0,0.0
+Palm Harbour Grand,30,Oceanfront Suite,4.0,36.255,0.0
+Palm Harbour Grand,31,Oceanfront Suite,6.0,0.0,0.0
+Palm Harbour Grand,32,Oceanfront Suite,4.0,0.0,0.0
+Palm Harbour Grand,33,Oceanfront Suite,2.0,17.469,0.0
+Palm Harbour Grand,34,Oceanfront Suite,3.0,5.797,0.0
+Palm Harbour Grand,35,Oceanfront Suite,6.0,0.0,0.0
+Palm Harbour Grand,36,Oceanfront Suite,3.0,40.703,0.0
+Palm Harbour Grand,37,Oceanfront Suite,4.0,0.0,0.0
+Palm Harbour Grand,38,Oceanfront Suite,6.0,0.0,0.0
+Palm Harbour Grand,39,Oceanfront Suite,1.0,56.8,0.0
+Palm Harbour Grand,40,Oceanfront Suite,1.0,23.698,0.0
+Palm Harbour Grand,41,Oceanfront Suite,7.0,0.0,0.0
+Palm Harbour Grand,42,Oceanfront Suite,5.0,0.0,0.0
+Palm Harbour Grand,43,Oceanfront Suite,2.0,40.367,0.0
+Palm Harbour Grand,44,Oceanfront Suite,2.0,3.803,347.593
+Palm Harbour Grand,45,Oceanfront Suite,2.0,11.459,354.911
+Palm Harbour Grand,46,Oceanfront Suite,2.0,4.56,348.626
+Palm Harbour Grand,47,Oceanfront Suite,2.0,31.189,353.894
+Palm Harbour Grand,48,Oceanfront Suite,2.0,0.0,356.225
+Palm Harbour Grand,49,Oceanfront Suite,1.0,52.078,349.917
+Palm Harbour Grand,50,Oceanfront Suite,4.0,0.0,0.0
+Palm Harbour Grand,51,Oceanfront Suite,2.0,22.403,0.0
+Palm Harbour Grand,52,Oceanfront Suite,4.0,0.0,0.0
+Palm Harbour Grand,53,Oceanfront Suite,5.0,0.0,0.0
+Palm Harbour Grand,54,Oceanfront Suite,1.0,34.142,0.0
+Palm Harbour Grand,55,Oceanfront Suite,4.0,0.0,0.0
+Palm Harbour Grand,56,Oceanfront Suite,2.0,45.862,0.0
+Palm Harbour Grand,57,Oceanfront Suite,6.0,0.0,0.0
+Palm Harbour Grand,58,Oceanfront Suite,2.0,35.982,0.0
+Palm Harbour Grand,59,Oceanfront Suite,5.0,0.0,0.0
+Palm Harbour Grand,60,Oceanfront Suite,4.0,13.208,0.0
+Palm Harbour Grand,61,Oceanfront Suite,4.0,0.0,101.465
+Palm Harbour Grand,62,Oceanfront Suite,4.0,17.852,0.0
+Palm Harbour Grand,63,Oceanfront Suite,5.0,0.0,0.0
+Palm Harbour Grand,64,Oceanfront Suite,5.0,2.273,186.3
+Palm Harbour Grand,65,Oceanfront Suite,5.0,32.179,0.0
+Palm Harbour Grand,66,Oceanfront Suite,6.0,0.0,0.0
+Palm Harbour Grand,67,Oceanfront Suite,6.0,0.0,347.801
+Palm Harbour Grand,68,Oceanfront Suite,4.0,0.0,0.0
+Palm Harbour Grand,69,Oceanfront Suite,1.0,57.665,0.0
+Palm Harbour Grand,70,Oceanfront Suite,5.0,0.0,0.0
+Palm Harbour Grand,71,Oceanfront Suite,4.0,0.0,0.0
+Palm Harbour Grand,72,Oceanfront Suite,3.0,0.0,0.0
+Palm Harbour Grand,73,Oceanfront Suite,1.0,74.5,0.0
+Palm Harbour Grand,74,Oceanfront Suite,6.0,0.0,0.0
+Palm Harbour Grand,75,Oceanfront Suite,3.0,0.0,0.0
+Palm Harbour Grand,76,Oceanfront Suite,4.0,0.0,0.0
+Palm Harbour Grand,77,Oceanfront Suite,2.0,30.64,0.0
+Palm Harbour Grand,78,Oceanfront Suite,6.0,0.0,0.0
+Palm Harbour Grand,79,Oceanfront Suite,2.0,23.678,0.0
+Palm Harbour Grand,80,Oceanfront Suite,3.0,0.0,0.0
+Palm Harbour Grand,81,Oceanfront Suite,2.0,34.089,338.121
+Palm Harbour Grand,82,Oceanfront Suite,3.0,0.0,356.434
+Palm Harbour Grand,83,Oceanfront Suite,1.0,22.363,354.32
+Palm Harbour Grand,84,Oceanfront Suite,1.0,47.821,344.869
+Palm Harbour Grand,85,Oceanfront Suite,2.0,11.911,355.055
+Palm Harbour Grand,86,Oceanfront Suite,2.0,0.0,355.777
+Palm Harbour Grand,87,Oceanfront Suite,3.0,0.0,0.0
+Palm Harbour Grand,88,Oceanfront Suite,4.0,13.17,0.0
+Palm Harbour Grand,89,Oceanfront Suite,6.0,0.0,0.0
+Summit Ridge Lodge,0,Oceanfront Suite,2.0,0.0,0.0
+Summit Ridge Lodge,1,Oceanfront Suite,2.0,0.0,0.0
+Summit Ridge Lodge,2,Oceanfront Suite,1.0,49.742,0.0
+Summit Ridge Lodge,3,Oceanfront Suite,2.0,0.0,0.0
+Summit Ridge Lodge,4,Oceanfront Suite,2.0,5.198,0.0
+Summit Ridge Lodge,5,Oceanfront Suite,3.0,0.0,0.0
+Summit Ridge Lodge,6,Oceanfront Suite,2.0,0.0,0.0
+Summit Ridge Lodge,7,Oceanfront Suite,1.0,82.005,0.0
+Summit Ridge Lodge,8,Oceanfront Suite,2.0,0.0,0.0
+Summit Ridge Lodge,9,Oceanfront Suite,1.0,53.332,0.0
+Summit Ridge Lodge,10,Oceanfront Suite,3.0,0.0,0.0
+Summit Ridge Lodge,11,Oceanfront Suite,1.0,0.251,0.0
+Summit Ridge Lodge,12,Oceanfront Suite,2.0,0.0,0.0
+Summit Ridge Lodge,13,Oceanfront Suite,0.0,129.27,0.0
+Summit Ridge Lodge,14,Oceanfront Suite,1.0,12.292,0.0
+Summit Ridge Lodge,15,Oceanfront Suite,2.0,0.0,0.0
+Summit Ridge Lodge,16,Oceanfront Suite,2.0,0.0,0.0
+Summit Ridge Lodge,17,Oceanfront Suite,1.0,32.185,0.0
+Summit Ridge Lodge,18,Oceanfront Suite,3.0,0.0,0.0
+Summit Ridge Lodge,19,Oceanfront Suite,2.0,0.0,0.0
+Summit Ridge Lodge,20,Oceanfront Suite,1.0,24.088,0.0
+Summit Ridge Lodge,21,Oceanfront Suite,2.0,0.0,0.0
+Summit Ridge Lodge,22,Oceanfront Suite,1.0,51.158,0.0
+Summit Ridge Lodge,23,Oceanfront Suite,2.0,0.0,0.0
+Summit Ridge Lodge,24,Oceanfront Suite,1.0,25.856,0.0
+Summit Ridge Lodge,25,Oceanfront Suite,2.0,0.0,0.0
+Summit Ridge Lodge,26,Oceanfront Suite,1.0,22.452,387.847
+Summit Ridge Lodge,27,Oceanfront Suite,1.0,20.366,400.41
+Summit Ridge Lodge,28,Oceanfront Suite,1.0,0.0,384.01
+Summit Ridge Lodge,29,Oceanfront Suite,1.0,18.372,400.28
+Summit Ridge Lodge,30,Oceanfront Suite,1.0,15.045,396.607
+Summit Ridge Lodge,31,Oceanfront Suite,1.0,0.0,400.455
+Summit Ridge Lodge,32,Oceanfront Suite,1.0,0.0,385.417
+Summit Ridge Lodge,33,Oceanfront Suite,1.0,49.36,398.149
+Summit Ridge Lodge,34,Oceanfront Suite,1.0,0.0,399.744
+Summit Ridge Lodge,35,Oceanfront Suite,1.0,0.0,0.0
+Summit Ridge Lodge,36,Oceanfront Suite,2.0,0.0,0.0
+Summit Ridge Lodge,37,Oceanfront Suite,1.0,31.89,0.0
+Summit Ridge Lodge,38,Oceanfront Suite,1.0,0.0,0.0
+Summit Ridge Lodge,39,Oceanfront Suite,2.0,0.0,0.0
+Summit Ridge Lodge,40,Oceanfront Suite,1.0,13.497,0.0
+Summit Ridge Lodge,41,Oceanfront Suite,1.0,34.185,0.0
+Summit Ridge Lodge,42,Oceanfront Suite,2.0,0.0,0.0
+Summit Ridge Lodge,43,Oceanfront Suite,2.0,0.0,0.0
+Summit Ridge Lodge,44,Oceanfront Suite,1.0,0.0,0.0
+Summit Ridge Lodge,45,Oceanfront Suite,0.0,212.139,0.0
+Summit Ridge Lodge,46,Oceanfront Suite,1.0,24.574,0.0
+Summit Ridge Lodge,47,Oceanfront Suite,2.0,0.0,0.0
+Summit Ridge Lodge,48,Oceanfront Suite,2.0,0.0,0.0
+Summit Ridge Lodge,49,Oceanfront Suite,1.0,42.887,0.0
+Summit Ridge Lodge,50,Oceanfront Suite,2.0,0.0,0.0
+Summit Ridge Lodge,51,Oceanfront Suite,1.0,7.698,0.0
+Summit Ridge Lodge,52,Oceanfront Suite,1.0,31.489,0.0
+Summit Ridge Lodge,53,Oceanfront Suite,3.0,0.0,0.0
+Summit Ridge Lodge,54,Oceanfront Suite,1.0,60.289,0.0
+Summit Ridge Lodge,55,Oceanfront Suite,1.0,0.0,0.0
+Summit Ridge Lodge,56,Oceanfront Suite,1.0,24.09,0.0
+Summit Ridge Lodge,57,Oceanfront Suite,2.0,0.0,0.0
+Summit Ridge Lodge,58,Oceanfront Suite,3.0,0.0,0.0
+Summit Ridge Lodge,59,Oceanfront Suite,3.0,0.0,0.0
+Summit Ridge Lodge,60,Oceanfront Suite,0.0,95.049,0.0
+Summit Ridge Lodge,61,Oceanfront Suite,1.0,0.0,0.0
+Summit Ridge Lodge,62,Oceanfront Suite,2.0,0.0,0.0
+Summit Ridge Lodge,63,Oceanfront Suite,1.0,52.962,0.0
+Summit Ridge Lodge,64,Oceanfront Suite,2.0,0.0,0.0
+Summit Ridge Lodge,65,Oceanfront Suite,2.0,7.605,0.0
+Summit Ridge Lodge,66,Oceanfront Suite,1.0,41.91,0.0
+Summit Ridge Lodge,67,Oceanfront Suite,2.0,0.0,0.0
+Summit Ridge Lodge,68,Oceanfront Suite,1.0,19.708,0.0
+Summit Ridge Lodge,69,Oceanfront Suite,1.0,24.064,0.0
+Summit Ridge Lodge,70,Oceanfront Suite,2.0,0.0,0.0
+Summit Ridge Lodge,71,Oceanfront Suite,2.0,1.899,0.0
+Summit Ridge Lodge,72,Oceanfront Suite,2.0,28.616,0.0
+Summit Ridge Lodge,73,Oceanfront Suite,2.0,0.0,0.0
+Summit Ridge Lodge,74,Oceanfront Suite,3.0,0.0,0.0
+Summit Ridge Lodge,75,Oceanfront Suite,3.0,0.0,0.0
+Summit Ridge Lodge,76,Oceanfront Suite,2.0,0.0,0.0
+Summit Ridge Lodge,77,Oceanfront Suite,1.0,59.065,0.0
+Summit Ridge Lodge,78,Oceanfront Suite,2.0,0.0,0.0
+Summit Ridge Lodge,79,Oceanfront Suite,3.0,0.0,0.0
+Summit Ridge Lodge,80,Oceanfront Suite,1.0,37.776,0.0
+Summit Ridge Lodge,81,Oceanfront Suite,1.0,13.981,0.0
+Summit Ridge Lodge,82,Oceanfront Suite,1.0,0.0,0.0
+Summit Ridge Lodge,83,Oceanfront Suite,0.0,118.274,0.0
+Summit Ridge Lodge,84,Oceanfront Suite,2.0,0.0,0.0
+Summit Ridge Lodge,85,Oceanfront Suite,1.0,39.376,0.0
+Summit Ridge Lodge,86,Oceanfront Suite,2.0,0.0,0.0
+Summit Ridge Lodge,87,Oceanfront Suite,3.0,0.0,396.973
+Summit Ridge Lodge,88,Oceanfront Suite,2.0,0.0,125.73
+Summit Ridge Lodge,89,Oceanfront Suite,2.0,64.772,0.0
+Old Town Heritage,0,Oceanfront Suite,1.0,0.0,0.0
+Old Town Heritage,1,Oceanfront Suite,1.0,0.0,0.0
+Old Town Heritage,2,Oceanfront Suite,2.0,0.0,0.0
+Old Town Heritage,3,Oceanfront Suite,1.0,39.904,0.0
+Old Town Heritage,4,Oceanfront Suite,2.0,0.0,0.0
+Old Town Heritage,5,Oceanfront Suite,2.0,0.0,0.0
+Old Town Heritage,6,Oceanfront Suite,2.0,0.0,0.0
+Old Town Heritage,7,Oceanfront Suite,1.0,52.561,0.0
+Old Town Heritage,8,Oceanfront Suite,1.0,0.0,0.0
+Old Town Heritage,9,Oceanfront Suite,1.0,0.0,0.0
+Old Town Heritage,10,Oceanfront Suite,0.0,72.567,321.574
+Old Town Heritage,11,Oceanfront Suite,1.0,0.0,332.903
+Old Town Heritage,12,Oceanfront Suite,1.0,0.0,325.528
+Old Town Heritage,13,Oceanfront Suite,0.0,53.87,322.672
+Old Town Heritage,14,Oceanfront Suite,0.0,64.129,327.877
+Old Town Heritage,15,Oceanfront Suite,1.0,0.0,329.75
+Old Town Heritage,16,Oceanfront Suite,1.0,0.0,0.0
+Old Town Heritage,17,Oceanfront Suite,2.0,0.0,0.0
+Old Town Heritage,18,Oceanfront Suite,1.0,18.188,0.0
+Old Town Heritage,19,Oceanfront Suite,2.0,0.0,0.0
+Old Town Heritage,20,Oceanfront Suite,1.0,47.454,0.0
+Old Town Heritage,21,Oceanfront Suite,2.0,0.0,0.0
+Old Town Heritage,22,Oceanfront Suite,1.0,13.124,0.0
+Old Town Heritage,23,Oceanfront Suite,2.0,0.0,0.0
+Old Town Heritage,24,Oceanfront Suite,1.0,14.388,0.0
+Old Town Heritage,25,Oceanfront Suite,1.0,20.092,0.0
+Old Town Heritage,26,Oceanfront Suite,2.0,0.0,0.0
+Old Town Heritage,27,Oceanfront Suite,1.0,8.478,0.0
+Old Town Heritage,28,Oceanfront Suite,1.0,0.0,0.0
+Old Town Heritage,29,Oceanfront Suite,1.0,0.0,0.0
+Old Town Heritage,30,Oceanfront Suite,1.0,2.027,0.0
+Old Town Heritage,31,Oceanfront Suite,1.0,14.664,0.0
+Old Town Heritage,32,Oceanfront Suite,2.0,0.0,0.0
+Old Town Heritage,33,Oceanfront Suite,1.0,41.473,0.0
+Old Town Heritage,34,Oceanfront Suite,2.0,0.0,0.0
+Old Town Heritage,35,Oceanfront Suite,2.0,0.0,0.0
+Old Town Heritage,36,Oceanfront Suite,1.0,0.0,0.0
+Old Town Heritage,37,Oceanfront Suite,2.0,0.0,0.0
+Old Town Heritage,38,Oceanfront Suite,2.0,0.0,0.0
+Old Town Heritage,39,Oceanfront Suite,2.0,0.0,0.0
+Old Town Heritage,40,Oceanfront Suite,1.0,59.868,0.0
+Old Town Heritage,41,Oceanfront Suite,1.0,0.0,0.0
+Old Town Heritage,42,Oceanfront Suite,1.0,33.372,0.0
+Old Town Heritage,43,Oceanfront Suite,2.0,0.0,0.0
+Old Town Heritage,44,Oceanfront Suite,2.0,0.0,0.0
+Old Town Heritage,45,Oceanfront Suite,2.0,0.0,0.0
+Old Town Heritage,46,Oceanfront Suite,1.0,0.0,0.0
+Old Town Heritage,47,Oceanfront Suite,2.0,0.0,0.0
+Old Town Heritage,48,Oceanfront Suite,1.0,13.433,0.0
+Old Town Heritage,49,Oceanfront Suite,2.0,0.0,0.0
+Old Town Heritage,50,Oceanfront Suite,1.0,34.838,0.0
+Old Town Heritage,51,Oceanfront Suite,2.0,0.0,0.0
+Old Town Heritage,52,Oceanfront Suite,2.0,0.0,0.0
+Old Town Heritage,53,Oceanfront Suite,1.0,12.501,0.0
+Old Town Heritage,54,Oceanfront Suite,1.0,0.0,0.0
+Old Town Heritage,55,Oceanfront Suite,2.0,0.0,0.0
+Old Town Heritage,56,Oceanfront Suite,1.0,64.978,0.0
+Old Town Heritage,57,Oceanfront Suite,2.0,0.0,0.0
+Old Town Heritage,58,Oceanfront Suite,2.0,0.0,0.0
+Old Town Heritage,59,Oceanfront Suite,2.0,0.0,0.0
+Old Town Heritage,60,Oceanfront Suite,1.0,13.773,0.0
+Old Town Heritage,61,Oceanfront Suite,1.0,16.512,0.0
+Old Town Heritage,62,Oceanfront Suite,1.0,0.0,0.0
+Old Town Heritage,63,Oceanfront Suite,2.0,0.0,0.0
+Old Town Heritage,64,Oceanfront Suite,1.0,0.0,0.0
+Old Town Heritage,65,Oceanfront Suite,1.0,0.0,0.0
+Old Town Heritage,66,Oceanfront Suite,0.0,139.579,0.0
+Old Town Heritage,67,Oceanfront Suite,1.0,0.0,0.0
+Old Town Heritage,68,Oceanfront Suite,1.0,0.0,0.0
+Old Town Heritage,69,Oceanfront Suite,2.0,0.0,0.0
+Old Town Heritage,70,Oceanfront Suite,2.0,0.0,0.0
+Old Town Heritage,71,Oceanfront Suite,2.0,0.0,0.0
+Old Town Heritage,72,Oceanfront Suite,1.0,13.767,327.011
+Old Town Heritage,73,Oceanfront Suite,1.0,0.0,320.905
+Old Town Heritage,74,Oceanfront Suite,1.0,0.0,332.967
+Old Town Heritage,75,Oceanfront Suite,0.0,71.518,324.398
+Old Town Heritage,76,Oceanfront Suite,1.0,0.0,332.924
+Old Town Heritage,77,Oceanfront Suite,0.0,123.422,312.604
+Old Town Heritage,78,Oceanfront Suite,2.0,0.0,0.0
+Old Town Heritage,79,Oceanfront Suite,2.0,0.0,0.0
+Old Town Heritage,80,Oceanfront Suite,1.0,13.004,0.0
+Old Town Heritage,81,Oceanfront Suite,1.0,30.43,0.0
+Old Town Heritage,82,Oceanfront Suite,1.0,0.0,0.0
+Old Town Heritage,83,Oceanfront Suite,1.0,0.0,0.0
+Old Town Heritage,84,Oceanfront Suite,1.0,25.132,0.0
+Old Town Heritage,85,Oceanfront Suite,1.0,4.742,0.0
+Old Town Heritage,86,Oceanfront Suite,1.0,26.725,0.0
+Old Town Heritage,87,Oceanfront Suite,1.0,0.0,0.0
+Old Town Heritage,88,Oceanfront Suite,1.0,12.052,0.0
+Old Town Heritage,89,Oceanfront Suite,2.0,0.0,0.0

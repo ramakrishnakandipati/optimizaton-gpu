@@ -1,0 +1,57 @@
+seed: 42
+
+data:
+  n_properties: 5
+  horizon_days: 90
+  history_days: 365
+  n_guests: 50000
+  n_campaign: 80000          # randomized historical offer campaign used to train uplift
+
+properties:                  # cycled if n_properties exceeds the list
+  - {name: Azure Bay Resort,     rooms: 320, adr: 420, marginal_cost: 70, deluxe_upgrades: 14, suite_upgrades: 7}
+  - {name: Coral Cliffs Spa,     rooms: 240, adr: 380, marginal_cost: 65, deluxe_upgrades: 11, suite_upgrades: 5}
+  - {name: Palm Harbour Grand,   rooms: 410, adr: 310, marginal_cost: 55, deluxe_upgrades: 18, suite_upgrades: 9}
+  - {name: Summit Ridge Lodge,   rooms: 180, adr: 350, marginal_cost: 60, deluxe_upgrades: 8,  suite_upgrades: 4}
+  - {name: Old Town Heritage,    rooms: 150, adr: 290, marginal_cost: 50, deluxe_upgrades: 7,  suite_upgrades: 3}
+
+# Ground truth for the synthetic world. Solvers only ever see the fitted values.
+# alpha = max incremental room-nights per property-day, kappa = half-saturation adstocked spend ($).
+channels:
+  - {name: Google Hotel Ads, adstock: 0.35, gamma: 0.85, kappa: 900,  alpha: 18, daily_spend: 600, cpc: 2.10, commission: 0.12, conv_rate: 0.035}
+  - {name: TripAdvisor,      adstock: 0.45, gamma: 0.75, kappa: 700,  alpha: 11, daily_spend: 350, cpc: 1.45, commission: 0.12, conv_rate: 0.028}
+  - {name: Trivago,          adstock: 0.30, gamma: 0.70, kappa: 600,  alpha: 9,  daily_spend: 300, cpc: 1.10, commission: 0.10, conv_rate: 0.024}
+  - {name: Paid Social,      adstock: 0.65, gamma: 0.95, kappa: 1400, alpha: 12, daily_spend: 450, cpc: 0.90, commission: 0.08, conv_rate: 0.012}
+
+offers:                      # offer 0 is "No Offer" and is implicit
+  - {key: upgrade, name: "$35 Room Upgrade",           face_cost: 35.0, uses_room: true}
+  - {key: spa,     name: "20% Spa & Dining Credit",    face_cost: null, uses_room: false}
+  - {key: points,  name: "2,500 Bonus Loyalty Points", face_cost: 20.0, uses_room: false}
+
+mmm: {starts: 12, epochs: 1500, lr: 0.05, max_lag: 30}
+
+uplift: {n_estimators: 250, max_depth: 4, learning_rate: 0.04, min_child_weight: 40, reg_lambda: 5.0}
+
+nlp:
+  budget: 650000
+  roas_min: 3.5
+  lower_frac: 0.10           # pacing floor / cap as a multiple of historical daily spend
+  upper_frac: 3.0
+  spend_penalty: 0.01        # tie-break: $ of objective per $ spent
+  bid_elasticity: 2.0        # spend scales with bid^elasticity
+  tol: 1.0e-4
+  max_outer: 40
+  max_inner: 600
+  memory: 30
+
+lp:
+  promo_budget: 200000
+  value_margin: 0.35         # share of stay revenue at stake when a guest converts
+  tol: 1.0e-4
+  max_iters: 40000
+  check_every: 64
+
+loop:
+  max_rounds: 5
+  damping: 0.5
+  tol: 0.01                  # relative change in the spend plan
+  premium_share: {deluxe: 0.20, suite: 0.08}   # share of new ad-driven bookings in premium rooms
